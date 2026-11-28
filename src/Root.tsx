@@ -10,7 +10,8 @@ import {Fab001, FAB001_DEF} from './videos/Fab001';
 import {Ley004, LEY004_DEF} from './videos/Ley004';
 import {Nvp001, NVP001_DEF} from './videos/Nvp001';
 import {MarcoFinal, MarcoGancho} from './videos/Marcos';
-import {CAP_DEF, Capitulo, FINAL_DEF, FinalLargo, Miniatura, TITULO_DEF, TituloLargo} from './videos/Largo';
+import {Car001, CAR001_DEF} from './videos/Car001';
+import {CAP_DEF,Capitulo, FINAL_DEF, FinalLargo, Miniatura, TITULO_DEF, TituloLargo} from './videos/Largo';
 
 const Avatar: React.FC = () => (
   <AbsoluteFill style={{backgroundColor: C.negro, alignItems: 'center', justifyContent: 'center'}}>
@@ -36,7 +37,8 @@ export const Root: React.FC = () => (
     <Composition id="Ley004V" component={Ley004} width={1080} height={1920} fps={30} durationInFrames={LEY004_DEF.durationInFrames} defaultProps={LEY004_DEF} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})} />
     <Composition id="Nvp001H" component={Nvp001} width={1920} height={1080} fps={30} durationInFrames={NVP001_DEF.durationInFrames} defaultProps={NVP001_DEF} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})} />
     <Composition id="Nvp001V" component={Nvp001} width={1080} height={1920} fps={30} durationInFrames={NVP001_DEF.durationInFrames} defaultProps={NVP001_DEF} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})} />
-    <Composition id="LargoCapitulo" component={Capitulo} width={1920} height={1080} fps={30} durationInFrames={CAP_DEF.durationInFrames} defaultProps={CAP_DEF} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})} />
+    <Composition id="Car001" component={Car001} width={1080} height={1350} fps={30} durationInFrames={1} defaultProps={CAR001_DEF} />
+    <Composition id="LargoCapitulo"component={Capitulo} width={1920} height={1080} fps={30} durationInFrames={CAP_DEF.durationInFrames} defaultProps={CAP_DEF} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})} />
     <Composition id="LargoTitulo" component={TituloLargo} width={1920} height={1080} fps={30} durationInFrames={TITULO_DEF.durationInFrames} defaultProps={TITULO_DEF} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})} />
     <Composition id="LargoFinal" component={FinalLargo} width={1920} height={1080} fps={30} durationInFrames={FINAL_DEF.durationInFrames} defaultProps={FINAL_DEF} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames})} />
     <Composition id="LargoMiniatura" component={Miniatura} width={1280} height={720} fps={30} durationInFrames={1} />
