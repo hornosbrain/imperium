@@ -73,14 +73,14 @@ export const TituloLargo: React.FC<{durationInFrames: number}> = ({durationInFra
     <Fondo luz={1} focoY={0.4}>
       <Salida dur={durationInFrames}>
         <AbsoluteFill style={{alignItems: 'center'}}>
-          <div style={{position: 'absolute', top: 170, display: 'flex', alignItems: 'baseline', gap: 34, fontFamily: cinzel, fontWeight: 700, color: C.hueso,
+          <div style={{position: 'absolute', top: 250, display: 'flex', alignItems: 'baseline', gap: 34, fontFamily: cinzel, fontWeight: 700, color: C.hueso,
             filter: 'drop-shadow(0 0 16px rgba(242,239,230,0.22))'}}>
             <span style={{fontSize: 210, lineHeight: 1, opacity: seg(t, 0, 0.25), transform: `scale(${lerp(0.8, 1, back(seg(t, 0, 0.5)))})`}}>6</span>
             <span style={{fontSize: 104, letterSpacing: '0.04em', opacity: eo(seg(t, 0.25, 0.7)), transform: `translateX(${(1 - eo(seg(t, 0.25, 0.7))) * -30}px)`}}>
               REGLAS DEL DINERO
             </span>
           </div>
-          <div style={{position: 'absolute', top: 420, fontFamily: sora, fontWeight: 600, fontSize: 40, letterSpacing: '0.32em', paddingLeft: '0.32em',
+          <div style={{position: 'absolute', top: 505, fontFamily: sora, fontWeight: 600, fontSize: 40, letterSpacing: '0.32em', paddingLeft: '0.32em',
             color: C.gris, opacity: eo(seg(t, 0.8, 1.3))}}>QUE NO TE ENSEÑAN EN EL COLEGIO</div>
         </AbsoluteFill>
         <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
@@ -159,7 +159,7 @@ export const Miniatura: React.FC = () => {
         <rect x={700} y={622} width={540} height={4} fill={C.hueso} opacity={0.5} />
         <Peon x={790} y={620} s={1.35} color={C.gris} brazos="empuja" inclinacion={8} />
         <Moneda x={930} y={570} r={52} />
-        <Pila x={1150} y={620} n={7} w={110} />
+        <Pila x={1175} y={620} n={7} w={110} />
         <Peon x={1050} y={620} s={1.75} color={C.hueso} corona />
       </svg>
     </Fondo>

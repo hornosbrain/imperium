@@ -177,7 +177,7 @@ def audio():
             pv = os.path.join(tmp, nom + "_voz.wav")
             pista_voz(s, d, pv)
             i = s["n"] - 1
-            ev = [(0.0, "transicion", {}), (0.1, "pantalla", {"x": 540}), (0.55, "icono", {"x": 540}),
+            ev = [(0.0, "transicion", {}), (0.1, "pantalla", {"x": 540}),
                   (round(0.7 + i * 0.05, 3), "secuencia", {"x": 400 + i * 56, "paso": i})]
             sfx = os.path.join(tmp, nom + "_sfx.wav")
             avisos[nom] = diseno.mezclar(ev, dur=d, salida=sfx, voz=pv).get("avisos")
@@ -201,6 +201,9 @@ def audio():
                 pv = os.path.join(tmp, nom + "_voz.wav")
                 pista_voz(s, d, pv)
                 ev = [x for x in eventos_de(os.path.join(carpeta, "sonido.py")) if x[0] < d - 0.3]
+                if s["n"] == 6:  # con voz sobra el golpe del número de bloque (ya suena la transición)
+                    e6 = json.load(open(os.path.join(A, s["props"]), encoding="utf-8"))["escenas"]
+                    ev = [x for x in ev if not (x[1] == "icono" and any(abs(x[0] - (e6[k] + 0.15)) < 0.02 for k in range(1, 6)))]
                 sfx = os.path.join(tmp, nom + "_sfx.wav")
                 avisos[nom] = diseno.mezclar(ev, dur=d, salida=sfx, voz=pv).get("avisos")
                 cama = os.path.join(tmp, nom + "_cama.wav")
