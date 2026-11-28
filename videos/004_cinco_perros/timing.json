@@ -1,0 +1,1297 @@
+{
+ "voice_wav": "videos/004_cinco_perros/audio/voz.wav",
+ "duration": 71.336,
+ "lines": [
+  {
+   "shot": "L01",
+   "text": "Cinco perros podían haber tirado la valla en una sola noche. Nunca lo hicieron.",
+   "start": 0.0,
+   "end": 4.622
+  },
+  {
+   "shot": "L02",
+   "text": "Un granjero tenía cinco perros grandes y una valla vieja.",
+   "start": 4.972,
+   "end": 8.241
+  },
+  {
+   "shot": "L03",
+   "text": "Juntos, la habrían derribado sin esfuerzo. Y el granjero lo sabía.",
+   "start": 8.591,
+   "end": 13.151
+  },
+  {
+   "shot": "L04",
+   "text": "Así que nunca les dio de comer juntos.",
+   "start": 13.501,
+   "end": 15.584
+  },
+  {
+   "shot": "L05",
+   "text": "Al primero le dio el hueso más grande. Tú eres el mejor, le dijo.",
+   "start": 15.934,
+   "end": 20.347
+  },
+  {
+   "shot": "L06",
+   "text": "Al segundo, el sitio junto al fuego. Al tercero, una caricia delante de los demás.",
+   "start": 20.697,
+   "end": 26.252
+  },
+  {
+   "shot": "L07",
+   "text": "Cada perro creyó que era el favorito. Y cada uno empezó a vigilar a los otros cuatro.",
+   "start": 26.602,
+   "end": 31.527
+  },
+  {
+   "shot": "L08",
+   "text": "Ladraban entre ellos. Se peleaban por las sobras. Ninguno volvió a mirar la valla.",
+   "start": 31.877,
+   "end": 37.339
+  },
+  {
+   "shot": "L09",
+   "text": "Pasaron los años. La valla seguía igual de vieja. Y seguía en pie.",
+   "start": 37.689,
+   "end": 42.285
+  },
+  {
+   "shot": "L10",
+   "text": "Es una fábula. Pero la jugada es real, y tiene nombre: divide y vencerás.",
+   "start": 42.635,
+   "end": 48.148
+  },
+  {
+   "shot": "L11",
+   "text": "Quien quiere controlarte no necesita ganarte. Le basta con que compitas contra los tuyos.",
+   "start": 48.498,
+   "end": 53.674
+  },
+  {
+   "shot": "L12",
+   "text": "Pasa en empresas, en grupos de amigos y hasta en familias.",
+   "start": 54.024,
+   "end": 57.509
+  },
+  {
+   "shot": "L13",
+   "text": "Si alguien te hace sentir especial mientras te enfrenta a los demás, no te está premiando. Te está poniendo a vigilar la valla por él.",
+   "start": 57.859,
+   "end": 65.185
+  },
+  {
+   "shot": "L14",
+   "text": "Así que la pregunta no es quién es el favorito.",
+   "start": 65.535,
+   "end": 68.058
+  },
+  {
+   "shot": "L15",
+   "text": "Es qué romperíais si dejarais de pelear entre vosotros.",
+   "start": 68.408,
+   "end": 71.336
+  }
+ ],
+ "words": [
+  {
+   "line": 0,
+   "w": "Cinco",
+   "start": 0.0,
+   "end": 0.329
+  },
+  {
+   "line": 0,
+   "w": "perros",
+   "start": 0.329,
+   "end": 0.723
+  },
+  {
+   "line": 0,
+   "w": "podían",
+   "start": 0.723,
+   "end": 1.117
+  },
+  {
+   "line": 0,
+   "w": "haber",
+   "start": 1.117,
+   "end": 1.446
+  },
+  {
+   "line": 0,
+   "w": "tirado",
+   "start": 1.446,
+   "end": 1.84
+  },
+  {
+   "line": 0,
+   "w": "la",
+   "start": 1.84,
+   "end": 1.971
+  },
+  {
+   "line": 0,
+   "w": "valla",
+   "start": 1.971,
+   "end": 2.3
+  },
+  {
+   "line": 0,
+   "w": "en",
+   "start": 2.3,
+   "end": 2.431
+  },
+  {
+   "line": 0,
+   "w": "una",
+   "start": 2.431,
+   "end": 2.629
+  },
+  {
+   "line": 0,
+   "w": "sola",
+   "start": 2.629,
+   "end": 2.891
+  },
+  {
+   "line": 0,
+   "w": "noche.",
+   "start": 2.891,
+   "end": 3.22
+  },
+  {
+   "line": 0,
+   "w": "Nunca",
+   "start": 3.63,
+   "end": 3.961
+  },
+  {
+   "line": 0,
+   "w": "lo",
+   "start": 3.961,
+   "end": 4.093
+  },
+  {
+   "line": 0,
+   "w": "hicieron.",
+   "start": 4.093,
+   "end": 4.622
+  },
+  {
+   "line": 1,
+   "w": "Un",
+   "start": 4.972,
+   "end": 5.111
+  },
+  {
+   "line": 1,
+   "w": "granjero",
+   "start": 5.111,
+   "end": 5.668
+  },
+  {
+   "line": 1,
+   "w": "tenía",
+   "start": 5.668,
+   "end": 6.016
+  },
+  {
+   "line": 1,
+   "w": "cinco",
+   "start": 6.016,
+   "end": 6.363
+  },
+  {
+   "line": 1,
+   "w": "perros",
+   "start": 6.363,
+   "end": 6.781
+  },
+  {
+   "line": 1,
+   "w": "grandes",
+   "start": 6.781,
+   "end": 7.268
+  },
+  {
+   "line": 1,
+   "w": "y",
+   "start": 7.268,
+   "end": 7.337
+  },
+  {
+   "line": 1,
+   "w": "una",
+   "start": 7.337,
+   "end": 7.546
+  },
+  {
+   "line": 1,
+   "w": "valla",
+   "start": 7.546,
+   "end": 7.894
+  },
+  {
+   "line": 1,
+   "w": "vieja.",
+   "start": 7.894,
+   "end": 8.242
+  },
+  {
+   "line": 2,
+   "w": "Juntos,",
+   "start": 8.591,
+   "end": 9.131
+  },
+  {
+   "line": 2,
+   "w": "la",
+   "start": 9.531,
+   "end": 9.658
+  },
+  {
+   "line": 2,
+   "w": "habrían",
+   "start": 9.658,
+   "end": 10.102
+  },
+  {
+   "line": 2,
+   "w": "derribado",
+   "start": 10.102,
+   "end": 10.673
+  },
+  {
+   "line": 2,
+   "w": "sin",
+   "start": 10.673,
+   "end": 10.863
+  },
+  {
+   "line": 2,
+   "w": "esfuerzo.",
+   "start": 10.863,
+   "end": 11.371
+  },
+  {
+   "line": 2,
+   "w": "Y",
+   "start": 11.851,
+   "end": 11.923
+  },
+  {
+   "line": 2,
+   "w": "el",
+   "start": 11.923,
+   "end": 12.068
+  },
+  {
+   "line": 2,
+   "w": "granjero",
+   "start": 12.068,
+   "end": 12.646
+  },
+  {
+   "line": 2,
+   "w": "lo",
+   "start": 12.646,
+   "end": 12.79
+  },
+  {
+   "line": 2,
+   "w": "sabía.",
+   "start": 12.79,
+   "end": 13.151
+  },
+  {
+   "line": 3,
+   "w": "Así",
+   "start": 13.501,
+   "end": 13.709
+  },
+  {
+   "line": 3,
+   "w": "que",
+   "start": 13.709,
+   "end": 13.918
+  },
+  {
+   "line": 3,
+   "w": "nunca",
+   "start": 13.918,
+   "end": 14.265
+  },
+  {
+   "line": 3,
+   "w": "les",
+   "start": 14.265,
+   "end": 14.473
+  },
+  {
+   "line": 3,
+   "w": "dio",
+   "start": 14.473,
+   "end": 14.681
+  },
+  {
+   "line": 3,
+   "w": "de",
+   "start": 14.681,
+   "end": 14.82
+  },
+  {
+   "line": 3,
+   "w": "comer",
+   "start": 14.82,
+   "end": 15.167
+  },
+  {
+   "line": 3,
+   "w": "juntos.",
+   "start": 15.167,
+   "end": 15.584
+  },
+  {
+   "line": 4,
+   "w": "Al",
+   "start": 15.934,
+   "end": 16.075
+  },
+  {
+   "line": 4,
+   "w": "primero",
+   "start": 16.075,
+   "end": 16.567
+  },
+  {
+   "line": 4,
+   "w": "le",
+   "start": 16.567,
+   "end": 16.708
+  },
+  {
+   "line": 4,
+   "w": "dio",
+   "start": 16.708,
+   "end": 16.919
+  },
+  {
+   "line": 4,
+   "w": "el",
+   "start": 16.919,
+   "end": 17.059
+  },
+  {
+   "line": 4,
+   "w": "hueso",
+   "start": 17.059,
+   "end": 17.411
+  },
+  {
+   "line": 4,
+   "w": "más",
+   "start": 17.411,
+   "end": 17.622
+  },
+  {
+   "line": 4,
+   "w": "grande.",
+   "start": 17.622,
+   "end": 18.044
+  },
+  {
+   "line": 4,
+   "w": "Tú",
+   "start": 18.484,
+   "end": 18.632
+  },
+  {
+   "line": 4,
+   "w": "eres",
+   "start": 18.632,
+   "end": 18.927
+  },
+  {
+   "line": 4,
+   "w": "el",
+   "start": 18.927,
+   "end": 19.075
+  },
+  {
+   "line": 4,
+   "w": "mejor,",
+   "start": 19.075,
+   "end": 19.444
+  },
+  {
+   "line": 4,
+   "w": "le",
+   "start": 19.784,
+   "end": 19.972
+  },
+  {
+   "line": 4,
+   "w": "dijo.",
+   "start": 19.972,
+   "end": 20.347
+  },
+  {
+   "line": 5,
+   "w": "Al",
+   "start": 20.697,
+   "end": 20.857
+  },
+  {
+   "line": 5,
+   "w": "segundo,",
+   "start": 20.857,
+   "end": 21.417
+  },
+  {
+   "line": 5,
+   "w": "el",
+   "start": 21.617,
+   "end": 21.759
+  },
+  {
+   "line": 5,
+   "w": "sitio",
+   "start": 21.759,
+   "end": 22.114
+  },
+  {
+   "line": 5,
+   "w": "junto",
+   "start": 22.114,
+   "end": 22.47
+  },
+  {
+   "line": 5,
+   "w": "al",
+   "start": 22.47,
+   "end": 22.612
+  },
+  {
+   "line": 5,
+   "w": "fuego.",
+   "start": 22.612,
+   "end": 22.967
+  },
+  {
+   "line": 5,
+   "w": "Al",
+   "start": 23.397,
+   "end": 23.553
+  },
+  {
+   "line": 5,
+   "w": "tercero,",
+   "start": 23.553,
+   "end": 24.097
+  },
+  {
+   "line": 5,
+   "w": "una",
+   "start": 24.367,
+   "end": 24.576
+  },
+  {
+   "line": 5,
+   "w": "caricia",
+   "start": 24.576,
+   "end": 25.065
+  },
+  {
+   "line": 5,
+   "w": "delante",
+   "start": 25.065,
+   "end": 25.554
+  },
+  {
+   "line": 5,
+   "w": "de",
+   "start": 25.554,
+   "end": 25.693
+  },
+  {
+   "line": 5,
+   "w": "los",
+   "start": 25.693,
+   "end": 25.903
+  },
+  {
+   "line": 5,
+   "w": "demás.",
+   "start": 25.903,
+   "end": 26.252
+  },
+  {
+   "line": 6,
+   "w": "Cada",
+   "start": 26.602,
+   "end": 26.866
+  },
+  {
+   "line": 6,
+   "w": "perro",
+   "start": 26.866,
+   "end": 27.196
+  },
+  {
+   "line": 6,
+   "w": "creyó",
+   "start": 27.196,
+   "end": 27.526
+  },
+  {
+   "line": 6,
+   "w": "que",
+   "start": 27.526,
+   "end": 27.724
+  },
+  {
+   "line": 6,
+   "w": "era",
+   "start": 27.724,
+   "end": 27.922
+  },
+  {
+   "line": 6,
+   "w": "el",
+   "start": 27.922,
+   "end": 28.054
+  },
+  {
+   "line": 6,
+   "w": "favorito.",
+   "start": 28.054,
+   "end": 28.582
+  },
+  {
+   "line": 6,
+   "w": "Y",
+   "start": 28.952,
+   "end": 29.022
+  },
+  {
+   "line": 6,
+   "w": "cada",
+   "start": 29.022,
+   "end": 29.3
+  },
+  {
+   "line": 6,
+   "w": "uno",
+   "start": 29.3,
+   "end": 29.509
+  },
+  {
+   "line": 6,
+   "w": "empezó",
+   "start": 29.509,
+   "end": 29.926
+  },
+  {
+   "line": 6,
+   "w": "a",
+   "start": 29.926,
+   "end": 29.996
+  },
+  {
+   "line": 6,
+   "w": "vigilar",
+   "start": 29.996,
+   "end": 30.483
+  },
+  {
+   "line": 6,
+   "w": "a",
+   "start": 30.483,
+   "end": 30.553
+  },
+  {
+   "line": 6,
+   "w": "los",
+   "start": 30.553,
+   "end": 30.761
+  },
+  {
+   "line": 6,
+   "w": "otros",
+   "start": 30.761,
+   "end": 31.109
+  },
+  {
+   "line": 6,
+   "w": "cuatro.",
+   "start": 31.109,
+   "end": 31.527
+  },
+  {
+   "line": 7,
+   "w": "Ladraban",
+   "start": 31.877,
+   "end": 32.424
+  },
+  {
+   "line": 7,
+   "w": "entre",
+   "start": 32.424,
+   "end": 32.765
+  },
+  {
+   "line": 7,
+   "w": "ellos.",
+   "start": 32.765,
+   "end": 33.107
+  },
+  {
+   "line": 7,
+   "w": "Se",
+   "start": 33.597,
+   "end": 33.733
+  },
+  {
+   "line": 7,
+   "w": "peleaban",
+   "start": 33.733,
+   "end": 34.279
+  },
+  {
+   "line": 7,
+   "w": "por",
+   "start": 34.279,
+   "end": 34.483
+  },
+  {
+   "line": 7,
+   "w": "las",
+   "start": 34.483,
+   "end": 34.688
+  },
+  {
+   "line": 7,
+   "w": "sobras.",
+   "start": 34.688,
+   "end": 35.097
+  },
+  {
+   "line": 7,
+   "w": "Ninguno",
+   "start": 35.617,
+   "end": 36.081
+  },
+  {
+   "line": 7,
+   "w": "volvió",
+   "start": 36.081,
+   "end": 36.478
+  },
+  {
+   "line": 7,
+   "w": "a",
+   "start": 36.478,
+   "end": 36.545
+  },
+  {
+   "line": 7,
+   "w": "mirar",
+   "start": 36.545,
+   "end": 36.876
+  },
+  {
+   "line": 7,
+   "w": "la",
+   "start": 36.876,
+   "end": 37.008
+  },
+  {
+   "line": 7,
+   "w": "valla.",
+   "start": 37.008,
+   "end": 37.34
+  },
+  {
+   "line": 8,
+   "w": "Pasaron",
+   "start": 37.689,
+   "end": 38.234
+  },
+  {
+   "line": 8,
+   "w": "los",
+   "start": 38.234,
+   "end": 38.468
+  },
+  {
+   "line": 8,
+   "w": "años.",
+   "start": 38.468,
+   "end": 38.779
+  },
+  {
+   "line": 8,
+   "w": "La",
+   "start": 39.279,
+   "end": 39.414
+  },
+  {
+   "line": 8,
+   "w": "valla",
+   "start": 39.414,
+   "end": 39.752
+  },
+  {
+   "line": 8,
+   "w": "seguía",
+   "start": 39.752,
+   "end": 40.158
+  },
+  {
+   "line": 8,
+   "w": "igual",
+   "start": 40.158,
+   "end": 40.496
+  },
+  {
+   "line": 8,
+   "w": "de",
+   "start": 40.496,
+   "end": 40.631
+  },
+  {
+   "line": 8,
+   "w": "vieja.",
+   "start": 40.631,
+   "end": 40.969
+  },
+  {
+   "line": 8,
+   "w": "Y",
+   "start": 41.349,
+   "end": 41.427
+  },
+  {
+   "line": 8,
+   "w": "seguía",
+   "start": 41.427,
+   "end": 41.895
+  },
+  {
+   "line": 8,
+   "w": "en",
+   "start": 41.895,
+   "end": 42.051
+  },
+  {
+   "line": 8,
+   "w": "pie.",
+   "start": 42.051,
+   "end": 42.285
+  },
+  {
+   "line": 9,
+   "w": "Es",
+   "start": 42.635,
+   "end": 42.806
+  },
+  {
+   "line": 9,
+   "w": "una",
+   "start": 42.806,
+   "end": 43.062
+  },
+  {
+   "line": 9,
+   "w": "fábula.",
+   "start": 43.062,
+   "end": 43.575
+  },
+  {
+   "line": 9,
+   "w": "Pero",
+   "start": 44.125,
+   "end": 44.429
+  },
+  {
+   "line": 9,
+   "w": "la",
+   "start": 44.429,
+   "end": 44.582
+  },
+  {
+   "line": 9,
+   "w": "jugada",
+   "start": 44.582,
+   "end": 45.038
+  },
+  {
+   "line": 9,
+   "w": "es",
+   "start": 45.038,
+   "end": 45.191
+  },
+  {
+   "line": 9,
+   "w": "real,",
+   "start": 45.191,
+   "end": 45.495
+  },
+  {
+   "line": 9,
+   "w": "y",
+   "start": 45.805,
+   "end": 45.874
+  },
+  {
+   "line": 9,
+   "w": "tiene",
+   "start": 45.874,
+   "end": 46.22
+  },
+  {
+   "line": 9,
+   "w": "nombre:",
+   "start": 46.22,
+   "end": 46.635
+  },
+  {
+   "line": 9,
+   "w": "divide",
+   "start": 46.925,
+   "end": 47.414
+  },
+  {
+   "line": 9,
+   "w": "y",
+   "start": 47.414,
+   "end": 47.496
+  },
+  {
+   "line": 9,
+   "w": "vencerás.",
+   "start": 47.496,
+   "end": 48.148
+  },
+  {
+   "line": 10,
+   "w": "Quien",
+   "start": 48.498,
+   "end": 48.806
+  },
+  {
+   "line": 10,
+   "w": "quiere",
+   "start": 48.806,
+   "end": 49.175
+  },
+  {
+   "line": 10,
+   "w": "controlarte",
+   "start": 49.175,
+   "end": 49.852
+  },
+  {
+   "line": 10,
+   "w": "no",
+   "start": 49.852,
+   "end": 49.975
+  },
+  {
+   "line": 10,
+   "w": "necesita",
+   "start": 49.975,
+   "end": 50.467
+  },
+  {
+   "line": 10,
+   "w": "ganarte.",
+   "start": 50.467,
+   "end": 50.898
+  },
+  {
+   "line": 10,
+   "w": "Le",
+   "start": 51.268,
+   "end": 51.406
+  },
+  {
+   "line": 10,
+   "w": "basta",
+   "start": 51.406,
+   "end": 51.749
+  },
+  {
+   "line": 10,
+   "w": "con",
+   "start": 51.749,
+   "end": 51.956
+  },
+  {
+   "line": 10,
+   "w": "que",
+   "start": 51.956,
+   "end": 52.162
+  },
+  {
+   "line": 10,
+   "w": "compitas",
+   "start": 52.162,
+   "end": 52.712
+  },
+  {
+   "line": 10,
+   "w": "contra",
+   "start": 52.712,
+   "end": 53.124
+  },
+  {
+   "line": 10,
+   "w": "los",
+   "start": 53.124,
+   "end": 53.331
+  },
+  {
+   "line": 10,
+   "w": "tuyos.",
+   "start": 53.331,
+   "end": 53.674
+  },
+  {
+   "line": 11,
+   "w": "Pasa",
+   "start": 54.024,
+   "end": 54.324
+  },
+  {
+   "line": 11,
+   "w": "en",
+   "start": 54.324,
+   "end": 54.474
+  },
+  {
+   "line": 11,
+   "w": "empresas,",
+   "start": 54.474,
+   "end": 55.074
+  },
+  {
+   "line": 11,
+   "w": "en",
+   "start": 55.364,
+   "end": 55.498
+  },
+  {
+   "line": 11,
+   "w": "grupos",
+   "start": 55.498,
+   "end": 55.9
+  },
+  {
+   "line": 11,
+   "w": "de",
+   "start": 55.9,
+   "end": 56.034
+  },
+  {
+   "line": 11,
+   "w": "amigos",
+   "start": 56.034,
+   "end": 56.437
+  },
+  {
+   "line": 11,
+   "w": "y",
+   "start": 56.437,
+   "end": 56.504
+  },
+  {
+   "line": 11,
+   "w": "hasta",
+   "start": 56.504,
+   "end": 56.839
+  },
+  {
+   "line": 11,
+   "w": "en",
+   "start": 56.839,
+   "end": 56.973
+  },
+  {
+   "line": 11,
+   "w": "familias.",
+   "start": 56.973,
+   "end": 57.509
+  },
+  {
+   "line": 12,
+   "w": "Si",
+   "start": 57.859,
+   "end": 57.977
+  },
+  {
+   "line": 12,
+   "w": "alguien",
+   "start": 57.977,
+   "end": 58.391
+  },
+  {
+   "line": 12,
+   "w": "te",
+   "start": 58.391,
+   "end": 58.509
+  },
+  {
+   "line": 12,
+   "w": "hace",
+   "start": 58.509,
+   "end": 58.746
+  },
+  {
+   "line": 12,
+   "w": "sentir",
+   "start": 58.746,
+   "end": 59.1
+  },
+  {
+   "line": 12,
+   "w": "especial",
+   "start": 59.1,
+   "end": 59.573
+  },
+  {
+   "line": 12,
+   "w": "mientras",
+   "start": 59.573,
+   "end": 60.046
+  },
+  {
+   "line": 12,
+   "w": "te",
+   "start": 60.046,
+   "end": 60.164
+  },
+  {
+   "line": 12,
+   "w": "enfrenta",
+   "start": 60.164,
+   "end": 60.637
+  },
+  {
+   "line": 12,
+   "w": "a",
+   "start": 60.637,
+   "end": 60.696
+  },
+  {
+   "line": 12,
+   "w": "los",
+   "start": 60.696,
+   "end": 60.873
+  },
+  {
+   "line": 12,
+   "w": "demás,",
+   "start": 60.873,
+   "end": 61.169
+  },
+  {
+   "line": 12,
+   "w": "no",
+   "start": 61.449,
+   "end": 61.581
+  },
+  {
+   "line": 12,
+   "w": "te",
+   "start": 61.581,
+   "end": 61.713
+  },
+  {
+   "line": 12,
+   "w": "está",
+   "start": 61.713,
+   "end": 61.976
+  },
+  {
+   "line": 12,
+   "w": "premiando.",
+   "start": 61.976,
+   "end": 62.569
+  },
+  {
+   "line": 12,
+   "w": "Te",
+   "start": 63.009,
+   "end": 63.137
+  },
+  {
+   "line": 12,
+   "w": "está",
+   "start": 63.137,
+   "end": 63.393
+  },
+  {
+   "line": 12,
+   "w": "poniendo",
+   "start": 63.393,
+   "end": 63.905
+  },
+  {
+   "line": 12,
+   "w": "a",
+   "start": 63.905,
+   "end": 63.969
+  },
+  {
+   "line": 12,
+   "w": "vigilar",
+   "start": 63.969,
+   "end": 64.416
+  },
+  {
+   "line": 12,
+   "w": "la",
+   "start": 64.416,
+   "end": 64.544
+  },
+  {
+   "line": 12,
+   "w": "valla",
+   "start": 64.544,
+   "end": 64.864
+  },
+  {
+   "line": 12,
+   "w": "por",
+   "start": 64.864,
+   "end": 65.056
+  },
+  {
+   "line": 12,
+   "w": "él.",
+   "start": 65.056,
+   "end": 65.184
+  },
+  {
+   "line": 13,
+   "w": "Así",
+   "start": 65.535,
+   "end": 65.74
+  },
+  {
+   "line": 13,
+   "w": "que",
+   "start": 65.74,
+   "end": 65.944
+  },
+  {
+   "line": 13,
+   "w": "la",
+   "start": 65.944,
+   "end": 66.081
+  },
+  {
+   "line": 13,
+   "w": "pregunta",
+   "start": 66.081,
+   "end": 66.626
+  },
+  {
+   "line": 13,
+   "w": "no",
+   "start": 66.626,
+   "end": 66.763
+  },
+  {
+   "line": 13,
+   "w": "es",
+   "start": 66.763,
+   "end": 66.899
+  },
+  {
+   "line": 13,
+   "w": "quién",
+   "start": 66.899,
+   "end": 67.24
+  },
+  {
+   "line": 13,
+   "w": "es",
+   "start": 67.24,
+   "end": 67.376
+  },
+  {
+   "line": 13,
+   "w": "el",
+   "start": 67.376,
+   "end": 67.513
+  },
+  {
+   "line": 13,
+   "w": "favorito.",
+   "start": 67.513,
+   "end": 68.058
+  },
+  {
+   "line": 14,
+   "w": "Es",
+   "start": 68.408,
+   "end": 68.535
+  },
+  {
+   "line": 14,
+   "w": "qué",
+   "start": 68.535,
+   "end": 68.726
+  },
+  {
+   "line": 14,
+   "w": "romperíais",
+   "start": 68.726,
+   "end": 69.363
+  },
+  {
+   "line": 14,
+   "w": "si",
+   "start": 69.363,
+   "end": 69.49
+  },
+  {
+   "line": 14,
+   "w": "dejarais",
+   "start": 69.49,
+   "end": 69.999
+  },
+  {
+   "line": 14,
+   "w": "de",
+   "start": 69.999,
+   "end": 70.127
+  },
+  {
+   "line": 14,
+   "w": "pelear",
+   "start": 70.127,
+   "end": 70.508
+  },
+  {
+   "line": 14,
+   "w": "entre",
+   "start": 70.508,
+   "end": 70.827
+  },
+  {
+   "line": 14,
+   "w": "vosotros.",
+   "start": 70.827,
+   "end": 71.336
+  }
+ ],
+ "engine": "fish",
+ "voice": "Marcus español",
+ "blocks": 15,
+ "cache_hits": 0,
+ "chars_sent": 1076
+}

@@ -1,0 +1,20 @@
+{
+ "lang": "es",
+ "voice": {"provider": "fish", "name": "Marcus español", "voice_id": "93dc4e3a1a494d58ad0f50f712b8b152", "model": "s1", "temperature": 0.7, "top_p": 0.7},
+ "tempo": 1.0,
+ "max_gap": 0.35,
+ "lines": [
+  {"shot": "L01", "text": "Cuanto más corres detrás del dinero, más lejos te queda hacerte rico."},
+  {"shot": "L02", "text": "La mayoría cree que ganar dinero y hacerse rico son lo mismo. No lo son. Son dos juegos distintos."},
+  {"shot": "L03", "text": "Ganar dinero es cobrar cuanto antes. Hacerse rico es tener algo que te sigue pagando cuando ya no estás trabajando."},
+  {"shot": "L04", "text": "Y no puedes jugar a los dos con todas tus fuerzas a la vez."},
+  {"shot": "L05", "text": "Imagina a Marcos. Cada decisión suya tiene que pagar esta semana."},
+  {"shot": "L06", "text": "Un encargo rápido, sí. Horas extra, también. Lo que dé dinero hoy."},
+  {"shot": "L07", "text": "Lo que nunca hace es lo que todavía no paga: una audiencia, un producto, algo que se venda sin que él esté delante."},
+  {"shot": "L08", "text": "Diez años después, Marcos ha cobrado más de tres mil veces. Ha trabajado muchísimo. Y cada lunes vuelve a empezar desde cero."},
+  {"shot": "L09", "text": "Pasa porque lo que paga rápido suele pagar una sola vez. Y lo que te hace rico no paga nada durante mucho tiempo... hasta que empieza a pagar siempre."},
+  {"shot": "L10", "text": "Por eso, cuanto más necesitas que el dinero llegue hoy, menos tiempo le das a lo que podría crecer."},
+  {"shot": "L11", "text": "Claro, todos tenemos facturas. A veces toca cobrar ya."},
+  {"shot": "L12", "text": "Pero que el dinero de este mes no te robe lo que podría pagarte el resto de tu vida."}
+ ]
+}

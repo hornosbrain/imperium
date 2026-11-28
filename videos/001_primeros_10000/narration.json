@@ -1,0 +1,20 @@
+{
+ "lang": "es",
+ "voice": {"provider": "fish", "name": "Marcus español", "voice_id": "93dc4e3a1a494d58ad0f50f712b8b152", "model": "s1", "temperature": 0.7, "top_p": 0.7},
+ "tempo": 0.94,
+ "max_gap": 0.6,
+ "lines": [
+  {"shot": "L01", "text": "Tus primeros diez mil euros te van a costar más que los cien mil siguientes."},
+  {"shot": "L02", "text": "La mayoría cree que el dinero crece en línea recta: si diez mil cuestan un año, cien mil costarán diez."},
+  {"shot": "L03", "text": "Hace la cuenta y se rinde antes de empezar."},
+  {"shot": "L04", "text": "Pero el dinero no funciona así."},
+  {"shot": "L05", "text": "Los primeros diez mil cuestan tanto porque empiezas a ciegas: no sabes qué vender, ni a quién, ni si alguien va a pagar."},
+  {"shot": "L06", "text": "Publicas, y no pasa nada. Lanzas, y compran seis personas."},
+  {"shot": "L07", "text": "Parece poco. No lo es."},
+  {"shot": "L08", "text": "Con esas seis ya sabes qué vender, a quién, y que pagan."},
+  {"shot": "L09", "text": "Eso es lo que no se ve desde abajo: mientras llegabas a diez mil, estabas construyendo una máquina."},
+  {"shot": "L10", "text": "Por eso cien mil ya no es una pelea nueva. Es la misma máquina, encendida diez veces."},
+  {"shot": "L11", "text": "Tus primeros diez mil euros no van de dinero."},
+  {"shot": "L12", "text": "Van de dejar de empujar la piedra y construir lo que la mueve por ti."}
+ ]
+}

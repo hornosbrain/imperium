@@ -1,0 +1,88 @@
+{
+ "sounds": [
+  {
+   "name": "As2",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "A#2"
+  },
+  {
+   "name": "C3",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "C3"
+  },
+  {
+   "name": "Ds3",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "D#3"
+  },
+  {
+   "name": "F3",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "F3"
+  },
+  {
+   "name": "G3",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "G3"
+  },
+  {
+   "name": "Gs3",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "G#3"
+  },
+  {
+   "name": "As3",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "A#3"
+  },
+  {
+   "name": "C4",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "C4"
+  },
+  {
+   "name": "D4",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "D4"
+  },
+  {
+   "name": "Ds4",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "D#4"
+  },
+  {
+   "name": "F4",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "F4"
+  },
+  {
+   "name": "G4",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "G4"
+  },
+  {
+   "name": "As4",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "A#4"
+  },
+  {
+   "name": "C5",
+   "want": "a single soft piano note, long and gentle",
+   "sound": "note/felt_piano",
+   "pitch": "C5"
+  }
+ ]
+}

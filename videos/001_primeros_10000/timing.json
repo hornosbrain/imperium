@@ -1,0 +1,1039 @@
+{
+ "voice_wav": "videos/001_primeros_10000/audio/voz.wav",
+ "duration": 58.492,
+ "lines": [
+  {
+   "shot": "L01",
+   "text": "Tus primeros diez mil euros te van a costar más que los cien mil siguientes.",
+   "start": 0.0,
+   "end": 4.136
+  },
+  {
+   "shot": "L02",
+   "text": "La mayoría cree que el dinero crece en línea recta: si diez mil cuestan un año, cien mil costarán diez.",
+   "start": 4.736,
+   "end": 11.25
+  },
+  {
+   "shot": "L03",
+   "text": "Hace la cuenta y se rinde antes de empezar.",
+   "start": 11.85,
+   "end": 14.439
+  },
+  {
+   "shot": "L04",
+   "text": "Pero el dinero no funciona así.",
+   "start": 15.039,
+   "end": 16.793
+  },
+  {
+   "shot": "L05",
+   "text": "Los primeros diez mil cuestan tanto porque empiezas a ciegas: no sabes qué vender, ni a quién, ni si alguien va a pagar.",
+   "start": 17.393,
+   "end": 25.226
+  },
+  {
+   "shot": "L06",
+   "text": "Publicas, y no pasa nada. Lanzas, y compran seis personas.",
+   "start": 25.826,
+   "end": 30.499
+  },
+  {
+   "shot": "L07",
+   "text": "Parece poco. No lo es.",
+   "start": 31.099,
+   "end": 32.952
+  },
+  {
+   "shot": "L08",
+   "text": "Con esas seis ya sabes qué vender, a quién, y que pagan.",
+   "start": 33.552,
+   "end": 37.345
+  },
+  {
+   "shot": "L09",
+   "text": "Eso es lo que no se ve desde abajo: mientras llegabas a diez mil, estabas construyendo una máquina.",
+   "start": 37.945,
+   "end": 44.038
+  },
+  {
+   "shot": "L10",
+   "text": "Por eso cien mil ya no es una pelea nueva. Es la misma máquina, encendida diez veces.",
+   "start": 44.638,
+   "end": 50.802
+  },
+  {
+   "shot": "L11",
+   "text": "Tus primeros diez mil euros no van de dinero.",
+   "start": 51.402,
+   "end": 53.99
+  },
+  {
+   "shot": "L12",
+   "text": "Van de dejar de empujar la piedra y construir lo que la mueve por ti.",
+   "start": 54.59,
+   "end": 58.492
+  }
+ ],
+ "words": [
+  {
+   "line": 0,
+   "w": "Tus",
+   "start": 0.0,
+   "end": 0.203
+  },
+  {
+   "line": 0,
+   "w": "primeros",
+   "start": 0.203,
+   "end": 0.746
+  },
+  {
+   "line": 0,
+   "w": "diez",
+   "start": 0.746,
+   "end": 1.017
+  },
+  {
+   "line": 0,
+   "w": "mil",
+   "start": 1.017,
+   "end": 1.221
+  },
+  {
+   "line": 0,
+   "w": "euros",
+   "start": 1.221,
+   "end": 1.56
+  },
+  {
+   "line": 0,
+   "w": "te",
+   "start": 1.56,
+   "end": 1.695
+  },
+  {
+   "line": 0,
+   "w": "van",
+   "start": 1.695,
+   "end": 1.899
+  },
+  {
+   "line": 0,
+   "w": "a",
+   "start": 1.899,
+   "end": 1.966
+  },
+  {
+   "line": 0,
+   "w": "costar",
+   "start": 1.966,
+   "end": 2.373
+  },
+  {
+   "line": 0,
+   "w": "más",
+   "start": 2.373,
+   "end": 2.577
+  },
+  {
+   "line": 0,
+   "w": "que",
+   "start": 2.577,
+   "end": 2.78
+  },
+  {
+   "line": 0,
+   "w": "los",
+   "start": 2.78,
+   "end": 2.984
+  },
+  {
+   "line": 0,
+   "w": "cien",
+   "start": 2.984,
+   "end": 3.255
+  },
+  {
+   "line": 0,
+   "w": "mil",
+   "start": 3.255,
+   "end": 3.458
+  },
+  {
+   "line": 0,
+   "w": "siguientes.",
+   "start": 3.458,
+   "end": 4.136
+  },
+  {
+   "line": 1,
+   "w": "La",
+   "start": 4.736,
+   "end": 4.879
+  },
+  {
+   "line": 1,
+   "w": "mayoría",
+   "start": 4.879,
+   "end": 5.381
+  },
+  {
+   "line": 1,
+   "w": "cree",
+   "start": 5.381,
+   "end": 5.668
+  },
+  {
+   "line": 1,
+   "w": "que",
+   "start": 5.668,
+   "end": 5.883
+  },
+  {
+   "line": 1,
+   "w": "el",
+   "start": 5.883,
+   "end": 6.027
+  },
+  {
+   "line": 1,
+   "w": "dinero",
+   "start": 6.027,
+   "end": 6.457
+  },
+  {
+   "line": 1,
+   "w": "crece",
+   "start": 6.457,
+   "end": 6.816
+  },
+  {
+   "line": 1,
+   "w": "en",
+   "start": 6.816,
+   "end": 6.959
+  },
+  {
+   "line": 1,
+   "w": "línea",
+   "start": 6.959,
+   "end": 7.317
+  },
+  {
+   "line": 1,
+   "w": "recta:",
+   "start": 7.317,
+   "end": 7.676
+  },
+  {
+   "line": 1,
+   "w": "si",
+   "start": 8.046,
+   "end": 8.199
+  },
+  {
+   "line": 1,
+   "w": "diez",
+   "start": 8.199,
+   "end": 8.506
+  },
+  {
+   "line": 1,
+   "w": "mil",
+   "start": 8.506,
+   "end": 8.736
+  },
+  {
+   "line": 1,
+   "w": "cuestan",
+   "start": 8.736,
+   "end": 9.273
+  },
+  {
+   "line": 1,
+   "w": "un",
+   "start": 9.273,
+   "end": 9.426
+  },
+  {
+   "line": 1,
+   "w": "año,",
+   "start": 9.426,
+   "end": 9.656
+  },
+  {
+   "line": 1,
+   "w": "cien",
+   "start": 9.746,
+   "end": 10.063
+  },
+  {
+   "line": 1,
+   "w": "mil",
+   "start": 10.063,
+   "end": 10.3
+  },
+  {
+   "line": 1,
+   "w": "costarán",
+   "start": 10.3,
+   "end": 10.933
+  },
+  {
+   "line": 1,
+   "w": "diez.",
+   "start": 10.933,
+   "end": 11.25
+  },
+  {
+   "line": 2,
+   "w": "Hace",
+   "start": 11.85,
+   "end": 12.155
+  },
+  {
+   "line": 2,
+   "w": "la",
+   "start": 12.155,
+   "end": 12.307
+  },
+  {
+   "line": 2,
+   "w": "cuenta",
+   "start": 12.307,
+   "end": 12.764
+  },
+  {
+   "line": 2,
+   "w": "y",
+   "start": 12.764,
+   "end": 12.84
+  },
+  {
+   "line": 2,
+   "w": "se",
+   "start": 12.84,
+   "end": 12.992
+  },
+  {
+   "line": 2,
+   "w": "rinde",
+   "start": 12.992,
+   "end": 13.373
+  },
+  {
+   "line": 2,
+   "w": "antes",
+   "start": 13.373,
+   "end": 13.753
+  },
+  {
+   "line": 2,
+   "w": "de",
+   "start": 13.753,
+   "end": 13.906
+  },
+  {
+   "line": 2,
+   "w": "empezar.",
+   "start": 13.906,
+   "end": 14.438
+  },
+  {
+   "line": 3,
+   "w": "Pero",
+   "start": 15.039,
+   "end": 15.32
+  },
+  {
+   "line": 3,
+   "w": "el",
+   "start": 15.32,
+   "end": 15.46
+  },
+  {
+   "line": 3,
+   "w": "dinero",
+   "start": 15.46,
+   "end": 15.881
+  },
+  {
+   "line": 3,
+   "w": "no",
+   "start": 15.881,
+   "end": 16.021
+  },
+  {
+   "line": 3,
+   "w": "funciona",
+   "start": 16.021,
+   "end": 16.583
+  },
+  {
+   "line": 3,
+   "w": "así.",
+   "start": 16.583,
+   "end": 16.793
+  },
+  {
+   "line": 4,
+   "w": "Los",
+   "start": 17.393,
+   "end": 17.592
+  },
+  {
+   "line": 4,
+   "w": "primeros",
+   "start": 17.592,
+   "end": 18.124
+  },
+  {
+   "line": 4,
+   "w": "diez",
+   "start": 18.124,
+   "end": 18.39
+  },
+  {
+   "line": 4,
+   "w": "mil",
+   "start": 18.39,
+   "end": 18.589
+  },
+  {
+   "line": 4,
+   "w": "cuestan",
+   "start": 18.589,
+   "end": 19.055
+  },
+  {
+   "line": 4,
+   "w": "tanto",
+   "start": 19.055,
+   "end": 19.387
+  },
+  {
+   "line": 4,
+   "w": "porque",
+   "start": 19.387,
+   "end": 19.786
+  },
+  {
+   "line": 4,
+   "w": "empiezas",
+   "start": 19.786,
+   "end": 20.318
+  },
+  {
+   "line": 4,
+   "w": "a",
+   "start": 20.318,
+   "end": 20.384
+  },
+  {
+   "line": 4,
+   "w": "ciegas:",
+   "start": 20.384,
+   "end": 20.783
+  },
+  {
+   "line": 4,
+   "w": "no",
+   "start": 21.333,
+   "end": 21.478
+  },
+  {
+   "line": 4,
+   "w": "sabes",
+   "start": 21.478,
+   "end": 21.84
+  },
+  {
+   "line": 4,
+   "w": "qué",
+   "start": 21.84,
+   "end": 22.058
+  },
+  {
+   "line": 4,
+   "w": "vender,",
+   "start": 22.058,
+   "end": 22.493
+  },
+  {
+   "line": 4,
+   "w": "ni",
+   "start": 22.843,
+   "end": 22.995
+  },
+  {
+   "line": 4,
+   "w": "a",
+   "start": 22.995,
+   "end": 23.072
+  },
+  {
+   "line": 4,
+   "w": "quién,",
+   "start": 23.072,
+   "end": 23.453
+  },
+  {
+   "line": 4,
+   "w": "ni",
+   "start": 23.763,
+   "end": 23.917
+  },
+  {
+   "line": 4,
+   "w": "si",
+   "start": 23.917,
+   "end": 24.071
+  },
+  {
+   "line": 4,
+   "w": "alguien",
+   "start": 24.071,
+   "end": 24.61
+  },
+  {
+   "line": 4,
+   "w": "va",
+   "start": 24.61,
+   "end": 24.764
+  },
+  {
+   "line": 4,
+   "w": "a",
+   "start": 24.764,
+   "end": 24.841
+  },
+  {
+   "line": 4,
+   "w": "pagar.",
+   "start": 24.841,
+   "end": 25.226
+  },
+  {
+   "line": 5,
+   "w": "Publicas,",
+   "start": 25.826,
+   "end": 26.486
+  },
+  {
+   "line": 5,
+   "w": "y",
+   "start": 26.816,
+   "end": 26.899
+  },
+  {
+   "line": 5,
+   "w": "no",
+   "start": 26.899,
+   "end": 27.064
+  },
+  {
+   "line": 5,
+   "w": "pasa",
+   "start": 27.064,
+   "end": 27.395
+  },
+  {
+   "line": 5,
+   "w": "nada.",
+   "start": 27.395,
+   "end": 27.726
+  },
+  {
+   "line": 5,
+   "w": "Lanzas,",
+   "start": 28.006,
+   "end": 28.656
+  },
+  {
+   "line": 5,
+   "w": "y",
+   "start": 28.966,
+   "end": 29.043
+  },
+  {
+   "line": 5,
+   "w": "compran",
+   "start": 29.043,
+   "end": 29.579
+  },
+  {
+   "line": 5,
+   "w": "seis",
+   "start": 29.579,
+   "end": 29.886
+  },
+  {
+   "line": 5,
+   "w": "personas.",
+   "start": 29.886,
+   "end": 30.499
+  },
+  {
+   "line": 6,
+   "w": "Parece",
+   "start": 31.099,
+   "end": 31.639
+  },
+  {
+   "line": 6,
+   "w": "poco.",
+   "start": 31.639,
+   "end": 31.999
+  },
+  {
+   "line": 6,
+   "w": "No",
+   "start": 32.269,
+   "end": 32.497
+  },
+  {
+   "line": 6,
+   "w": "lo",
+   "start": 32.497,
+   "end": 32.725
+  },
+  {
+   "line": 6,
+   "w": "es.",
+   "start": 32.725,
+   "end": 32.952
+  },
+  {
+   "line": 7,
+   "w": "Con",
+   "start": 33.552,
+   "end": 33.765
+  },
+  {
+   "line": 7,
+   "w": "esas",
+   "start": 33.765,
+   "end": 34.05
+  },
+  {
+   "line": 7,
+   "w": "seis",
+   "start": 34.05,
+   "end": 34.334
+  },
+  {
+   "line": 7,
+   "w": "ya",
+   "start": 34.334,
+   "end": 34.476
+  },
+  {
+   "line": 7,
+   "w": "sabes",
+   "start": 34.476,
+   "end": 34.832
+  },
+  {
+   "line": 7,
+   "w": "qué",
+   "start": 34.832,
+   "end": 35.045
+  },
+  {
+   "line": 7,
+   "w": "vender,",
+   "start": 35.045,
+   "end": 35.472
+  },
+  {
+   "line": 7,
+   "w": "a",
+   "start": 35.822,
+   "end": 35.91
+  },
+  {
+   "line": 7,
+   "w": "quién,",
+   "start": 35.91,
+   "end": 36.352
+  },
+  {
+   "line": 7,
+   "w": "y",
+   "start": 36.612,
+   "end": 36.693
+  },
+  {
+   "line": 7,
+   "w": "que",
+   "start": 36.693,
+   "end": 36.938
+  },
+  {
+   "line": 7,
+   "w": "pagan.",
+   "start": 36.938,
+   "end": 37.344
+  },
+  {
+   "line": 8,
+   "w": "Eso",
+   "start": 37.945,
+   "end": 38.154
+  },
+  {
+   "line": 8,
+   "w": "es",
+   "start": 38.154,
+   "end": 38.293
+  },
+  {
+   "line": 8,
+   "w": "lo",
+   "start": 38.293,
+   "end": 38.432
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 38.432,
+   "end": 38.641
+  },
+  {
+   "line": 8,
+   "w": "no",
+   "start": 38.641,
+   "end": 38.78
+  },
+  {
+   "line": 8,
+   "w": "se",
+   "start": 38.78,
+   "end": 38.92
+  },
+  {
+   "line": 8,
+   "w": "ve",
+   "start": 38.92,
+   "end": 39.059
+  },
+  {
+   "line": 8,
+   "w": "desde",
+   "start": 39.059,
+   "end": 39.407
+  },
+  {
+   "line": 8,
+   "w": "abajo:",
+   "start": 39.407,
+   "end": 39.755
+  },
+  {
+   "line": 8,
+   "w": "mientras",
+   "start": 40.265,
+   "end": 40.758
+  },
+  {
+   "line": 8,
+   "w": "llegabas",
+   "start": 40.758,
+   "end": 41.252
+  },
+  {
+   "line": 8,
+   "w": "a",
+   "start": 41.252,
+   "end": 41.313
+  },
+  {
+   "line": 8,
+   "w": "diez",
+   "start": 41.313,
+   "end": 41.56
+  },
+  {
+   "line": 8,
+   "w": "mil,",
+   "start": 41.56,
+   "end": 41.745
+  },
+  {
+   "line": 8,
+   "w": "estabas",
+   "start": 42.075,
+   "end": 42.549
+  },
+  {
+   "line": 8,
+   "w": "construyendo",
+   "start": 42.549,
+   "end": 43.361
+  },
+  {
+   "line": 8,
+   "w": "una",
+   "start": 43.361,
+   "end": 43.565
+  },
+  {
+   "line": 8,
+   "w": "máquina.",
+   "start": 43.565,
+   "end": 44.039
+  },
+  {
+   "line": 9,
+   "w": "Por",
+   "start": 44.638,
+   "end": 44.885
+  },
+  {
+   "line": 9,
+   "w": "eso",
+   "start": 44.885,
+   "end": 45.131
+  },
+  {
+   "line": 9,
+   "w": "cien",
+   "start": 45.131,
+   "end": 45.46
+  },
+  {
+   "line": 9,
+   "w": "mil",
+   "start": 45.46,
+   "end": 45.706
+  },
+  {
+   "line": 9,
+   "w": "ya",
+   "start": 45.706,
+   "end": 45.871
+  },
+  {
+   "line": 9,
+   "w": "no",
+   "start": 45.871,
+   "end": 46.035
+  },
+  {
+   "line": 9,
+   "w": "es",
+   "start": 46.035,
+   "end": 46.2
+  },
+  {
+   "line": 9,
+   "w": "una",
+   "start": 46.2,
+   "end": 46.446
+  },
+  {
+   "line": 9,
+   "w": "pelea",
+   "start": 46.446,
+   "end": 46.857
+  },
+  {
+   "line": 9,
+   "w": "nueva.",
+   "start": 46.857,
+   "end": 47.268
+  },
+  {
+   "line": 9,
+   "w": "Es",
+   "start": 47.758,
+   "end": 47.909
+  },
+  {
+   "line": 9,
+   "w": "la",
+   "start": 47.909,
+   "end": 48.06
+  },
+  {
+   "line": 9,
+   "w": "misma",
+   "start": 48.06,
+   "end": 48.439
+  },
+  {
+   "line": 9,
+   "w": "máquina,",
+   "start": 48.439,
+   "end": 48.968
+  },
+  {
+   "line": 9,
+   "w": "encendida",
+   "start": 49.338,
+   "end": 50.07
+  },
+  {
+   "line": 9,
+   "w": "diez",
+   "start": 50.07,
+   "end": 50.395
+  },
+  {
+   "line": 9,
+   "w": "veces.",
+   "start": 50.395,
+   "end": 50.802
+  },
+  {
+   "line": 10,
+   "w": "Tus",
+   "start": 51.402,
+   "end": 51.618
+  },
+  {
+   "line": 10,
+   "w": "primeros",
+   "start": 51.618,
+   "end": 52.193
+  },
+  {
+   "line": 10,
+   "w": "diez",
+   "start": 52.193,
+   "end": 52.48
+  },
+  {
+   "line": 10,
+   "w": "mil",
+   "start": 52.48,
+   "end": 52.696
+  },
+  {
+   "line": 10,
+   "w": "euros",
+   "start": 52.696,
+   "end": 53.055
+  },
+  {
+   "line": 10,
+   "w": "no",
+   "start": 53.055,
+   "end": 53.199
+  },
+  {
+   "line": 10,
+   "w": "van",
+   "start": 53.199,
+   "end": 53.415
+  },
+  {
+   "line": 10,
+   "w": "de",
+   "start": 53.415,
+   "end": 53.558
+  },
+  {
+   "line": 10,
+   "w": "dinero.",
+   "start": 53.558,
+   "end": 53.99
+  },
+  {
+   "line": 11,
+   "w": "Van",
+   "start": 54.59,
+   "end": 54.807
+  },
+  {
+   "line": 11,
+   "w": "de",
+   "start": 54.807,
+   "end": 54.951
+  },
+  {
+   "line": 11,
+   "w": "dejar",
+   "start": 54.951,
+   "end": 55.313
+  },
+  {
+   "line": 11,
+   "w": "de",
+   "start": 55.313,
+   "end": 55.457
+  },
+  {
+   "line": 11,
+   "w": "empujar",
+   "start": 55.457,
+   "end": 55.963
+  },
+  {
+   "line": 11,
+   "w": "la",
+   "start": 55.963,
+   "end": 56.108
+  },
+  {
+   "line": 11,
+   "w": "piedra",
+   "start": 56.108,
+   "end": 56.541
+  },
+  {
+   "line": 11,
+   "w": "y",
+   "start": 56.541,
+   "end": 56.613
+  },
+  {
+   "line": 11,
+   "w": "construir",
+   "start": 56.613,
+   "end": 57.264
+  },
+  {
+   "line": 11,
+   "w": "lo",
+   "start": 57.264,
+   "end": 57.408
+  },
+  {
+   "line": 11,
+   "w": "que",
+   "start": 57.408,
+   "end": 57.625
+  },
+  {
+   "line": 11,
+   "w": "la",
+   "start": 57.625,
+   "end": 57.77
+  },
+  {
+   "line": 11,
+   "w": "mueve",
+   "start": 57.77,
+   "end": 58.131
+  },
+  {
+   "line": 11,
+   "w": "por",
+   "start": 58.131,
+   "end": 58.348
+  },
+  {
+   "line": 11,
+   "w": "ti.",
+   "start": 58.348,
+   "end": 58.492
+  }
+ ],
+ "engine": "fish",
+ "voice": "Marcus español",
+ "blocks": 12,
+ "cache_hits": 12,
+ "chars_sent": 0
+}

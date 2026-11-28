@@ -1,0 +1,1339 @@
+{
+ "voice_wav": "videos/002_ganar_no_es_rico/audio/voz.wav",
+ "duration": 71.501,
+ "lines": [
+  {
+   "shot": "L01",
+   "text": "Cuanto más corres detrás del dinero, más lejos te queda hacerte rico.",
+   "start": 0.0,
+   "end": 4.226
+  },
+  {
+   "shot": "L02",
+   "text": "La mayoría cree que ganar dinero y hacerse rico son lo mismo. No lo son. Son dos juegos distintos.",
+   "start": 4.576,
+   "end": 11.035
+  },
+  {
+   "shot": "L03",
+   "text": "Ganar dinero es cobrar cuanto antes. Hacerse rico es tener algo que te sigue pagando cuando ya no estás trabajando.",
+   "start": 11.385,
+   "end": 18.301
+  },
+  {
+   "shot": "L04",
+   "text": "Y no puedes jugar a los dos con todas tus fuerzas a la vez.",
+   "start": 18.651,
+   "end": 21.831
+  },
+  {
+   "shot": "L05",
+   "text": "Imagina a Marcos. Cada decisión suya tiene que pagar esta semana.",
+   "start": 22.181,
+   "end": 26.31
+  },
+  {
+   "shot": "L06",
+   "text": "Un encargo rápido, sí. Horas extra, también. Lo que dé dinero hoy.",
+   "start": 26.66,
+   "end": 31.352
+  },
+  {
+   "shot": "L07",
+   "text": "Lo que nunca hace es lo que todavía no paga: una audiencia, un producto, algo que se venda sin que él esté delante.",
+   "start": 31.702,
+   "end": 38.766
+  },
+  {
+   "shot": "L08",
+   "text": "Diez años después, Marcos ha cobrado más de tres mil veces. Ha trabajado muchísimo. Y cada lunes vuelve a empezar desde cero.",
+   "start": 39.116,
+   "end": 47.135
+  },
+  {
+   "shot": "L09",
+   "text": "Pasa porque lo que paga rápido suele pagar una sola vez. Y lo que te hace rico no paga nada durante mucho tiempo... hasta que empieza a pagar siempre.",
+   "start": 47.485,
+   "end": 56.728
+  },
+  {
+   "shot": "L10",
+   "text": "Por eso, cuanto más necesitas que el dinero llegue hoy, menos tiempo le das a lo que podría crecer.",
+   "start": 57.078,
+   "end": 62.654
+  },
+  {
+   "shot": "L11",
+   "text": "Claro, todos tenemos facturas. A veces toca cobrar ya.",
+   "start": 63.004,
+   "end": 66.776
+  },
+  {
+   "shot": "L12",
+   "text": "Pero que el dinero de este mes no te robe lo que podría pagarte el resto de tu vida.",
+   "start": 67.126,
+   "end": 71.501
+  }
+ ],
+ "words": [
+  {
+   "line": 0,
+   "w": "Cuanto",
+   "start": 0.0,
+   "end": 0.378
+  },
+  {
+   "line": 0,
+   "w": "más",
+   "start": 0.378,
+   "end": 0.567
+  },
+  {
+   "line": 0,
+   "w": "corres",
+   "start": 0.567,
+   "end": 0.945
+  },
+  {
+   "line": 0,
+   "w": "detrás",
+   "start": 0.945,
+   "end": 1.323
+  },
+  {
+   "line": 0,
+   "w": "del",
+   "start": 1.323,
+   "end": 1.512
+  },
+  {
+   "line": 0,
+   "w": "dinero,",
+   "start": 1.512,
+   "end": 1.89
+  },
+  {
+   "line": 0,
+   "w": "más",
+   "start": 2.29,
+   "end": 2.513
+  },
+  {
+   "line": 0,
+   "w": "lejos",
+   "start": 2.513,
+   "end": 2.886
+  },
+  {
+   "line": 0,
+   "w": "te",
+   "start": 2.886,
+   "end": 3.035
+  },
+  {
+   "line": 0,
+   "w": "queda",
+   "start": 3.035,
+   "end": 3.407
+  },
+  {
+   "line": 0,
+   "w": "hacerte",
+   "start": 3.407,
+   "end": 3.928
+  },
+  {
+   "line": 0,
+   "w": "rico.",
+   "start": 3.928,
+   "end": 4.226
+  },
+  {
+   "line": 1,
+   "w": "La",
+   "start": 4.576,
+   "end": 4.715
+  },
+  {
+   "line": 1,
+   "w": "mayoría",
+   "start": 4.715,
+   "end": 5.2
+  },
+  {
+   "line": 1,
+   "w": "cree",
+   "start": 5.2,
+   "end": 5.478
+  },
+  {
+   "line": 1,
+   "w": "que",
+   "start": 5.478,
+   "end": 5.686
+  },
+  {
+   "line": 1,
+   "w": "ganar",
+   "start": 5.686,
+   "end": 6.033
+  },
+  {
+   "line": 1,
+   "w": "dinero",
+   "start": 6.033,
+   "end": 6.449
+  },
+  {
+   "line": 1,
+   "w": "y",
+   "start": 6.449,
+   "end": 6.519
+  },
+  {
+   "line": 1,
+   "w": "hacerse",
+   "start": 6.519,
+   "end": 7.005
+  },
+  {
+   "line": 1,
+   "w": "rico",
+   "start": 7.005,
+   "end": 7.282
+  },
+  {
+   "line": 1,
+   "w": "son",
+   "start": 7.282,
+   "end": 7.49
+  },
+  {
+   "line": 1,
+   "w": "lo",
+   "start": 7.49,
+   "end": 7.629
+  },
+  {
+   "line": 1,
+   "w": "mismo.",
+   "start": 7.629,
+   "end": 7.976
+  },
+  {
+   "line": 1,
+   "w": "No",
+   "start": 8.506,
+   "end": 8.695
+  },
+  {
+   "line": 1,
+   "w": "lo",
+   "start": 8.695,
+   "end": 8.883
+  },
+  {
+   "line": 1,
+   "w": "son.",
+   "start": 8.883,
+   "end": 9.166
+  },
+  {
+   "line": 1,
+   "w": "Son",
+   "start": 9.576,
+   "end": 9.784
+  },
+  {
+   "line": 1,
+   "w": "dos",
+   "start": 9.784,
+   "end": 9.993
+  },
+  {
+   "line": 1,
+   "w": "juegos",
+   "start": 9.993,
+   "end": 10.41
+  },
+  {
+   "line": 1,
+   "w": "distintos.",
+   "start": 10.41,
+   "end": 11.035
+  },
+  {
+   "line": 2,
+   "w": "Ganar",
+   "start": 11.385,
+   "end": 11.747
+  },
+  {
+   "line": 2,
+   "w": "dinero",
+   "start": 11.747,
+   "end": 12.181
+  },
+  {
+   "line": 2,
+   "w": "es",
+   "start": 12.181,
+   "end": 12.325
+  },
+  {
+   "line": 2,
+   "w": "cobrar",
+   "start": 12.325,
+   "end": 12.759
+  },
+  {
+   "line": 2,
+   "w": "cuanto",
+   "start": 12.759,
+   "end": 13.193
+  },
+  {
+   "line": 2,
+   "w": "antes.",
+   "start": 13.193,
+   "end": 13.555
+  },
+  {
+   "line": 2,
+   "w": "Hacerse",
+   "start": 14.135,
+   "end": 14.591
+  },
+  {
+   "line": 2,
+   "w": "rico",
+   "start": 14.591,
+   "end": 14.851
+  },
+  {
+   "line": 2,
+   "w": "es",
+   "start": 14.851,
+   "end": 14.981
+  },
+  {
+   "line": 2,
+   "w": "tener",
+   "start": 14.981,
+   "end": 15.307
+  },
+  {
+   "line": 2,
+   "w": "algo",
+   "start": 15.307,
+   "end": 15.567
+  },
+  {
+   "line": 2,
+   "w": "que",
+   "start": 15.567,
+   "end": 15.762
+  },
+  {
+   "line": 2,
+   "w": "te",
+   "start": 15.762,
+   "end": 15.892
+  },
+  {
+   "line": 2,
+   "w": "sigue",
+   "start": 15.892,
+   "end": 16.218
+  },
+  {
+   "line": 2,
+   "w": "pagando",
+   "start": 16.218,
+   "end": 16.674
+  },
+  {
+   "line": 2,
+   "w": "cuando",
+   "start": 16.674,
+   "end": 17.064
+  },
+  {
+   "line": 2,
+   "w": "ya",
+   "start": 17.064,
+   "end": 17.194
+  },
+  {
+   "line": 2,
+   "w": "no",
+   "start": 17.194,
+   "end": 17.324
+  },
+  {
+   "line": 2,
+   "w": "estás",
+   "start": 17.324,
+   "end": 17.65
+  },
+  {
+   "line": 2,
+   "w": "trabajando.",
+   "start": 17.65,
+   "end": 18.301
+  },
+  {
+   "line": 3,
+   "w": "Y",
+   "start": 18.651,
+   "end": 18.722
+  },
+  {
+   "line": 3,
+   "w": "no",
+   "start": 18.722,
+   "end": 18.863
+  },
+  {
+   "line": 3,
+   "w": "puedes",
+   "start": 18.863,
+   "end": 19.287
+  },
+  {
+   "line": 3,
+   "w": "jugar",
+   "start": 19.287,
+   "end": 19.64
+  },
+  {
+   "line": 3,
+   "w": "a",
+   "start": 19.64,
+   "end": 19.711
+  },
+  {
+   "line": 3,
+   "w": "los",
+   "start": 19.711,
+   "end": 19.923
+  },
+  {
+   "line": 3,
+   "w": "dos",
+   "start": 19.923,
+   "end": 20.135
+  },
+  {
+   "line": 3,
+   "w": "con",
+   "start": 20.135,
+   "end": 20.347
+  },
+  {
+   "line": 3,
+   "w": "todas",
+   "start": 20.347,
+   "end": 20.7
+  },
+  {
+   "line": 3,
+   "w": "tus",
+   "start": 20.7,
+   "end": 20.912
+  },
+  {
+   "line": 3,
+   "w": "fuerzas",
+   "start": 20.912,
+   "end": 21.407
+  },
+  {
+   "line": 3,
+   "w": "a",
+   "start": 21.407,
+   "end": 21.478
+  },
+  {
+   "line": 3,
+   "w": "la",
+   "start": 21.478,
+   "end": 21.619
+  },
+  {
+   "line": 3,
+   "w": "vez.",
+   "start": 21.619,
+   "end": 21.831
+  },
+  {
+   "line": 4,
+   "w": "Imagina",
+   "start": 22.181,
+   "end": 22.736
+  },
+  {
+   "line": 4,
+   "w": "a",
+   "start": 22.736,
+   "end": 22.815
+  },
+  {
+   "line": 4,
+   "w": "Marcos.",
+   "start": 22.815,
+   "end": 23.291
+  },
+  {
+   "line": 4,
+   "w": "Cada",
+   "start": 23.691,
+   "end": 23.96
+  },
+  {
+   "line": 4,
+   "w": "decisión",
+   "start": 23.96,
+   "end": 24.497
+  },
+  {
+   "line": 4,
+   "w": "suya",
+   "start": 24.497,
+   "end": 24.766
+  },
+  {
+   "line": 4,
+   "w": "tiene",
+   "start": 24.766,
+   "end": 25.102
+  },
+  {
+   "line": 4,
+   "w": "que",
+   "start": 25.102,
+   "end": 25.303
+  },
+  {
+   "line": 4,
+   "w": "pagar",
+   "start": 25.303,
+   "end": 25.639
+  },
+  {
+   "line": 4,
+   "w": "esta",
+   "start": 25.639,
+   "end": 25.908
+  },
+  {
+   "line": 4,
+   "w": "semana.",
+   "start": 25.908,
+   "end": 26.311
+  },
+  {
+   "line": 5,
+   "w": "Un",
+   "start": 26.66,
+   "end": 26.848
+  },
+  {
+   "line": 5,
+   "w": "encargo",
+   "start": 26.848,
+   "end": 27.505
+  },
+  {
+   "line": 5,
+   "w": "rápido,",
+   "start": 27.505,
+   "end": 28.068
+  },
+  {
+   "line": 5,
+   "w": "sí.",
+   "start": 28.068,
+   "end": 28.255
+  },
+  {
+   "line": 5,
+   "w": "Horas",
+   "start": 28.255,
+   "end": 28.725
+  },
+  {
+   "line": 5,
+   "w": "extra,",
+   "start": 28.725,
+   "end": 29.194
+  },
+  {
+   "line": 5,
+   "w": "también.",
+   "start": 29.194,
+   "end": 29.851
+  },
+  {
+   "line": 5,
+   "w": "Lo",
+   "start": 29.851,
+   "end": 30.038
+  },
+  {
+   "line": 5,
+   "w": "que",
+   "start": 30.038,
+   "end": 30.32
+  },
+  {
+   "line": 5,
+   "w": "dé",
+   "start": 30.32,
+   "end": 30.507
+  },
+  {
+   "line": 5,
+   "w": "dinero",
+   "start": 30.507,
+   "end": 31.071
+  },
+  {
+   "line": 5,
+   "w": "hoy.",
+   "start": 31.071,
+   "end": 31.352
+  },
+  {
+   "line": 6,
+   "w": "Lo",
+   "start": 31.702,
+   "end": 31.837
+  },
+  {
+   "line": 6,
+   "w": "que",
+   "start": 31.837,
+   "end": 32.04
+  },
+  {
+   "line": 6,
+   "w": "nunca",
+   "start": 32.04,
+   "end": 32.378
+  },
+  {
+   "line": 6,
+   "w": "hace",
+   "start": 32.378,
+   "end": 32.649
+  },
+  {
+   "line": 6,
+   "w": "es",
+   "start": 32.649,
+   "end": 32.784
+  },
+  {
+   "line": 6,
+   "w": "lo",
+   "start": 32.784,
+   "end": 32.92
+  },
+  {
+   "line": 6,
+   "w": "que",
+   "start": 32.92,
+   "end": 33.123
+  },
+  {
+   "line": 6,
+   "w": "todavía",
+   "start": 33.123,
+   "end": 33.596
+  },
+  {
+   "line": 6,
+   "w": "no",
+   "start": 33.596,
+   "end": 33.731
+  },
+  {
+   "line": 6,
+   "w": "paga:",
+   "start": 33.731,
+   "end": 34.002
+  },
+  {
+   "line": 6,
+   "w": "una",
+   "start": 34.312,
+   "end": 34.51
+  },
+  {
+   "line": 6,
+   "w": "audiencia,",
+   "start": 34.51,
+   "end": 35.102
+  },
+  {
+   "line": 6,
+   "w": "un",
+   "start": 35.462,
+   "end": 35.62
+  },
+  {
+   "line": 6,
+   "w": "producto,",
+   "start": 35.62,
+   "end": 36.252
+  },
+  {
+   "line": 6,
+   "w": "algo",
+   "start": 36.622,
+   "end": 36.882
+  },
+  {
+   "line": 6,
+   "w": "que",
+   "start": 36.882,
+   "end": 37.077
+  },
+  {
+   "line": 6,
+   "w": "se",
+   "start": 37.077,
+   "end": 37.207
+  },
+  {
+   "line": 6,
+   "w": "venda",
+   "start": 37.207,
+   "end": 37.531
+  },
+  {
+   "line": 6,
+   "w": "sin",
+   "start": 37.531,
+   "end": 37.726
+  },
+  {
+   "line": 6,
+   "w": "que",
+   "start": 37.726,
+   "end": 37.921
+  },
+  {
+   "line": 6,
+   "w": "él",
+   "start": 37.921,
+   "end": 38.051
+  },
+  {
+   "line": 6,
+   "w": "esté",
+   "start": 38.051,
+   "end": 38.311
+  },
+  {
+   "line": 6,
+   "w": "delante.",
+   "start": 38.311,
+   "end": 38.766
+  },
+  {
+   "line": 7,
+   "w": "Diez",
+   "start": 39.116,
+   "end": 39.417
+  },
+  {
+   "line": 7,
+   "w": "años",
+   "start": 39.417,
+   "end": 39.719
+  },
+  {
+   "line": 7,
+   "w": "después,",
+   "start": 39.719,
+   "end": 40.246
+  },
+  {
+   "line": 7,
+   "w": "Marcos",
+   "start": 40.556,
+   "end": 40.989
+  },
+  {
+   "line": 7,
+   "w": "ha",
+   "start": 40.989,
+   "end": 41.133
+  },
+  {
+   "line": 7,
+   "w": "cobrado",
+   "start": 41.133,
+   "end": 41.639
+  },
+  {
+   "line": 7,
+   "w": "más",
+   "start": 41.639,
+   "end": 41.855
+  },
+  {
+   "line": 7,
+   "w": "de",
+   "start": 41.855,
+   "end": 42.0
+  },
+  {
+   "line": 7,
+   "w": "tres",
+   "start": 42.0,
+   "end": 42.288
+  },
+  {
+   "line": 7,
+   "w": "mil",
+   "start": 42.288,
+   "end": 42.505
+  },
+  {
+   "line": 7,
+   "w": "veces.",
+   "start": 42.505,
+   "end": 42.866
+  },
+  {
+   "line": 7,
+   "w": "Ha",
+   "start": 43.336,
+   "end": 43.469
+  },
+  {
+   "line": 7,
+   "w": "trabajado",
+   "start": 43.469,
+   "end": 44.067
+  },
+  {
+   "line": 7,
+   "w": "muchísimo.",
+   "start": 44.067,
+   "end": 44.666
+  },
+  {
+   "line": 7,
+   "w": "Y",
+   "start": 45.026,
+   "end": 45.09
+  },
+  {
+   "line": 7,
+   "w": "cada",
+   "start": 45.09,
+   "end": 45.346
+  },
+  {
+   "line": 7,
+   "w": "lunes",
+   "start": 45.346,
+   "end": 45.665
+  },
+  {
+   "line": 7,
+   "w": "vuelve",
+   "start": 45.665,
+   "end": 46.049
+  },
+  {
+   "line": 7,
+   "w": "a",
+   "start": 46.049,
+   "end": 46.113
+  },
+  {
+   "line": 7,
+   "w": "empezar",
+   "start": 46.113,
+   "end": 46.56
+  },
+  {
+   "line": 7,
+   "w": "desde",
+   "start": 46.56,
+   "end": 46.88
+  },
+  {
+   "line": 7,
+   "w": "cero.",
+   "start": 46.88,
+   "end": 47.135
+  },
+  {
+   "line": 8,
+   "w": "Pasa",
+   "start": 47.485,
+   "end": 47.78
+  },
+  {
+   "line": 8,
+   "w": "porque",
+   "start": 47.78,
+   "end": 48.223
+  },
+  {
+   "line": 8,
+   "w": "lo",
+   "start": 48.223,
+   "end": 48.37
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 48.37,
+   "end": 48.592
+  },
+  {
+   "line": 8,
+   "w": "paga",
+   "start": 48.592,
+   "end": 48.887
+  },
+  {
+   "line": 8,
+   "w": "rápido",
+   "start": 48.887,
+   "end": 49.329
+  },
+  {
+   "line": 8,
+   "w": "suele",
+   "start": 49.329,
+   "end": 49.698
+  },
+  {
+   "line": 8,
+   "w": "pagar",
+   "start": 49.698,
+   "end": 50.067
+  },
+  {
+   "line": 8,
+   "w": "una",
+   "start": 50.067,
+   "end": 50.289
+  },
+  {
+   "line": 8,
+   "w": "sola",
+   "start": 50.289,
+   "end": 50.584
+  },
+  {
+   "line": 8,
+   "w": "vez.",
+   "start": 50.584,
+   "end": 50.805
+  },
+  {
+   "line": 8,
+   "w": "Y",
+   "start": 51.315,
+   "end": 51.386
+  },
+  {
+   "line": 8,
+   "w": "lo",
+   "start": 51.386,
+   "end": 51.527
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 51.527,
+   "end": 51.739
+  },
+  {
+   "line": 8,
+   "w": "te",
+   "start": 51.739,
+   "end": 51.88
+  },
+  {
+   "line": 8,
+   "w": "hace",
+   "start": 51.88,
+   "end": 52.163
+  },
+  {
+   "line": 8,
+   "w": "rico",
+   "start": 52.163,
+   "end": 52.446
+  },
+  {
+   "line": 8,
+   "w": "no",
+   "start": 52.446,
+   "end": 52.587
+  },
+  {
+   "line": 8,
+   "w": "paga",
+   "start": 52.587,
+   "end": 52.87
+  },
+  {
+   "line": 8,
+   "w": "nada",
+   "start": 52.87,
+   "end": 53.153
+  },
+  {
+   "line": 8,
+   "w": "durante",
+   "start": 53.153,
+   "end": 53.648
+  },
+  {
+   "line": 8,
+   "w": "mucho",
+   "start": 53.648,
+   "end": 54.001
+  },
+  {
+   "line": 8,
+   "w": "tiempo...",
+   "start": 54.001,
+   "end": 54.425
+  },
+  {
+   "line": 8,
+   "w": "hasta",
+   "start": 54.915,
+   "end": 55.239
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 55.239,
+   "end": 55.433
+  },
+  {
+   "line": 8,
+   "w": "empieza",
+   "start": 55.433,
+   "end": 55.886
+  },
+  {
+   "line": 8,
+   "w": "a",
+   "start": 55.886,
+   "end": 55.951
+  },
+  {
+   "line": 8,
+   "w": "pagar",
+   "start": 55.951,
+   "end": 56.274
+  },
+  {
+   "line": 8,
+   "w": "siempre.",
+   "start": 56.274,
+   "end": 56.727
+  },
+  {
+   "line": 9,
+   "w": "Por",
+   "start": 57.078,
+   "end": 57.292
+  },
+  {
+   "line": 9,
+   "w": "eso,",
+   "start": 57.292,
+   "end": 57.507
+  },
+  {
+   "line": 9,
+   "w": "cuanto",
+   "start": 57.507,
+   "end": 57.936
+  },
+  {
+   "line": 9,
+   "w": "más",
+   "start": 57.936,
+   "end": 58.15
+  },
+  {
+   "line": 9,
+   "w": "necesitas",
+   "start": 58.15,
+   "end": 58.794
+  },
+  {
+   "line": 9,
+   "w": "que",
+   "start": 58.794,
+   "end": 59.008
+  },
+  {
+   "line": 9,
+   "w": "el",
+   "start": 59.008,
+   "end": 59.151
+  },
+  {
+   "line": 9,
+   "w": "dinero",
+   "start": 59.151,
+   "end": 59.58
+  },
+  {
+   "line": 9,
+   "w": "llegue",
+   "start": 59.58,
+   "end": 60.009
+  },
+  {
+   "line": 9,
+   "w": "hoy,",
+   "start": 60.009,
+   "end": 60.223
+  },
+  {
+   "line": 9,
+   "w": "menos",
+   "start": 60.223,
+   "end": 60.581
+  },
+  {
+   "line": 9,
+   "w": "tiempo",
+   "start": 60.581,
+   "end": 61.01
+  },
+  {
+   "line": 9,
+   "w": "le",
+   "start": 61.01,
+   "end": 61.153
+  },
+  {
+   "line": 9,
+   "w": "das",
+   "start": 61.153,
+   "end": 61.367
+  },
+  {
+   "line": 9,
+   "w": "a",
+   "start": 61.367,
+   "end": 61.439
+  },
+  {
+   "line": 9,
+   "w": "lo",
+   "start": 61.439,
+   "end": 61.582
+  },
+  {
+   "line": 9,
+   "w": "que",
+   "start": 61.582,
+   "end": 61.796
+  },
+  {
+   "line": 9,
+   "w": "podría",
+   "start": 61.796,
+   "end": 62.225
+  },
+  {
+   "line": 9,
+   "w": "crecer.",
+   "start": 62.225,
+   "end": 62.654
+  },
+  {
+   "line": 10,
+   "w": "Claro,",
+   "start": 63.004,
+   "end": 63.424
+  },
+  {
+   "line": 10,
+   "w": "todos",
+   "start": 63.744,
+   "end": 64.061
+  },
+  {
+   "line": 10,
+   "w": "tenemos",
+   "start": 64.061,
+   "end": 64.506
+  },
+  {
+   "line": 10,
+   "w": "facturas.",
+   "start": 64.506,
+   "end": 65.014
+  },
+  {
+   "line": 10,
+   "w": "A",
+   "start": 65.344,
+   "end": 65.424
+  },
+  {
+   "line": 10,
+   "w": "veces",
+   "start": 65.424,
+   "end": 65.821
+  },
+  {
+   "line": 10,
+   "w": "toca",
+   "start": 65.821,
+   "end": 66.14
+  },
+  {
+   "line": 10,
+   "w": "cobrar",
+   "start": 66.14,
+   "end": 66.617
+  },
+  {
+   "line": 10,
+   "w": "ya.",
+   "start": 66.617,
+   "end": 66.776
+  },
+  {
+   "line": 11,
+   "w": "Pero",
+   "start": 67.126,
+   "end": 67.395
+  },
+  {
+   "line": 11,
+   "w": "que",
+   "start": 67.395,
+   "end": 67.597
+  },
+  {
+   "line": 11,
+   "w": "el",
+   "start": 67.597,
+   "end": 67.732
+  },
+  {
+   "line": 11,
+   "w": "dinero",
+   "start": 67.732,
+   "end": 68.136
+  },
+  {
+   "line": 11,
+   "w": "de",
+   "start": 68.136,
+   "end": 68.27
+  },
+  {
+   "line": 11,
+   "w": "este",
+   "start": 68.27,
+   "end": 68.54
+  },
+  {
+   "line": 11,
+   "w": "mes",
+   "start": 68.54,
+   "end": 68.742
+  },
+  {
+   "line": 11,
+   "w": "no",
+   "start": 68.742,
+   "end": 68.876
+  },
+  {
+   "line": 11,
+   "w": "te",
+   "start": 68.876,
+   "end": 69.011
+  },
+  {
+   "line": 11,
+   "w": "robe",
+   "start": 69.011,
+   "end": 69.28
+  },
+  {
+   "line": 11,
+   "w": "lo",
+   "start": 69.28,
+   "end": 69.415
+  },
+  {
+   "line": 11,
+   "w": "que",
+   "start": 69.415,
+   "end": 69.617
+  },
+  {
+   "line": 11,
+   "w": "podría",
+   "start": 69.617,
+   "end": 70.02
+  },
+  {
+   "line": 11,
+   "w": "pagarte",
+   "start": 70.02,
+   "end": 70.492
+  },
+  {
+   "line": 11,
+   "w": "el",
+   "start": 70.492,
+   "end": 70.626
+  },
+  {
+   "line": 11,
+   "w": "resto",
+   "start": 70.626,
+   "end": 70.963
+  },
+  {
+   "line": 11,
+   "w": "de",
+   "start": 70.963,
+   "end": 71.097
+  },
+  {
+   "line": 11,
+   "w": "tu",
+   "start": 71.097,
+   "end": 71.232
+  },
+  {
+   "line": 11,
+   "w": "vida.",
+   "start": 71.232,
+   "end": 71.501
+  }
+ ],
+ "engine": "fish",
+ "voice": "Marcus español",
+ "blocks": 12,
+ "cache_hits": 0,
+ "chars_sent": 1099
+}

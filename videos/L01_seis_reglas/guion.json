@@ -1,0 +1,72 @@
+{
+ "titulo": "6 reglas del dinero que no te enseñan en el colegio",
+ "voice": {"provider": "fish", "name": "Marcus español", "voice_id": "93dc4e3a1a494d58ad0f50f712b8b152", "model": "s1", "temperature": 0.7, "top_p": 0.7},
+ "gancho": [
+  {"id": "G1", "clip": ["ley004_H.mp4", 34.3], "text": "Hay gente que trabaja más que nadie… y cobra menos que nadie."},
+  {"id": "G2", "clip": ["ley003_H.mp4", 0.2], "text": "Hay quien suspendía todo y acabó ganando más que toda su clase."},
+  {"id": "G3", "clip": ["fab001_H.mp4", 0.3], "text": "Cinco perros podían tirar la valla en una sola noche. Nunca lo hicieron."},
+  {"id": "G4", "clip": ["nvp001_H.mp4", 0.2], "text": "Y dos personas empiezan igual, pero solo una llega al oro."},
+  {"id": "G5", "titulo": true, "text": "Lo que los separa son seis reglas del dinero que nadie te enseña en el colegio."}
+ ],
+ "capitulos": [
+  {"n": 1, "video": "ley001_H.mp4", "props": "videos/001_primeros_10000/props.json", "voz": "propia", "titulo": "TUS PRIMEROS 10.000 €", "text": "Uno. Tus primeros diez mil euros."},
+  {"n": 2, "video": "ley002_H.mp4", "props": "videos/002_ganar_no_es_rico/props.json", "voz": "propia", "titulo": "GANAR NO ES HACERSE RICO", "text": "Dos. Ganar dinero no es hacerse rico."},
+  {"n": 3, "video": "ley003_H.mp4", "props": "videos/003_el_que_mas_falla/props.json", "voz": "nueva", "titulo": "EL QUE MÁS FALLA, GANA", "text": "Tres. El que más falla, gana.",
+   "lineas": [
+    "¿Por qué el que suspendía acabó ganando más que toda su clase?",
+    "Porque el dinero no premia al más listo.",
+    "Premia al que pierde el miedo a fallar.",
+    "En el colegio, cada error te bajaba la nota.",
+    "Así que aprendiste a no fallar nunca.",
+    "Pero fuera del colegio, la regla se da la vuelta.",
+    "Nadie cuenta tus errores. Solo cuenta lo que funciona.",
+    "Lucía abre su primera tienda online.",
+    "Primer producto: cero ventas.",
+    "El segundo: nadie lo mira.",
+    "El tercero vende cuatro. Y ni ella sabe por qué.",
+    "Pero cada intento le enseña qué quiere la gente.",
+    "Fallar solo sale caro si te paras.",
+    "Si sigues, cada fallo se convierte en información.",
+    "Diez intentos son diez lecciones.",
+    "Un expediente perfecto son cero.",
+    "Fallar no es el precio de equivocarte. Es el precio de encontrar lo que funciona.",
+    "Así que falla. Pero falla más rápido."
+   ]},
+  {"n": 4, "video": "fab001_H.mp4", "props": "videos/004_cinco_perros/props.json", "voz": "propia", "titulo": "LOS CINCO PERROS", "text": "Cuatro. Los cinco perros del granjero."},
+  {"n": 5, "video": "ley004_H.mp4", "props": "videos/005_pagan_por_el_problema/props.json", "voz": "nueva", "titulo": "TE PAGAN POR EL PROBLEMA", "text": "Cinco. Te pagan por el problema.",
+   "lineas": [
+    "Te pagan por el problema, no por el esfuerzo.",
+    "Pablo se pasa seis meses creando una app.",
+    "Le mete cuarenta funciones.",
+    "La lanza. Y la pagan cero personas.",
+    "Ana hace una hoja de cálculo en una tarde.",
+    "Le ahorra cinco horas a la semana a un restaurante.",
+    "Y la cobra a cuarenta y nueve euros al mes.",
+    "Treinta restaurantes la pagan. Mil cuatrocientos setenta euros al mes.",
+    "Pablo trabajó más. Ana cobra más.",
+    "Porque el precio no lo pone lo difícil que fue hacerlo.",
+    "Lo pone lo que vale para quien paga.",
+    "Y la gente paga por tres cosas. Por ahorrar tiempo.",
+    "Por quitarse un dolor de cabeza.",
+    "Y por dormir tranquila.",
+    "Antes de construir nada, pregunta: ¿qué le quita el sueño a alguien?",
+    "Ahí está tu idea de negocio.",
+    "Busca el dolor, no la dificultad."
+   ]},
+  {"n": 6, "video": "nvp001_H.mp4", "props": "videos/006_novato_vs_pro/props.json", "voz": "nueva", "titulo": "NOVATO VS PRO", "text": "Seis. Novato contra pro.",
+   "lineas": [
+    "Dos personas empiezan a emprender el mismo día. Solo una llega.",
+    "Uno, la idea. El novato se pasa tres semanas leyendo, buscando la idea perfecta. El pro pregunta a veinte personas qué les cuesta.",
+    "Dos, el producto. El novato lo construye dos meses en secreto. El pro lo vende antes de crearlo: cinco reservas.",
+    "Tres, la marca. El novato paga trescientos euros por un logo. El pro escribe el nombre a mano y sigue.",
+    "Cuatro, el precio. El novato pone el más bajo. El pro lo sube hasta que alguien le dice que no.",
+    "Cinco, el primer no. El novato lo deja. El pro pregunta por qué, y lo arregla con una garantía.",
+    "Día noventa. El novato tiene cero euros. El pro, cinco clientes y setecientos cuarenta y cinco euros.",
+    "El pro no trabaja más. Trabaja en orden."
+   ]}
+ ],
+ "final": [
+  {"id": "F1", "text": "Seis reglas. Ninguna sirve si se queda en la pantalla."},
+  {"id": "F2", "text": "Elige una y aplícala esta semana. Y si quieres la siguiente, la tienes aquí al lado."}
+ ]
+}

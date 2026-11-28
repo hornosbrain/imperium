@@ -1,0 +1,19 @@
+# dependencias
+node_modules/
+
+# renders (se rehacen con Remotion + sonido.py)
+out/
+videos/*/render/*.mp4
+
+# audio intermedio (se rehace con sonido.py; la voz pagada se guarda en voice_cache/)
+videos/*/audio/
+
+# material de referencia de otros canales (no es nuestro)
+referencia/drive/
+
+# varios
+*.log
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
+.env

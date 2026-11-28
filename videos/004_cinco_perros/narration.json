@@ -1,0 +1,23 @@
+{
+ "lang": "es",
+ "voice": {"provider": "fish", "name": "Marcus español", "voice_id": "93dc4e3a1a494d58ad0f50f712b8b152", "model": "s1", "temperature": 0.5, "top_p": 0.7},
+ "tempo": 1.0,
+ "max_gap": 0.35,
+ "lines": [
+  {"shot": "L01", "text": "Cinco perros podían haber tirado la valla en una sola noche. Nunca lo hicieron."},
+  {"shot": "L02", "text": "Un granjero tenía cinco perros grandes y una valla vieja."},
+  {"shot": "L03", "text": "Juntos, la habrían derribado sin esfuerzo. Y el granjero lo sabía."},
+  {"shot": "L04", "text": "Así que nunca les dio de comer juntos."},
+  {"shot": "L05", "text": "Al primero le dio el hueso más grande. Tú eres el mejor, le dijo."},
+  {"shot": "L06", "text": "Al segundo, el sitio junto al fuego. Al tercero, una caricia delante de los demás."},
+  {"shot": "L07", "text": "Cada perro creyó que era el favorito. Y cada uno empezó a vigilar a los otros cuatro."},
+  {"shot": "L08", "text": "Ladraban entre ellos. Se peleaban por las sobras. Ninguno volvió a mirar la valla."},
+  {"shot": "L09", "text": "Pasaron los años. La valla seguía igual de vieja. Y seguía en pie."},
+  {"shot": "L10", "text": "Es una fábula. Pero la jugada es real, y tiene nombre: divide y vencerás."},
+  {"shot": "L11", "text": "Quien quiere controlarte no necesita ganarte. Le basta con que compitas contra los tuyos."},
+  {"shot": "L12", "text": "Pasa en empresas, en grupos de amigos y hasta en familias."},
+  {"shot": "L13", "text": "Si alguien te hace sentir especial mientras te enfrenta a los demás, no te está premiando. Te está poniendo a vigilar la valla por él."},
+  {"shot": "L14", "text": "Así que la pregunta no es quién es el favorito."},
+  {"shot": "L15", "text": "Es qué romperíais si dejarais de pelear entre vosotros."}
+ ]
+}

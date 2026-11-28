@@ -1,0 +1,916 @@
+{
+ "sonidos": [
+  {
+   "id": "97c59c12-9293-4480-884b-b71a33229c0d",
+   "titulo": "cracking a can of red bull2 .wav",
+   "autor": "LuaSES",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.62,
+   "url": "https://cdn.freesound.org/previews/172/172418_3217502-hq.mp3",
+   "ficha": "https://freesound.org/people/LuaSES/sounds/172418",
+   "papel": "pop",
+   "file": "openverse\\pop\\ov-97c59c12.mp3",
+   "medidas": {
+    "centroide_hz": 6165,
+    "ataque_s": 0.005,
+    "dur": 0.62
+   },
+   "atribucion": "«cracking a can of red bull2 .wav» de LuaSES (freesound), CC0: https://freesound.org/people/LuaSES/sounds/172418"
+  },
+  {
+   "id": "65718340-c1b1-4c28-9348-77a200427968",
+   "titulo": "Opening a soft drink can",
+   "autor": "chemicalcrux",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.64,
+   "url": "https://cdn.freesound.org/previews/530/530855_6034267-hq.mp3",
+   "ficha": "https://freesound.org/people/chemicalcrux/sounds/530855",
+   "papel": "pop",
+   "file": "openverse\\pop\\ov-65718340.mp3",
+   "medidas": {
+    "centroide_hz": 6680,
+    "ataque_s": 0.274,
+    "dur": 0.64
+   },
+   "atribucion": "«Opening a soft drink can» de chemicalcrux (freesound), CC BY 4.0: https://freesound.org/people/chemicalcrux/sounds/530855"
+  },
+  {
+   "id": "8a497b13-ca1d-46d1-be3e-921343a03e4f",
+   "titulo": "BUBBLE POP .wav",
+   "autor": "Ch0cchi",
+   "licencia": "by",
+   "version": "3.0",
+   "fuente": "freesound",
+   "dur": 0.2,
+   "url": "https://cdn.freesound.org/previews/15/15348_33253-hq.mp3",
+   "ficha": "https://freesound.org/people/Ch0cchi/sounds/15348",
+   "papel": "pop",
+   "file": "openverse\\pop\\ov-8a497b13.mp3",
+   "medidas": {
+    "centroide_hz": 1066,
+    "ataque_s": 0.1,
+    "dur": 0.2
+   },
+   "atribucion": "«BUBBLE POP .wav» de Ch0cchi (freesound), CC BY 3.0: https://freesound.org/people/Ch0cchi/sounds/15348"
+  },
+  {
+   "id": "778a4c44-67dd-4941-a08c-a427bf27c3ef",
+   "titulo": "Bubble pop",
+   "autor": "daalvinz",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.5,
+   "url": "https://cdn.freesound.org/previews/367/367217_1847127-hq.mp3",
+   "ficha": "https://freesound.org/people/daalvinz/sounds/367217",
+   "papel": "pop",
+   "file": "openverse\\pop\\ov-778a4c44.mp3",
+   "medidas": {
+    "centroide_hz": 1762,
+    "ataque_s": 0.019,
+    "dur": 0.5
+   },
+   "atribucion": "«Bubble pop» de daalvinz (freesound), CC BY 4.0: https://freesound.org/people/daalvinz/sounds/367217"
+  },
+  {
+   "id": "70ebf580-ce10-4215-831d-8dd6c65425ab",
+   "titulo": "digital_whoosh_soft.wav",
+   "autor": "ludvique",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.95,
+   "url": "https://cdn.freesound.org/previews/71/71852_1062668-hq.mp3",
+   "ficha": "https://freesound.org/people/ludvique/sounds/71852",
+   "papel": "transicion",
+   "file": "openverse\\transicion\\ov-70ebf580.mp3",
+   "medidas": {
+    "centroide_hz": 780,
+    "ataque_s": 0.413,
+    "dur": 0.95
+   },
+   "atribucion": "«digital_whoosh_soft.wav» de ludvique (freesound), CC0: https://freesound.org/people/ludvique/sounds/71852"
+  },
+  {
+   "id": "448057a5-6e41-4e7e-973f-d3bae663e46b",
+   "titulo": "whoosh.soft.wav",
+   "autor": "junggle",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.37,
+   "url": "https://cdn.freesound.org/previews/73/73263_128404-hq.mp3",
+   "ficha": "https://freesound.org/people/junggle/sounds/73263",
+   "papel": "transicion",
+   "file": "openverse\\transicion\\ov-448057a5.mp3",
+   "medidas": {
+    "centroide_hz": 1337,
+    "ataque_s": 0.185,
+    "dur": 0.37
+   },
+   "atribucion": "«whoosh.soft.wav» de junggle (freesound), CC BY 4.0: https://freesound.org/people/junggle/sounds/73263"
+  },
+  {
+   "id": "4beec0d4-ef0f-4969-beef-f329da2b5538",
+   "titulo": "Fantasy_ui_Button_3.wav",
+   "autor": "ZenithInfinitiveStudios",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.26,
+   "url": "https://cdn.freesound.org/previews/376/376745_5968849-hq.mp3",
+   "ficha": "https://freesound.org/people/ZenithInfinitiveStudios/sounds/376745",
+   "papel": "exito",
+   "file": "openverse\\exito\\ov-4beec0d4.mp3",
+   "medidas": {
+    "centroide_hz": 7202,
+    "ataque_s": 0.475,
+    "dur": 1.27
+   },
+   "atribucion": "«Fantasy_ui_Button_3.wav» de ZenithInfinitiveStudios (freesound), CC0: https://freesound.org/people/ZenithInfinitiveStudios/sounds/376745"
+  },
+  {
+   "id": "c141d3f4-84d9-4ea7-9bd6-3939e22ac231",
+   "titulo": "Fantasy_ui_Button_6.wav",
+   "autor": "ZenithInfinitiveStudios",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.42,
+   "url": "https://cdn.freesound.org/previews/376/376748_5968849-hq.mp3",
+   "ficha": "https://freesound.org/people/ZenithInfinitiveStudios/sounds/376748",
+   "papel": "exito",
+   "file": "openverse\\exito\\ov-c141d3f4.mp3",
+   "medidas": {
+    "centroide_hz": 7976,
+    "ataque_s": 0.055,
+    "dur": 1.42
+   },
+   "atribucion": "«Fantasy_ui_Button_6.wav» de ZenithInfinitiveStudios (freesound), CC0: https://freesound.org/people/ZenithInfinitiveStudios/sounds/376748"
+  },
+  {
+   "id": "96a9062b-be8d-42ae-aacc-f64d3a34294a",
+   "titulo": "Riser",
+   "autor": "Rizzard",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 2.0,
+   "url": "https://cdn.freesound.org/previews/561/561207_10825267-hq.mp3",
+   "ficha": "https://freesound.org/people/Rizzard/sounds/561207",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-96a9062b.mp3",
+   "medidas": {
+    "centroide_hz": 852,
+    "ataque_s": 1.985,
+    "dur": 2.0
+   },
+   "atribucion": "«Riser» de Rizzard (freesound), CC0: https://freesound.org/people/Rizzard/sounds/561207"
+  },
+  {
+   "id": "dd07153a-ca3d-4693-a6c8-fbe1338bce06",
+   "titulo": "Energy Riser",
+   "autor": "magnuswaker",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.93,
+   "url": "https://cdn.freesound.org/previews/522/522095_11537497-hq.mp3",
+   "ficha": "https://freesound.org/people/magnuswaker/sounds/522095",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-dd07153a.mp3",
+   "medidas": {
+    "centroide_hz": 2672,
+    "ataque_s": 0.819,
+    "dur": 1.93
+   },
+   "atribucion": "«Energy Riser» de magnuswaker (freesound), CC0: https://freesound.org/people/magnuswaker/sounds/522095"
+  },
+  {
+   "id": "9199161c-fa94-4c38-9e4e-19800af4411d",
+   "titulo": "SFX Thrilling Build-Up and Hit 4 (Made at Paradise AIR).wav",
+   "autor": "RutgerMuller",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 3.83,
+   "url": "https://cdn.freesound.org/previews/367/367667_179538-hq.mp3",
+   "ficha": "https://freesound.org/people/RutgerMuller/sounds/367667",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-9199161c.mp3",
+   "medidas": {
+    "centroide_hz": 2354,
+    "ataque_s": 0.725,
+    "dur": 3.83
+   },
+   "atribucion": "«SFX Thrilling Build-Up and Hit 4 (Made at Paradise AIR).wav» de RutgerMuller (freesound), CC0: https://freesound.org/people/RutgerMuller/sounds/367667"
+  },
+  {
+   "id": "8fdfbbf5-c7d6-4807-ac3e-021f6965f9a0",
+   "titulo": "Rising Tone.wav",
+   "autor": "greenrover",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 2.23,
+   "url": "https://cdn.freesound.org/previews/221/221552_4065127-hq.mp3",
+   "ficha": "https://freesound.org/people/greenrover/sounds/221552",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-8fdfbbf5.mp3",
+   "medidas": {
+    "centroide_hz": 4236,
+    "ataque_s": 0.853,
+    "dur": 2.23
+   },
+   "atribucion": "«Rising Tone.wav» de greenrover (freesound), CC0: https://freesound.org/people/greenrover/sounds/221552"
+  },
+  {
+   "id": "f3069c09-efea-4d59-acc0-20b579162075",
+   "titulo": "SFX Thrilling Build-Up and Hit 2 (Made at Paradise AIR).wav",
+   "autor": "RutgerMuller",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 4.0,
+   "url": "https://cdn.freesound.org/previews/367/367665_179538-hq.mp3",
+   "ficha": "https://freesound.org/people/RutgerMuller/sounds/367665",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-f3069c09.mp3",
+   "medidas": {
+    "centroide_hz": 2431,
+    "ataque_s": 0.785,
+    "dur": 4.0
+   },
+   "atribucion": "«SFX Thrilling Build-Up and Hit 2 (Made at Paradise AIR).wav» de RutgerMuller (freesound), CC0: https://freesound.org/people/RutgerMuller/sounds/367665"
+  },
+  {
+   "id": "2ee8ca85-49f9-4bd1-b00b-bef8ea897593",
+   "titulo": "reverse fx 9.wav",
+   "autor": "neezen.",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.85,
+   "url": "https://cdn.freesound.org/previews/503/503799_9637845-hq.mp3",
+   "ficha": "https://freesound.org/people/neezen./sounds/503799",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-2ee8ca85.mp3",
+   "medidas": {
+    "centroide_hz": 791,
+    "ataque_s": 1.812,
+    "dur": 1.85
+   },
+   "atribucion": "«reverse fx 9.wav» de neezen. (freesound), CC0: https://freesound.org/people/neezen./sounds/503799"
+  },
+  {
+   "id": "0ba440ef-7967-4c80-b4f5-deca28f4b99d",
+   "titulo": "minecraft blaze swell.wav",
+   "autor": "neezen.",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 3.69,
+   "url": "https://cdn.freesound.org/previews/503/503797_9637845-hq.mp3",
+   "ficha": "https://freesound.org/people/neezen./sounds/503797",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-0ba440ef.mp3",
+   "medidas": {
+    "centroide_hz": 2294,
+    "ataque_s": 1.586,
+    "dur": 3.69
+   },
+   "atribucion": "«minecraft blaze swell.wav» de neezen. (freesound), CC0: https://freesound.org/people/neezen./sounds/503797"
+  },
+  {
+   "id": "2601f173-6e02-4d9c-b554-c2a50832eea4",
+   "titulo": "reverse bass.wav",
+   "autor": "neezen.",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.71,
+   "url": "https://cdn.freesound.org/previews/503/503812_9637845-hq.mp3",
+   "ficha": "https://freesound.org/people/neezen./sounds/503812",
+   "papel": "tension",
+   "file": "openverse\\tension\\ov-2601f173.mp3",
+   "medidas": {
+    "centroide_hz": 105,
+    "ataque_s": 1.688,
+    "dur": 1.71
+   },
+   "atribucion": "«reverse bass.wav» de neezen. (freesound), CC0: https://freesound.org/people/neezen./sounds/503812"
+  },
+  {
+   "id": "a1d297f0-ab14-4eb3-aa79-704b2a20da05",
+   "titulo": "cabinet_door_thump.wav",
+   "autor": "joedeshon",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.69,
+   "url": "https://cdn.freesound.org/previews/632/632535_1218676-hq.mp3",
+   "ficha": "https://freesound.org/people/joedeshon/sounds/632535",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-a1d297f0.mp3",
+   "medidas": {
+    "centroide_hz": 1287,
+    "ataque_s": 0.037,
+    "dur": 0.69
+   },
+   "atribucion": "«cabinet_door_thump.wav» de joedeshon (freesound), CC BY 4.0: https://freesound.org/people/joedeshon/sounds/632535"
+  },
+  {
+   "id": "6235e08a-1091-42e7-ada5-fe0d901eca4b",
+   "titulo": "LowHit_01.wav",
+   "autor": "Faulkin",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.16,
+   "url": "https://cdn.freesound.org/previews/336/336495_5866833-hq.mp3",
+   "ficha": "https://freesound.org/people/Faulkin/sounds/336495",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-6235e08a.mp3",
+   "medidas": {
+    "centroide_hz": 2320,
+    "ataque_s": 0.027,
+    "dur": 0.16
+   },
+   "atribucion": "«LowHit_01.wav» de Faulkin (freesound), CC0: https://freesound.org/people/Faulkin/sounds/336495"
+  },
+  {
+   "id": "ddcfa370-13ef-48ed-93c7-f6dc3c684bfc",
+   "titulo": "shoove.wav",
+   "autor": "shimsewn",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.25,
+   "url": "https://cdn.freesound.org/previews/87/87261_338714-hq.mp3",
+   "ficha": "https://freesound.org/people/shimsewn/sounds/87261",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-ddcfa370.mp3",
+   "medidas": {
+    "centroide_hz": 311,
+    "ataque_s": 0.034,
+    "dur": 0.25
+   },
+   "atribucion": "«shoove.wav» de shimsewn (freesound), CC BY 4.0: https://freesound.org/people/shimsewn/sounds/87261"
+  },
+  {
+   "id": "d7cb42d3-3057-4f41-8f9e-b8c507a5f650",
+   "titulo": "thud pint glass beer down on table wood knock door Vows.flac",
+   "autor": "kyles",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.39,
+   "url": "https://cdn.freesound.org/previews/454/454222_612689-hq.mp3",
+   "ficha": "https://freesound.org/people/kyles/sounds/454222",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-d7cb42d3.mp3",
+   "medidas": {
+    "centroide_hz": 1273,
+    "ataque_s": 0.006,
+    "dur": 0.39
+   },
+   "atribucion": "«thud pint glass beer down on table wood knock door Vows.flac» de kyles (freesound), CC0: https://freesound.org/people/kyles/sounds/454222"
+  },
+  {
+   "id": "4f353076-7daa-4fd5-93e5-8288d1842c66",
+   "titulo": "Wood knock",
+   "autor": "Raclure",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.47,
+   "url": "https://cdn.freesound.org/previews/405/405549_6436863-hq.mp3",
+   "ficha": "https://freesound.org/people/Raclure/sounds/405549",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-4f353076.mp3",
+   "medidas": {
+    "centroide_hz": 487,
+    "ataque_s": 0.175,
+    "dur": 0.47
+   },
+   "atribucion": "«Wood knock» de Raclure (freesound), CC0: https://freesound.org/people/Raclure/sounds/405549"
+  },
+  {
+   "id": "47aa1d50-ccbd-4743-9228-cf749f21d5d2",
+   "titulo": "Wood Knock Clean Close.wav",
+   "autor": "Geoff-Bremner-Audio",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.26,
+   "url": "https://cdn.freesound.org/previews/670/670316_10643461-hq.mp3",
+   "ficha": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/670316",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-47aa1d50.mp3",
+   "medidas": {
+    "centroide_hz": 663,
+    "ataque_s": 0.046,
+    "dur": 0.26
+   },
+   "atribucion": "«Wood Knock Clean Close.wav» de Geoff-Bremner-Audio (freesound), CC0: https://freesound.org/people/Geoff-Bremner-Audio/sounds/670316"
+  },
+  {
+   "id": "e83bce97-e01b-4ca6-a894-2f50b5d719bc",
+   "titulo": "Drumstick, wood, hit, tap, stick, drop, Impact-006.wav",
+   "autor": "MattRuthSound",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.08,
+   "url": "https://cdn.freesound.org/previews/561/561629_7107243-hq.mp3",
+   "ficha": "https://freesound.org/people/MattRuthSound/sounds/561629",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-e83bce97.mp3",
+   "medidas": {
+    "centroide_hz": 4278,
+    "ataque_s": 0.011,
+    "dur": 0.08
+   },
+   "atribucion": "«Drumstick, wood, hit, tap, stick, drop, Impact-006.wav» de MattRuthSound (freesound), CC BY 4.0: https://freesound.org/people/MattRuthSound/sounds/561629"
+  },
+  {
+   "id": "2204450a-6ad0-4c82-8008-dae4dfc0f380",
+   "titulo": "Drumstick, wood, hit, tap, stick, drop, Impact, Click.wav",
+   "autor": "MattRuthSound",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.18,
+   "url": "https://cdn.freesound.org/previews/561/561614_7107243-hq.mp3",
+   "ficha": "https://freesound.org/people/MattRuthSound/sounds/561614",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-2204450a.mp3",
+   "medidas": {
+    "centroide_hz": 6357,
+    "ataque_s": 0.023,
+    "dur": 0.18
+   },
+   "atribucion": "«Drumstick, wood, hit, tap, stick, drop, Impact, Click.wav» de MattRuthSound (freesound), CC BY 4.0: https://freesound.org/people/MattRuthSound/sounds/561614"
+  },
+  {
+   "id": "4bdb1f71-f1b4-4ce9-b5bc-b8aa7e1cf854",
+   "titulo": "Drumstick, wood, hit, tap, stick, drop, Impact, scrape-006.wav",
+   "autor": "MattRuthSound",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.31,
+   "url": "https://cdn.freesound.org/previews/561/561620_7107243-hq.mp3",
+   "ficha": "https://freesound.org/people/MattRuthSound/sounds/561620",
+   "papel": "icono",
+   "file": "openverse\\icono\\ov-4bdb1f71.mp3",
+   "medidas": {
+    "centroide_hz": 3682,
+    "ataque_s": 0.265,
+    "dur": 0.31
+   },
+   "atribucion": "«Drumstick, wood, hit, tap, stick, drop, Impact, scrape-006.wav» de MattRuthSound (freesound), CC BY 4.0: https://freesound.org/people/MattRuthSound/sounds/561620"
+  },
+  {
+   "id": "2aeffeb3-a80d-43a4-9e49-3360e75b8ab3",
+   "titulo": "Knife Swish 2.wav",
+   "autor": "jawbutch",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.92,
+   "url": "https://cdn.freesound.org/previews/344/344408_4986214-hq.mp3",
+   "ficha": "https://freesound.org/people/jawbutch/sounds/344408",
+   "papel": "pantalla",
+   "file": "openverse\\pantalla\\ov-2aeffeb3.mp3",
+   "medidas": {
+    "centroide_hz": 1088,
+    "ataque_s": 0.371,
+    "dur": 0.92
+   },
+   "atribucion": "«Knife Swish 2.wav» de jawbutch (freesound), CC0: https://freesound.org/people/jawbutch/sounds/344408"
+  },
+  {
+   "id": "ca936844-d958-44fe-86ff-2f0d9f20019a",
+   "titulo": "swish Bamboo pole w insect net 12.wav",
+   "autor": "ra_gun",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.44,
+   "url": "https://cdn.freesound.org/previews/75/75544_94000-hq.mp3",
+   "ficha": "https://freesound.org/people/ra_gun/sounds/75544",
+   "papel": "pantalla",
+   "file": "openverse\\pantalla\\ov-ca936844.mp3",
+   "medidas": {
+    "centroide_hz": 5924,
+    "ataque_s": 0.18,
+    "dur": 0.44
+   },
+   "atribucion": "«swish Bamboo pole w insect net 12.wav» de ra_gun (freesound), CC0: https://freesound.org/people/ra_gun/sounds/75544"
+  },
+  {
+   "id": "06f1cccc-b1f6-4e7e-a463-085d333aaa99",
+   "titulo": "Slide / Whoosh",
+   "autor": "Mountain_Man",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.42,
+   "url": "https://cdn.freesound.org/previews/405/405456_5421751-hq.mp3",
+   "ficha": "https://freesound.org/people/Mountain_Man/sounds/405456",
+   "papel": "pantalla",
+   "file": "openverse\\pantalla\\ov-06f1cccc.mp3",
+   "medidas": {
+    "centroide_hz": 353,
+    "ataque_s": 0.176,
+    "dur": 0.42
+   },
+   "atribucion": "«Slide / Whoosh» de Mountain_Man (freesound), CC0: https://freesound.org/people/Mountain_Man/sounds/405456"
+  },
+  {
+   "id": "c82352e0-7029-4cc4-bf9c-fd94fe8ee09b",
+   "titulo": "Woosh Slide-in 2 (longer)",
+   "autor": "XDWX",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.95,
+   "url": "https://cdn.freesound.org/previews/212/212957_3985970-hq.mp3",
+   "ficha": "https://freesound.org/people/XDWX/sounds/212957",
+   "papel": "pantalla",
+   "file": "openverse\\pantalla\\ov-c82352e0.mp3",
+   "medidas": {
+    "centroide_hz": 2640,
+    "ataque_s": 0.43,
+    "dur": 0.95
+   },
+   "atribucion": "«Woosh Slide-in 2 (longer)» de XDWX (freesound), CC0: https://freesound.org/people/XDWX/sounds/212957"
+  },
+  {
+   "id": "681fd988-e499-4a28-a01d-f09fd1ad4baf",
+   "titulo": "Coin GET!",
+   "autor": "plasterbrain",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.28,
+   "url": "https://cdn.freesound.org/previews/242/242857_4284968-hq.mp3",
+   "ficha": "https://freesound.org/people/plasterbrain/sounds/242857",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-681fd988.mp3",
+   "medidas": {
+    "centroide_hz": 4203,
+    "ataque_s": 0.005,
+    "dur": 0.29
+   },
+   "atribucion": "«Coin GET!» de plasterbrain (freesound), CC0: https://freesound.org/people/plasterbrain/sounds/242857"
+  },
+  {
+   "id": "654cbaf1-8d92-47b7-9331-fb4cf22d4f17",
+   "titulo": "Video Game Coin",
+   "autor": "harrietniamh",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 0.69,
+   "url": "https://cdn.freesound.org/previews/415/415083_4061049-hq.mp3",
+   "ficha": "https://freesound.org/people/harrietniamh/sounds/415083",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-654cbaf1.mp3",
+   "medidas": {
+    "centroide_hz": 1453,
+    "ataque_s": 0.128,
+    "dur": 0.69
+   },
+   "atribucion": "«Video Game Coin» de harrietniamh (freesound), CC BY 4.0: https://freesound.org/people/harrietniamh/sounds/415083"
+  },
+  {
+   "id": "f6c06e00-f851-4e3e-8158-f606515283eb",
+   "titulo": "Picked Coin Echo 2",
+   "autor": "NenadSimic",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 1.72,
+   "url": "https://cdn.freesound.org/previews/171/171756_2514850-hq.mp3",
+   "ficha": "https://freesound.org/people/NenadSimic/sounds/171756",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-f6c06e00.mp3",
+   "medidas": {
+    "centroide_hz": 6456,
+    "ataque_s": 0.025,
+    "dur": 1.72
+   },
+   "atribucion": "«Picked Coin Echo 2» de NenadSimic (freesound), CC BY 4.0: https://freesound.org/people/NenadSimic/sounds/171756"
+  },
+  {
+   "id": "deafdf72-1f73-4d0a-a849-356212e09e83",
+   "titulo": "Cash register",
+   "autor": "MaoDin204",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.07,
+   "url": "https://cdn.freesound.org/previews/721/721774_15555277-hq.mp3",
+   "ficha": "https://freesound.org/people/MaoDin204/sounds/721774",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-deafdf72.mp3",
+   "medidas": {
+    "centroide_hz": 4620,
+    "ataque_s": 0.377,
+    "dur": 1.07
+   },
+   "atribucion": "«Cash register» de MaoDin204 (freesound), CC0: https://freesound.org/people/MaoDin204/sounds/721774"
+  },
+  {
+   "id": "4999927c-74ba-46db-96ba-5b023c5f50a1",
+   "titulo": "cash register chching",
+   "autor": "disman",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.45,
+   "url": "https://cdn.freesound.org/previews/728/728224_15719741-hq.mp3",
+   "ficha": "https://freesound.org/people/disman/sounds/728224",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-4999927c.mp3",
+   "medidas": {
+    "centroide_hz": 5424,
+    "ataque_s": 0.454,
+    "dur": 1.45
+   },
+   "atribucion": "«cash register chching» de disman (freesound), CC0: https://freesound.org/people/disman/sounds/728224"
+  },
+  {
+   "id": "93cb42c3-9ac0-4fc6-a9ea-c1c84816d928",
+   "titulo": "coin drop on concrete",
+   "autor": "PetervH",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.53,
+   "url": "https://cdn.freesound.org/previews/324/324760_5497409-hq.mp3",
+   "ficha": "https://freesound.org/people/PetervH/sounds/324760",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-93cb42c3.mp3",
+   "medidas": {
+    "centroide_hz": 9216,
+    "ataque_s": 0.143,
+    "dur": 1.53
+   },
+   "atribucion": "«coin drop on concrete» de PetervH (freesound), CC0: https://freesound.org/people/PetervH/sounds/324760"
+  },
+  {
+   "id": "5ae65b94-d34b-42e0-9cbc-bec2ea5b60ef",
+   "titulo": "Real Coin Drop",
+   "autor": "Rocotilos",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.16,
+   "url": "https://cdn.freesound.org/previews/343/343462_1400623-hq.mp3",
+   "ficha": "https://freesound.org/people/Rocotilos/sounds/343462",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-5ae65b94.mp3",
+   "medidas": {
+    "centroide_hz": 11691,
+    "ataque_s": 0.027,
+    "dur": 0.16
+   },
+   "atribucion": "«Real Coin Drop» de Rocotilos (freesound), CC0: https://freesound.org/people/Rocotilos/sounds/343462"
+  },
+  {
+   "id": "aef19648-ccc0-406d-ab32-b6962e92e50f",
+   "titulo": "Coins Dropping",
+   "autor": "f4ngy",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 1.59,
+   "url": "https://cdn.freesound.org/previews/240/240780_4107740-hq.mp3",
+   "ficha": "https://freesound.org/people/f4ngy/sounds/240780",
+   "papel": "cifra",
+   "file": "openverse\\cifra\\ov-aef19648.mp3",
+   "medidas": {
+    "centroide_hz": 10951,
+    "ataque_s": 1.308,
+    "dur": 1.59
+   },
+   "atribucion": "«Coins Dropping» de f4ngy (freesound), CC BY 4.0: https://freesound.org/people/f4ngy/sounds/240780"
+  },
+  {
+   "id": "f1dc6045-7965-41de-87f8-4731d2583fd2",
+   "titulo": "Swosh swoosh whoosh air sound, free, high quality",
+   "autor": "qubodup",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.49,
+   "url": "https://cdn.freesound.org/previews/60/60026_71257-hq.mp3",
+   "ficha": "https://freesound.org/people/qubodup/sounds/60026",
+   "papel": "transicion",
+   "file": "openverse\\transicion\\ov-f1dc6045.mp3",
+   "medidas": {
+    "centroide_hz": 2297,
+    "ataque_s": 0.07,
+    "dur": 0.49
+   },
+   "atribucion": "«Swosh swoosh whoosh air sound, free, high quality» de qubodup (freesound), CC0: https://freesound.org/people/qubodup/sounds/60026"
+  },
+  {
+   "id": "b7ae7822-8ec5-4a82-b6f8-d539b51caa61",
+   "titulo": "Swipe Whoosh",
+   "autor": "qubodup",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.45,
+   "url": "https://cdn.freesound.org/previews/60/60007_71257-hq.mp3",
+   "ficha": "https://freesound.org/people/qubodup/sounds/60007",
+   "papel": "transicion",
+   "file": "openverse\\transicion\\ov-b7ae7822.mp3",
+   "medidas": {
+    "centroide_hz": 1853,
+    "ataque_s": 0.06,
+    "dur": 0.45
+   },
+   "atribucion": "«Swipe Whoosh» de qubodup (freesound), CC0: https://freesound.org/people/qubodup/sounds/60007"
+  },
+  {
+   "id": "7941e04f-2922-460b-845c-260ffe1d6778",
+   "titulo": "Space Swoosh - brighter",
+   "autor": "GameAudio",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.01,
+   "url": "https://cdn.freesound.org/previews/220/220191_4100837-hq.mp3",
+   "ficha": "https://freesound.org/people/GameAudio/sounds/220191",
+   "papel": "transicion",
+   "file": "openverse\\transicion\\ov-7941e04f.mp3",
+   "medidas": {
+    "centroide_hz": 2495,
+    "ataque_s": 0.342,
+    "dur": 1.01
+   },
+   "atribucion": "«Space Swoosh - brighter» de GameAudio (freesound), CC0: https://freesound.org/people/GameAudio/sounds/220191"
+  },
+  {
+   "id": "7843f159-6886-426c-9d36-85f0d8d775f9",
+   "titulo": "Swoosh 15 Windy",
+   "autor": "qubodup",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.41,
+   "url": "https://cdn.freesound.org/previews/60/60002_71257-hq.mp3",
+   "ficha": "https://freesound.org/people/qubodup/sounds/60002",
+   "papel": "transicion",
+   "file": "openverse\\transicion\\ov-7843f159.mp3",
+   "medidas": {
+    "centroide_hz": 1817,
+    "ataque_s": 0.09,
+    "dur": 0.42
+   },
+   "atribucion": "«Swoosh 15 Windy» de qubodup (freesound), CC0: https://freesound.org/people/qubodup/sounds/60002"
+  },
+  {
+   "id": "4eefa3d1-d85b-422a-91dc-3ae12ee26d03",
+   "titulo": "Deep Cinematic Impact",
+   "autor": "MeijstroAudio",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 2.0,
+   "url": "https://cdn.freesound.org/previews/377/377303_3513022-hq.mp3",
+   "ficha": "https://freesound.org/people/MeijstroAudio/sounds/377303",
+   "papel": "revelacion",
+   "file": "openverse\\revelacion\\ov-4eefa3d1.mp3",
+   "medidas": {
+    "centroide_hz": 186,
+    "ataque_s": 0.028,
+    "dur": 2.0
+   },
+   "atribucion": "«Deep Cinematic Impact» de MeijstroAudio (freesound), CC BY 4.0: https://freesound.org/people/MeijstroAudio/sounds/377303"
+  },
+  {
+   "id": "83b6422f-50a2-45e5-8408-048db7b9e341",
+   "titulo": "Deep Cut / Slash / Gash",
+   "autor": "SypherZent",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.37,
+   "url": "https://cdn.freesound.org/previews/420/420674_6544098-hq.mp3",
+   "ficha": "https://freesound.org/people/SypherZent/sounds/420674",
+   "papel": "revelacion",
+   "file": "openverse\\revelacion\\ov-83b6422f.mp3",
+   "medidas": {
+    "centroide_hz": 4509,
+    "ataque_s": 0.106,
+    "dur": 0.37
+   },
+   "atribucion": "«Deep Cut / Slash / Gash» de SypherZent (freesound), CC0: https://freesound.org/people/SypherZent/sounds/420674"
+  },
+  {
+   "id": "2a6aa3a7-6317-4f5b-b58c-f2999ac734a9",
+   "titulo": "Deep Hit.wav",
+   "autor": "TMPZ_1",
+   "licencia": "by",
+   "version": "4.0",
+   "fuente": "freesound",
+   "dur": 2.26,
+   "url": "https://cdn.freesound.org/previews/444/444048_5823317-hq.mp3",
+   "ficha": "https://freesound.org/people/TMPZ_1/sounds/444048",
+   "papel": "revelacion",
+   "file": "openverse\\revelacion\\ov-2a6aa3a7.mp3",
+   "medidas": {
+    "centroide_hz": 169,
+    "ataque_s": 0.289,
+    "dur": 2.26
+   },
+   "atribucion": "«Deep Hit.wav» de TMPZ_1 (freesound), CC BY 4.0: https://freesound.org/people/TMPZ_1/sounds/444048"
+  },
+  {
+   "id": "f65de1b6-13d5-4a1e-a99a-6f00ce0be2c7",
+   "titulo": "Thump.mp3",
+   "autor": "mpuffenbarger",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.71,
+   "url": "https://cdn.freesound.org/previews/683/683031_4257513-hq.mp3",
+   "ficha": "https://freesound.org/people/mpuffenbarger/sounds/683031",
+   "papel": "revelacion",
+   "file": "openverse\\revelacion\\ov-f65de1b6.mp3",
+   "medidas": {
+    "centroide_hz": 1078,
+    "ataque_s": 0.182,
+    "dur": 0.71
+   },
+   "atribucion": "«Thump.mp3» de mpuffenbarger (freesound), CC0: https://freesound.org/people/mpuffenbarger/sounds/683031"
+  },
+  {
+   "id": "bb6f404c-d98b-4181-836e-cc216c845c53",
+   "titulo": "Stamp",
+   "autor": "kermite607",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.58,
+   "url": "https://cdn.freesound.org/previews/362/362624_3165091-hq.mp3",
+   "ficha": "https://freesound.org/people/kermite607/sounds/362624",
+   "papel": "revelacion",
+   "file": "openverse\\revelacion\\ov-bb6f404c.mp3",
+   "medidas": {
+    "centroide_hz": 5096,
+    "ataque_s": 0.089,
+    "dur": 0.58
+   },
+   "atribucion": "«Stamp» de kermite607 (freesound), CC0: https://freesound.org/people/kermite607/sounds/362624"
+  },
+  {
+   "id": "351d1256-59e0-4fc7-8275-6c790b060f0d",
+   "titulo": "piecz_14.wav",
+   "autor": "radwoc",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 1.17,
+   "url": "https://cdn.freesound.org/previews/256/256763_876304-hq.mp3",
+   "ficha": "https://freesound.org/people/radwoc/sounds/256763",
+   "papel": "revelacion",
+   "file": "openverse\\revelacion\\ov-351d1256.mp3",
+   "medidas": {
+    "centroide_hz": 2721,
+    "ataque_s": 0.421,
+    "dur": 1.17
+   },
+   "atribucion": "«piecz_14.wav» de radwoc (freesound), CC0: https://freesound.org/people/radwoc/sounds/256763"
+  },
+  {
+   "id": "f65d8f39-9338-4c8b-a581-ac5c1ed72e80",
+   "titulo": "piecz_17.wav",
+   "autor": "radwoc",
+   "licencia": "cc0",
+   "version": "1.0",
+   "fuente": "freesound",
+   "dur": 0.78,
+   "url": "https://cdn.freesound.org/previews/256/256757_876304-hq.mp3",
+   "ficha": "https://freesound.org/people/radwoc/sounds/256757",
+   "papel": "revelacion",
+   "file": "openverse\\revelacion\\ov-f65d8f39.mp3",
+   "medidas": {
+    "centroide_hz": 6831,
+    "ataque_s": 0.463,
+    "dur": 0.78
+   },
+   "atribucion": "«piecz_17.wav» de radwoc (freesound), CC0: https://freesound.org/people/radwoc/sounds/256757"
+  }
+ ]
+}
