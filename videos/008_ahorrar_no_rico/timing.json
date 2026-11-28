@@ -1,0 +1,1471 @@
+{
+ "voice_wav": "videos/008_ahorrar_no_rico/audio/voz.wav",
+ "duration": 81.579,
+ "lines": [
+  {
+   "shot": "L01",
+   "text": "Ahorrar dinero te protege de ser pobre. No te acerca a ser rico.",
+   "start": 0.0,
+   "end": 3.971
+  },
+  {
+   "shot": "L02",
+   "text": "La mayoría cree que, si guarda lo suficiente, algún día tendrá bastante. Pero guardar y hacerse rico son dos cosas distintas.",
+   "start": 4.321,
+   "end": 12.523
+  },
+  {
+   "shot": "L03",
+   "text": "Ahorrar es quitarle dinero a tu vida. Hacerse rico es ponerlo a trabajar en algo que te devuelva más.",
+   "start": 12.873,
+   "end": 18.756
+  },
+  {
+   "shot": "L04",
+   "text": "Imagina a Sergio. Gana mil ochocientos euros y guarda trescientos cada mes, sin fallar uno.",
+   "start": 19.106,
+   "end": 25.389
+  },
+  {
+   "shot": "L05",
+   "text": "No sale, no viaja, no se da ningún capricho. Diez años después tiene treinta y seis mil euros en el banco.",
+   "start": 25.739,
+   "end": 33.264
+  },
+  {
+   "shot": "L06",
+   "text": "Y cada uno de esos años, la inflación le ha quitado un poco sin que él lo viera.",
+   "start": 33.614,
+   "end": 38.171
+  },
+  {
+   "shot": "L07",
+   "text": "Su prima Elena guarda lo mismo el primer año. Pero el segundo se lo gasta: un curso, un ordenador y una web.",
+   "start": 38.521,
+   "end": 45.343
+  },
+  {
+   "shot": "L08",
+   "text": "Con eso monta un servicio pequeño. El primer año pierde dinero. El tercero ya le deja cuatrocientos euros al mes: más de lo que Sergio guarda en un año entero.",
+   "start": 45.693,
+   "end": 55.429
+  },
+  {
+   "shot": "L09",
+   "text": "Pasa porque el dinero guardado solo sabe hacer una cosa: esperar. El que pones a trabajar puede multiplicarse.",
+   "start": 55.779,
+   "end": 62.968
+  },
+  {
+   "shot": "L10",
+   "text": "Por eso los ricos no son los que más guardan. Son los que mejor gastan.",
+   "start": 63.318,
+   "end": 67.656
+  },
+  {
+   "shot": "L11",
+   "text": "Claro, necesitas un colchón: unos meses de gastos para dormir tranquilo.",
+   "start": 68.006,
+   "end": 72.442
+  },
+  {
+   "shot": "L12",
+   "text": "Pero lo que pasa de ahí no es seguridad. Es dinero dormido.",
+   "start": 72.792,
+   "end": 76.339
+  },
+  {
+   "shot": "L13",
+   "text": "Ahorrar te protege de ser pobre. Para hacerte rico, tienes que saber en qué gastarlo.",
+   "start": 76.689,
+   "end": 81.579
+  }
+ ],
+ "words": [
+  {
+   "line": 0,
+   "w": "Ahorrar",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "line": 0,
+   "w": "dinero",
+   "start": 0.36,
+   "end": 0.64
+  },
+  {
+   "line": 0,
+   "w": "te",
+   "start": 0.64,
+   "end": 0.88
+  },
+  {
+   "line": 0,
+   "w": "protege",
+   "start": 0.88,
+   "end": 1.36
+  },
+  {
+   "line": 0,
+   "w": "de",
+   "start": 1.36,
+   "end": 1.46
+  },
+  {
+   "line": 0,
+   "w": "ser",
+   "start": 1.46,
+   "end": 1.66
+  },
+  {
+   "line": 0,
+   "w": "pobre.",
+   "start": 1.66,
+   "end": 2.04
+  },
+  {
+   "line": 0,
+   "w": "No",
+   "start": 2.04,
+   "end": 2.74
+  },
+  {
+   "line": 0,
+   "w": "te",
+   "start": 2.74,
+   "end": 2.88
+  },
+  {
+   "line": 0,
+   "w": "acerca",
+   "start": 2.88,
+   "end": 3.18
+  },
+  {
+   "line": 0,
+   "w": "a",
+   "start": 3.18,
+   "end": 3.38
+  },
+  {
+   "line": 0,
+   "w": "ser",
+   "start": 3.38,
+   "end": 3.42
+  },
+  {
+   "line": 0,
+   "w": "rico.",
+   "start": 3.42,
+   "end": 3.72
+  },
+  {
+   "line": 1,
+   "w": "La",
+   "start": 4.321,
+   "end": 4.441
+  },
+  {
+   "line": 1,
+   "w": "mayoría",
+   "start": 4.441,
+   "end": 4.741
+  },
+  {
+   "line": 1,
+   "w": "cree",
+   "start": 4.741,
+   "end": 5.181
+  },
+  {
+   "line": 1,
+   "w": "que,",
+   "start": 5.181,
+   "end": 5.381
+  },
+  {
+   "line": 1,
+   "w": "si",
+   "start": 5.381,
+   "end": 5.961
+  },
+  {
+   "line": 1,
+   "w": "guarda",
+   "start": 5.961,
+   "end": 6.341
+  },
+  {
+   "line": 1,
+   "w": "lo",
+   "start": 6.341,
+   "end": 6.421
+  },
+  {
+   "line": 1,
+   "w": "suficiente,",
+   "start": 6.421,
+   "end": 6.941
+  },
+  {
+   "line": 1,
+   "w": "algún",
+   "start": 6.941,
+   "end": 7.741
+  },
+  {
+   "line": 1,
+   "w": "día",
+   "start": 7.741,
+   "end": 7.961
+  },
+  {
+   "line": 1,
+   "w": "tendrá",
+   "start": 7.961,
+   "end": 8.381
+  },
+  {
+   "line": 1,
+   "w": "bastante.",
+   "start": 8.381,
+   "end": 8.821
+  },
+  {
+   "line": 1,
+   "w": "Pero",
+   "start": 8.821,
+   "end": 9.641
+  },
+  {
+   "line": 1,
+   "w": "guardar",
+   "start": 9.641,
+   "end": 10.141
+  },
+  {
+   "line": 1,
+   "w": "y",
+   "start": 10.141,
+   "end": 10.241
+  },
+  {
+   "line": 1,
+   "w": "hacerse",
+   "start": 10.241,
+   "end": 10.621
+  },
+  {
+   "line": 1,
+   "w": "rico",
+   "start": 10.621,
+   "end": 10.921
+  },
+  {
+   "line": 1,
+   "w": "son",
+   "start": 10.921,
+   "end": 11.221
+  },
+  {
+   "line": 1,
+   "w": "dos",
+   "start": 11.221,
+   "end": 11.401
+  },
+  {
+   "line": 1,
+   "w": "cosas",
+   "start": 11.401,
+   "end": 11.761
+  },
+  {
+   "line": 1,
+   "w": "distintas.",
+   "start": 11.761,
+   "end": 12.421
+  },
+  {
+   "line": 2,
+   "w": "Ahorrar",
+   "start": 12.873,
+   "end": 13.233
+  },
+  {
+   "line": 2,
+   "w": "es",
+   "start": 13.233,
+   "end": 13.413
+  },
+  {
+   "line": 2,
+   "w": "quitarle",
+   "start": 13.413,
+   "end": 13.853
+  },
+  {
+   "line": 2,
+   "w": "dinero",
+   "start": 13.853,
+   "end": 14.133
+  },
+  {
+   "line": 2,
+   "w": "a",
+   "start": 14.133,
+   "end": 14.333
+  },
+  {
+   "line": 2,
+   "w": "tu",
+   "start": 14.333,
+   "end": 14.493
+  },
+  {
+   "line": 2,
+   "w": "vida.",
+   "start": 14.493,
+   "end": 14.713
+  },
+  {
+   "line": 2,
+   "w": "Hacerse",
+   "start": 14.713,
+   "end": 15.693
+  },
+  {
+   "line": 2,
+   "w": "rico",
+   "start": 15.693,
+   "end": 15.973
+  },
+  {
+   "line": 2,
+   "w": "es",
+   "start": 15.973,
+   "end": 16.213
+  },
+  {
+   "line": 2,
+   "w": "ponerlo",
+   "start": 16.213,
+   "end": 16.653
+  },
+  {
+   "line": 2,
+   "w": "a",
+   "start": 16.653,
+   "end": 16.733
+  },
+  {
+   "line": 2,
+   "w": "trabajar",
+   "start": 16.733,
+   "end": 17.233
+  },
+  {
+   "line": 2,
+   "w": "en",
+   "start": 17.233,
+   "end": 17.333
+  },
+  {
+   "line": 2,
+   "w": "algo",
+   "start": 17.333,
+   "end": 17.573
+  },
+  {
+   "line": 2,
+   "w": "que",
+   "start": 17.573,
+   "end": 17.753
+  },
+  {
+   "line": 2,
+   "w": "te",
+   "start": 17.753,
+   "end": 17.893
+  },
+  {
+   "line": 2,
+   "w": "devuelva",
+   "start": 17.893,
+   "end": 18.333
+  },
+  {
+   "line": 2,
+   "w": "más.",
+   "start": 18.333,
+   "end": 18.513
+  },
+  {
+   "line": 3,
+   "w": "Imagina",
+   "start": 19.106,
+   "end": 19.606
+  },
+  {
+   "line": 3,
+   "w": "a",
+   "start": 19.606,
+   "end": 19.746
+  },
+  {
+   "line": 3,
+   "w": "Sergio.",
+   "start": 19.746,
+   "end": 20.026
+  },
+  {
+   "line": 3,
+   "w": "Gana",
+   "start": 20.026,
+   "end": 20.866
+  },
+  {
+   "line": 3,
+   "w": "mil",
+   "start": 20.866,
+   "end": 21.066
+  },
+  {
+   "line": 3,
+   "w": "ochocientos",
+   "start": 21.066,
+   "end": 21.766
+  },
+  {
+   "line": 3,
+   "w": "euros",
+   "start": 21.766,
+   "end": 22.026
+  },
+  {
+   "line": 3,
+   "w": "y",
+   "start": 22.026,
+   "end": 22.686
+  },
+  {
+   "line": 3,
+   "w": "guarda",
+   "start": 22.686,
+   "end": 23.106
+  },
+  {
+   "line": 3,
+   "w": "trescientos",
+   "start": 23.106,
+   "end": 23.746
+  },
+  {
+   "line": 3,
+   "w": "cada",
+   "start": 23.746,
+   "end": 23.866
+  },
+  {
+   "line": 3,
+   "w": "mes,",
+   "start": 23.866,
+   "end": 24.226
+  },
+  {
+   "line": 3,
+   "w": "sin",
+   "start": 24.226,
+   "end": 24.646
+  },
+  {
+   "line": 3,
+   "w": "fallar",
+   "start": 24.646,
+   "end": 25.066
+  },
+  {
+   "line": 3,
+   "w": "uno.",
+   "start": 25.066,
+   "end": 25.226
+  },
+  {
+   "line": 4,
+   "w": "No",
+   "start": 25.739,
+   "end": 25.919
+  },
+  {
+   "line": 4,
+   "w": "sale,",
+   "start": 25.919,
+   "end": 26.239
+  },
+  {
+   "line": 4,
+   "w": "no",
+   "start": 26.239,
+   "end": 26.879
+  },
+  {
+   "line": 4,
+   "w": "viaja,",
+   "start": 26.879,
+   "end": 27.419
+  },
+  {
+   "line": 4,
+   "w": "no",
+   "start": 27.419,
+   "end": 27.959
+  },
+  {
+   "line": 4,
+   "w": "se",
+   "start": 27.959,
+   "end": 28.119
+  },
+  {
+   "line": 4,
+   "w": "da",
+   "start": 28.119,
+   "end": 28.259
+  },
+  {
+   "line": 4,
+   "w": "ningún",
+   "start": 28.259,
+   "end": 28.539
+  },
+  {
+   "line": 4,
+   "w": "capricho.",
+   "start": 28.539,
+   "end": 29.279
+  },
+  {
+   "line": 4,
+   "w": "Diez",
+   "start": 29.279,
+   "end": 30.139
+  },
+  {
+   "line": 4,
+   "w": "años",
+   "start": 30.139,
+   "end": 30.319
+  },
+  {
+   "line": 4,
+   "w": "después",
+   "start": 30.319,
+   "end": 30.599
+  },
+  {
+   "line": 4,
+   "w": "tiene",
+   "start": 30.599,
+   "end": 31.179
+  },
+  {
+   "line": 4,
+   "w": "treinta",
+   "start": 31.179,
+   "end": 31.619
+  },
+  {
+   "line": 4,
+   "w": "y",
+   "start": 31.619,
+   "end": 31.739
+  },
+  {
+   "line": 4,
+   "w": "seis",
+   "start": 31.739,
+   "end": 31.919
+  },
+  {
+   "line": 4,
+   "w": "mil",
+   "start": 31.919,
+   "end": 32.179
+  },
+  {
+   "line": 4,
+   "w": "euros",
+   "start": 32.179,
+   "end": 32.439
+  },
+  {
+   "line": 4,
+   "w": "en",
+   "start": 32.439,
+   "end": 32.659
+  },
+  {
+   "line": 4,
+   "w": "el",
+   "start": 32.659,
+   "end": 32.759
+  },
+  {
+   "line": 4,
+   "w": "banco.",
+   "start": 32.759,
+   "end": 32.999
+  },
+  {
+   "line": 5,
+   "w": "Y",
+   "start": 33.614,
+   "end": 33.714
+  },
+  {
+   "line": 5,
+   "w": "cada",
+   "start": 33.714,
+   "end": 33.894
+  },
+  {
+   "line": 5,
+   "w": "uno",
+   "start": 33.894,
+   "end": 34.174
+  },
+  {
+   "line": 5,
+   "w": "de",
+   "start": 34.174,
+   "end": 34.334
+  },
+  {
+   "line": 5,
+   "w": "esos",
+   "start": 34.334,
+   "end": 34.554
+  },
+  {
+   "line": 5,
+   "w": "años,",
+   "start": 34.554,
+   "end": 34.914
+  },
+  {
+   "line": 5,
+   "w": "la",
+   "start": 34.914,
+   "end": 35.494
+  },
+  {
+   "line": 5,
+   "w": "inflación",
+   "start": 35.494,
+   "end": 35.994
+  },
+  {
+   "line": 5,
+   "w": "le",
+   "start": 35.994,
+   "end": 36.154
+  },
+  {
+   "line": 5,
+   "w": "ha",
+   "start": 36.154,
+   "end": 36.234
+  },
+  {
+   "line": 5,
+   "w": "quitado",
+   "start": 36.234,
+   "end": 36.634
+  },
+  {
+   "line": 5,
+   "w": "un",
+   "start": 36.634,
+   "end": 36.734
+  },
+  {
+   "line": 5,
+   "w": "poco",
+   "start": 36.734,
+   "end": 37.014
+  },
+  {
+   "line": 5,
+   "w": "sin",
+   "start": 37.014,
+   "end": 37.274
+  },
+  {
+   "line": 5,
+   "w": "que",
+   "start": 37.274,
+   "end": 37.494
+  },
+  {
+   "line": 5,
+   "w": "él",
+   "start": 37.494,
+   "end": 37.634
+  },
+  {
+   "line": 5,
+   "w": "lo",
+   "start": 37.634,
+   "end": 37.754
+  },
+  {
+   "line": 5,
+   "w": "viera.",
+   "start": 37.754,
+   "end": 38.034
+  },
+  {
+   "line": 6,
+   "w": "Su",
+   "start": 38.521,
+   "end": 38.681
+  },
+  {
+   "line": 6,
+   "w": "prima",
+   "start": 38.681,
+   "end": 38.961
+  },
+  {
+   "line": 6,
+   "w": "Elena",
+   "start": 38.961,
+   "end": 39.221
+  },
+  {
+   "line": 6,
+   "w": "guarda",
+   "start": 39.221,
+   "end": 39.741
+  },
+  {
+   "line": 6,
+   "w": "lo",
+   "start": 39.741,
+   "end": 39.841
+  },
+  {
+   "line": 6,
+   "w": "mismo",
+   "start": 39.841,
+   "end": 40.141
+  },
+  {
+   "line": 6,
+   "w": "el",
+   "start": 40.141,
+   "end": 40.341
+  },
+  {
+   "line": 6,
+   "w": "primer",
+   "start": 40.341,
+   "end": 40.601
+  },
+  {
+   "line": 6,
+   "w": "año.",
+   "start": 40.601,
+   "end": 40.921
+  },
+  {
+   "line": 6,
+   "w": "Pero",
+   "start": 40.921,
+   "end": 41.561
+  },
+  {
+   "line": 6,
+   "w": "el",
+   "start": 41.561,
+   "end": 41.701
+  },
+  {
+   "line": 6,
+   "w": "segundo",
+   "start": 41.701,
+   "end": 42.001
+  },
+  {
+   "line": 6,
+   "w": "se",
+   "start": 42.001,
+   "end": 42.241
+  },
+  {
+   "line": 6,
+   "w": "lo",
+   "start": 42.241,
+   "end": 42.361
+  },
+  {
+   "line": 6,
+   "w": "gasta:",
+   "start": 42.361,
+   "end": 42.721
+  },
+  {
+   "line": 6,
+   "w": "un",
+   "start": 42.721,
+   "end": 43.201
+  },
+  {
+   "line": 6,
+   "w": "curso,",
+   "start": 43.201,
+   "end": 43.501
+  },
+  {
+   "line": 6,
+   "w": "un",
+   "start": 43.501,
+   "end": 44.041
+  },
+  {
+   "line": 6,
+   "w": "ordenador",
+   "start": 44.041,
+   "end": 44.581
+  },
+  {
+   "line": 6,
+   "w": "y",
+   "start": 44.581,
+   "end": 44.761
+  },
+  {
+   "line": 6,
+   "w": "una",
+   "start": 44.761,
+   "end": 44.941
+  },
+  {
+   "line": 6,
+   "w": "web.",
+   "start": 44.941,
+   "end": 45.141
+  },
+  {
+   "line": 7,
+   "w": "Con",
+   "start": 45.693,
+   "end": 46.461
+  },
+  {
+   "line": 7,
+   "w": "eso",
+   "start": 46.461,
+   "end": 47.455
+  },
+  {
+   "line": 7,
+   "w": "monta",
+   "start": 47.455,
+   "end": 49.165
+  },
+  {
+   "line": 7,
+   "w": "un",
+   "start": 49.165,
+   "end": 49.848
+  },
+  {
+   "line": 7,
+   "w": "servicio",
+   "start": 49.848,
+   "end": 50.778
+  },
+  {
+   "line": 7,
+   "w": "pequeño.",
+   "start": 50.778,
+   "end": 51.033
+  },
+  {
+   "line": 7,
+   "w": "El",
+   "start": 51.033,
+   "end": 51.106
+  },
+  {
+   "line": 7,
+   "w": "primer",
+   "start": 51.106,
+   "end": 51.326
+  },
+  {
+   "line": 7,
+   "w": "año",
+   "start": 51.326,
+   "end": 51.435
+  },
+  {
+   "line": 7,
+   "w": "pierde",
+   "start": 51.435,
+   "end": 51.655
+  },
+  {
+   "line": 7,
+   "w": "dinero.",
+   "start": 51.655,
+   "end": 51.867
+  },
+  {
+   "line": 7,
+   "w": "El",
+   "start": 51.867,
+   "end": 51.915
+  },
+  {
+   "line": 7,
+   "w": "tercero",
+   "start": 51.915,
+   "end": 52.139
+  },
+  {
+   "line": 7,
+   "w": "ya",
+   "start": 52.139,
+   "end": 52.282
+  },
+  {
+   "line": 7,
+   "w": "le",
+   "start": 52.282,
+   "end": 52.388
+  },
+  {
+   "line": 7,
+   "w": "deja",
+   "start": 52.388,
+   "end": 52.67
+  },
+  {
+   "line": 7,
+   "w": "cuatrocientos",
+   "start": 52.67,
+   "end": 53.562
+  },
+  {
+   "line": 7,
+   "w": "euros",
+   "start": 53.562,
+   "end": 53.689
+  },
+  {
+   "line": 7,
+   "w": "al",
+   "start": 53.689,
+   "end": 53.744
+  },
+  {
+   "line": 7,
+   "w": "mes:",
+   "start": 53.744,
+   "end": 53.827
+  },
+  {
+   "line": 7,
+   "w": "más",
+   "start": 53.827,
+   "end": 53.911
+  },
+  {
+   "line": 7,
+   "w": "de",
+   "start": 53.911,
+   "end": 54.004
+  },
+  {
+   "line": 7,
+   "w": "lo",
+   "start": 54.004,
+   "end": 54.1
+  },
+  {
+   "line": 7,
+   "w": "que",
+   "start": 54.1,
+   "end": 54.243
+  },
+  {
+   "line": 7,
+   "w": "Sergio",
+   "start": 54.243,
+   "end": 54.478
+  },
+  {
+   "line": 7,
+   "w": "guarda",
+   "start": 54.478,
+   "end": 54.726
+  },
+  {
+   "line": 7,
+   "w": "en",
+   "start": 54.726,
+   "end": 54.813
+  },
+  {
+   "line": 7,
+   "w": "un",
+   "start": 54.813,
+   "end": 54.9
+  },
+  {
+   "line": 7,
+   "w": "año",
+   "start": 54.9,
+   "end": 55.031
+  },
+  {
+   "line": 7,
+   "w": "entero.",
+   "start": 55.031,
+   "end": 55.293
+  },
+  {
+   "line": 8,
+   "w": "Pasa",
+   "start": 55.779,
+   "end": 56.039
+  },
+  {
+   "line": 8,
+   "w": "porque",
+   "start": 56.039,
+   "end": 56.319
+  },
+  {
+   "line": 8,
+   "w": "el",
+   "start": 56.319,
+   "end": 56.459
+  },
+  {
+   "line": 8,
+   "w": "dinero",
+   "start": 56.459,
+   "end": 56.719
+  },
+  {
+   "line": 8,
+   "w": "guardado",
+   "start": 56.719,
+   "end": 57.319
+  },
+  {
+   "line": 8,
+   "w": "solo",
+   "start": 57.319,
+   "end": 57.579
+  },
+  {
+   "line": 8,
+   "w": "sabe",
+   "start": 57.579,
+   "end": 57.919
+  },
+  {
+   "line": 8,
+   "w": "hacer",
+   "start": 57.919,
+   "end": 58.259
+  },
+  {
+   "line": 8,
+   "w": "una",
+   "start": 58.259,
+   "end": 58.459
+  },
+  {
+   "line": 8,
+   "w": "cosa:",
+   "start": 58.459,
+   "end": 58.819
+  },
+  {
+   "line": 8,
+   "w": "esperar.",
+   "start": 58.819,
+   "end": 59.659
+  },
+  {
+   "line": 8,
+   "w": "El",
+   "start": 59.659,
+   "end": 60.539
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 60.539,
+   "end": 60.679
+  },
+  {
+   "line": 8,
+   "w": "pones",
+   "start": 60.679,
+   "end": 60.979
+  },
+  {
+   "line": 8,
+   "w": "a",
+   "start": 60.979,
+   "end": 61.139
+  },
+  {
+   "line": 8,
+   "w": "trabajar",
+   "start": 61.139,
+   "end": 61.659
+  },
+  {
+   "line": 8,
+   "w": "puede",
+   "start": 61.659,
+   "end": 61.899
+  },
+  {
+   "line": 8,
+   "w": "multiplicarse.",
+   "start": 61.899,
+   "end": 62.719
+  },
+  {
+   "line": 9,
+   "w": "Por",
+   "start": 63.318,
+   "end": 63.458
+  },
+  {
+   "line": 9,
+   "w": "eso",
+   "start": 63.458,
+   "end": 63.658
+  },
+  {
+   "line": 9,
+   "w": "los",
+   "start": 63.658,
+   "end": 63.858
+  },
+  {
+   "line": 9,
+   "w": "ricos",
+   "start": 63.858,
+   "end": 64.238
+  },
+  {
+   "line": 9,
+   "w": "no",
+   "start": 64.238,
+   "end": 64.438
+  },
+  {
+   "line": 9,
+   "w": "son",
+   "start": 64.438,
+   "end": 64.658
+  },
+  {
+   "line": 9,
+   "w": "los",
+   "start": 64.658,
+   "end": 64.798
+  },
+  {
+   "line": 9,
+   "w": "que",
+   "start": 64.798,
+   "end": 64.958
+  },
+  {
+   "line": 9,
+   "w": "más",
+   "start": 64.958,
+   "end": 65.178
+  },
+  {
+   "line": 9,
+   "w": "guardan.",
+   "start": 65.178,
+   "end": 65.698
+  },
+  {
+   "line": 9,
+   "w": "Son",
+   "start": 65.698,
+   "end": 66.358
+  },
+  {
+   "line": 9,
+   "w": "los",
+   "start": 66.358,
+   "end": 66.558
+  },
+  {
+   "line": 9,
+   "w": "que",
+   "start": 66.558,
+   "end": 66.698
+  },
+  {
+   "line": 9,
+   "w": "mejor",
+   "start": 66.698,
+   "end": 67.018
+  },
+  {
+   "line": 9,
+   "w": "gastan.",
+   "start": 67.018,
+   "end": 67.538
+  },
+  {
+   "line": 10,
+   "w": "Claro,",
+   "start": 68.006,
+   "end": 68.246
+  },
+  {
+   "line": 10,
+   "w": "necesitas",
+   "start": 68.246,
+   "end": 69.206
+  },
+  {
+   "line": 10,
+   "w": "un",
+   "start": 69.206,
+   "end": 69.366
+  },
+  {
+   "line": 10,
+   "w": "colchón:",
+   "start": 69.366,
+   "end": 69.866
+  },
+  {
+   "line": 10,
+   "w": "unos",
+   "start": 69.866,
+   "end": 70.386
+  },
+  {
+   "line": 10,
+   "w": "meses",
+   "start": 70.386,
+   "end": 70.686
+  },
+  {
+   "line": 10,
+   "w": "de",
+   "start": 70.686,
+   "end": 70.886
+  },
+  {
+   "line": 10,
+   "w": "gastos",
+   "start": 70.886,
+   "end": 71.266
+  },
+  {
+   "line": 10,
+   "w": "para",
+   "start": 71.266,
+   "end": 71.446
+  },
+  {
+   "line": 10,
+   "w": "dormir",
+   "start": 71.446,
+   "end": 71.706
+  },
+  {
+   "line": 10,
+   "w": "tranquilo.",
+   "start": 71.706,
+   "end": 72.326
+  },
+  {
+   "line": 11,
+   "w": "Pero",
+   "start": 72.792,
+   "end": 72.932
+  },
+  {
+   "line": 11,
+   "w": "lo",
+   "start": 72.932,
+   "end": 73.072
+  },
+  {
+   "line": 11,
+   "w": "que",
+   "start": 73.072,
+   "end": 73.232
+  },
+  {
+   "line": 11,
+   "w": "pasa",
+   "start": 73.232,
+   "end": 73.492
+  },
+  {
+   "line": 11,
+   "w": "de",
+   "start": 73.492,
+   "end": 73.692
+  },
+  {
+   "line": 11,
+   "w": "ahí",
+   "start": 73.692,
+   "end": 73.872
+  },
+  {
+   "line": 11,
+   "w": "no",
+   "start": 73.872,
+   "end": 74.052
+  },
+  {
+   "line": 11,
+   "w": "es",
+   "start": 74.052,
+   "end": 74.212
+  },
+  {
+   "line": 11,
+   "w": "seguridad.",
+   "start": 74.212,
+   "end": 74.672
+  },
+  {
+   "line": 11,
+   "w": "Es",
+   "start": 74.672,
+   "end": 75.372
+  },
+  {
+   "line": 11,
+   "w": "dinero",
+   "start": 75.372,
+   "end": 75.632
+  },
+  {
+   "line": 11,
+   "w": "dormido.",
+   "start": 75.632,
+   "end": 76.172
+  },
+  {
+   "line": 12,
+   "w": "Ahorrar",
+   "start": 76.689,
+   "end": 77.109
+  },
+  {
+   "line": 12,
+   "w": "te",
+   "start": 77.109,
+   "end": 77.249
+  },
+  {
+   "line": 12,
+   "w": "protege",
+   "start": 77.249,
+   "end": 77.729
+  },
+  {
+   "line": 12,
+   "w": "de",
+   "start": 77.729,
+   "end": 77.829
+  },
+  {
+   "line": 12,
+   "w": "ser",
+   "start": 77.829,
+   "end": 78.009
+  },
+  {
+   "line": 12,
+   "w": "pobre.",
+   "start": 78.009,
+   "end": 78.369
+  },
+  {
+   "line": 12,
+   "w": "Para",
+   "start": 78.369,
+   "end": 78.989
+  },
+  {
+   "line": 12,
+   "w": "hacerte",
+   "start": 78.989,
+   "end": 79.429
+  },
+  {
+   "line": 12,
+   "w": "rico,",
+   "start": 79.429,
+   "end": 79.729
+  },
+  {
+   "line": 12,
+   "w": "tienes",
+   "start": 79.729,
+   "end": 80.129
+  },
+  {
+   "line": 12,
+   "w": "que",
+   "start": 80.129,
+   "end": 80.289
+  },
+  {
+   "line": 12,
+   "w": "saber",
+   "start": 80.289,
+   "end": 80.589
+  },
+  {
+   "line": 12,
+   "w": "en",
+   "start": 80.589,
+   "end": 80.789
+  },
+  {
+   "line": 12,
+   "w": "qué",
+   "start": 80.789,
+   "end": 80.889
+  },
+  {
+   "line": 12,
+   "w": "gastarlo.",
+   "start": 80.889,
+   "end": 81.389
+  }
+ ],
+ "engine": "fish",
+ "voice": "Marcus español",
+ "blocks": 13,
+ "cache_hits": 0,
+ "chars_sent": 1231
+}

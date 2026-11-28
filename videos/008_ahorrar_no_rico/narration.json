@@ -1,0 +1,21 @@
+{
+ "lang": "es",
+ "voice": {"provider": "fish", "name": "Marcus español", "voice_id": "93dc4e3a1a494d58ad0f50f712b8b152", "model": "s1", "temperature": 0.7, "top_p": 0.7},
+ "tempo": 1.0,
+ "max_gap": 0.35,
+ "lines": [
+  {"shot": "L01", "text": "Ahorrar dinero te protege de ser pobre. No te acerca a ser rico."},
+  {"shot": "L02", "text": "La mayoría cree que, si guarda lo suficiente, algún día tendrá bastante. Pero guardar y hacerse rico son dos cosas distintas."},
+  {"shot": "L03", "text": "Ahorrar es quitarle dinero a tu vida. Hacerse rico es ponerlo a trabajar en algo que te devuelva más."},
+  {"shot": "L04", "text": "Imagina a Sergio. Gana mil ochocientos euros y guarda trescientos cada mes, sin fallar uno."},
+  {"shot": "L05", "text": "No sale, no viaja, no se da ningún capricho. Diez años después tiene treinta y seis mil euros en el banco."},
+  {"shot": "L06", "text": "Y cada uno de esos años, la inflación le ha quitado un poco sin que él lo viera."},
+  {"shot": "L07", "text": "Su prima Elena guarda lo mismo el primer año. Pero el segundo se lo gasta: un curso, un ordenador y una web."},
+  {"shot": "L08", "text": "Con eso monta un servicio pequeño. El primer año pierde dinero. El tercero ya le deja cuatrocientos euros al mes: más de lo que Sergio guarda en un año entero."},
+  {"shot": "L09", "text": "Pasa porque el dinero guardado solo sabe hacer una cosa: esperar. El que pones a trabajar puede multiplicarse."},
+  {"shot": "L10", "text": "Por eso los ricos no son los que más guardan. Son los que mejor gastan."},
+  {"shot": "L11", "text": "Claro, necesitas un colchón: unos meses de gastos para dormir tranquilo."},
+  {"shot": "L12", "text": "Pero lo que pasa de ahí no es seguridad. Es dinero dormido."},
+  {"shot": "L13", "text": "Ahorrar te protege de ser pobre. Para hacerte rico, tienes que saber en qué gastarlo."}
+ ]
+}
