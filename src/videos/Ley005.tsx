@@ -27,11 +27,11 @@ export const LEY005_DEF: Ley005Props = {
 
 const GRIS = C.gris;
 const L = {stroke: C.hueso, strokeWidth: 4, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none'};
-const suelo = (x1: number, x2: number, y = 640, op = 0.55) => (
+export const suelo = (x1: number, x2: number, y = 640, op = 0.55) => (
   <line x1={x1} y1={y} x2={x2} y2={y} stroke={C.hueso} strokeWidth={3} strokeDasharray="14 12" opacity={op} />
 );
-const SOMBRA = 'drop-shadow(0 0 10px rgba(11,11,12,0.9)) ' + BRILLO_B;
-const CORONA = 'M -19 -141 L -19 -162 L -9 -152 L 0 -167 L 9 -152 L 19 -162 L 19 -141 Z';
+export const SOMBRA = 'drop-shadow(0 0 10px rgba(11,11,12,0.9)) ' + BRILLO_B;
+export const CORONA = 'M -19 -141 L -19 -162 L -9 -152 L 0 -167 L 9 -152 L 19 -162 L 19 -141 Z';
 
 // ───────── dibujos
 // Hucha de cerdito. (x, y) = pies; s = escala (1 ≈ 200 px de ancho).
@@ -66,7 +66,7 @@ const CajaFuerte: React.FC<{x: number; y: number; cierra: number}> = ({x, y, cie
 );
 
 // Calendario de un mes / año (cabecera rellena).
-const Hoja: React.FC<{x: number; y: number; arriba: string; abajo: string; s?: number; flip?: number}> = ({x, y, arriba, abajo, s = 1, flip = 0}) => (
+export const Hoja: React.FC<{x: number; y: number; arriba: string; abajo: string; s?: number; flip?: number}> = ({x, y, arriba, abajo, s = 1, flip = 0}) => (
   <g transform={`translate(${x} ${y}) scale(${s} ${s * (1 - 0.9 * flip)})`}>
     <rect x={-100} y={-110} width={200} height={220} rx={14} fill={C.negro} stroke={C.hueso} strokeWidth={4} />
     <rect x={-100} y={-110} width={200} height={54} rx={14} fill={C.hueso} />
@@ -126,7 +126,7 @@ const Web = () => (
     <path d="M -44 0 L 44 0 M -38 -22 L 38 -22 M -38 22 L 38 22" />
   </g>
 );
-const Zzz: React.FC<{t: number; x: number; y: number; op?: number}> = ({t, x, y, op = 1}) => (
+export const Zzz: React.FC<{t: number; x: number; y: number; op?: number}> = ({t, x, y, op = 1}) => (
   <g>
     {[0, 1, 2].map((i) => {
       const ph = (t * 0.7 + i * 0.33) % 1;
@@ -149,7 +149,7 @@ const Colchon: React.FC<{x: number; y: number; w: number}> = ({x, y, w}) => (
 );
 
 // Moneda que vuela de A a B con arco; p 0..1
-const Vuela: React.FC<{p: number; a: {x: number; y: number}; b: {x: number; y: number}; r?: number; alto?: number}> = ({p, a, b, r = 18, alto = 80}) =>
+export const Vuela: React.FC<{p: number; a: {x: number; y: number}; b: {x: number; y: number}; r?: number; alto?: number}> = ({p, a, b, r = 18, alto = 80}) =>
   p > 0 && p < 1 ? <Moneda x={lerp(a.x, b.x, eio(p))} y={lerp(a.y, b.y, eio(p)) - alto * Math.sin(Math.PI * p)} r={r} giro={p * 360} /> : null;
 
 // ───────── 1 · Gancho: abrazado a la hucha; la bandera RICO se aleja

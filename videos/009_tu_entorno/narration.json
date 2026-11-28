@@ -1,0 +1,20 @@
+{
+ "lang": "es",
+ "voice": {"provider": "fish", "name": "Marcus español", "voice_id": "93dc4e3a1a494d58ad0f50f712b8b152", "model": "s1", "temperature": 0.7, "top_p": 0.7},
+ "tempo": 1.0,
+ "max_gap": 0.35,
+ "lines": [
+  {"shot": "L01", "text": "El techo de lo que vas a ganar no lo pone tu talento. Lo pone tu entorno."},
+  {"shot": "L02", "text": "La mayoría cree que, si trabaja más que los de su alrededor, acabará por encima. Pero destacar en tu grupo no es salir de él."},
+  {"shot": "L03", "text": "Ser el mejor de tu grupo te hace sentir arriba. Pero el grupo entero puede estar en el sótano."},
+  {"shot": "L04", "text": "Imagina a Daniel. Es el que más gana de sus amigos: dos mil cien euros al mes."},
+  {"shot": "L05", "text": "Sus amigos hablan de fútbol y de lo caro que está todo. Si propone montar algo, le dicen que eso es para otros."},
+  {"shot": "L06", "text": "Un día, por trabajo, empieza a comer cada semana con tres clientes que tienen empresa."},
+  {"shot": "L07", "text": "Hablan de precios y de cuánto cobrar por hora. Para ellos, pedir cinco mil euros por un proyecto es normal."},
+  {"shot": "L08", "text": "A los seis meses, Daniel sube su tarifa. Al año, cobra el doble. No ha aprendido nada nuevo. Ha cambiado lo que le parece normal."},
+  {"shot": "L09", "text": "Pasa porque no copias lo que te enseñan. Copias lo que ves cada día. Y las cifras que oyes se vuelven tu techo."},
+  {"shot": "L10", "text": "Por eso, el que quiere ganar más no empieza por un curso. Empieza por cambiar de mesa."},
+  {"shot": "L11", "text": "Claro, no se trata de abandonar a tus amigos. Se trata de sumar a alguien que vaya tres pasos por delante."},
+  {"shot": "L12", "text": "El techo de lo que vas a ganar no lo pone tu talento. Lo pone lo que te parece normal."}
+ ]
+}

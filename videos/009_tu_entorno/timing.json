@@ -1,0 +1,1537 @@
+{
+ "voice_wav": "videos/009_tu_entorno/audio/voz.wav",
+ "duration": 75.037,
+ "lines": [
+  {
+   "shot": "L01",
+   "text": "El techo de lo que vas a ganar no lo pone tu talento. Lo pone tu entorno.",
+   "start": 0.0,
+   "end": 4.233
+  },
+  {
+   "shot": "L02",
+   "text": "La mayoría cree que, si trabaja más que los de su alrededor, acabará por encima. Pero destacar en tu grupo no es salir de él.",
+   "start": 4.583,
+   "end": 12.226
+  },
+  {
+   "shot": "L03",
+   "text": "Ser el mejor de tu grupo te hace sentir arriba. Pero el grupo entero puede estar en el sótano.",
+   "start": 12.576,
+   "end": 17.811
+  },
+  {
+   "shot": "L04",
+   "text": "Imagina a Daniel. Es el que más gana de sus amigos: dos mil cien euros al mes.",
+   "start": 18.161,
+   "end": 23.334
+  },
+  {
+   "shot": "L05",
+   "text": "Sus amigos hablan de fútbol y de lo caro que está todo. Si propone montar algo, le dicen que eso es para otros.",
+   "start": 23.684,
+   "end": 30.045
+  },
+  {
+   "shot": "L06",
+   "text": "Un día, por trabajo, empieza a comer cada semana con tres clientes que tienen empresa.",
+   "start": 30.395,
+   "end": 35.456
+  },
+  {
+   "shot": "L07",
+   "text": "Hablan de precios y de cuánto cobrar por hora. Para ellos, pedir cinco mil euros por un proyecto es normal.",
+   "start": 35.806,
+   "end": 41.861
+  },
+  {
+   "shot": "L08",
+   "text": "A los seis meses, Daniel sube su tarifa. Al año, cobra el doble. No ha aprendido nada nuevo. Ha cambiado lo que le parece normal.",
+   "start": 42.211,
+   "end": 50.826
+  },
+  {
+   "shot": "L09",
+   "text": "Pasa porque no copias lo que te enseñan. Copias lo que ves cada día. Y las cifras que oyes se vuelven tu techo.",
+   "start": 51.176,
+   "end": 57.655
+  },
+  {
+   "shot": "L10",
+   "text": "Por eso, el que quiere ganar más no empieza por un curso. Empieza por cambiar de mesa.",
+   "start": 58.005,
+   "end": 63.173
+  },
+  {
+   "shot": "L11",
+   "text": "Claro, no se trata de abandonar a tus amigos. Se trata de sumar a alguien que vaya tres pasos por delante.",
+   "start": 63.523,
+   "end": 69.698
+  },
+  {
+   "shot": "L12",
+   "text": "El techo de lo que vas a ganar no lo pone tu talento. Lo pone lo que te parece normal.",
+   "start": 70.048,
+   "end": 75.037
+  }
+ ],
+ "words": [
+  {
+   "line": 0,
+   "w": "El",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "line": 0,
+   "w": "techo",
+   "start": 0.12,
+   "end": 0.44
+  },
+  {
+   "line": 0,
+   "w": "de",
+   "start": 0.44,
+   "end": 0.54
+  },
+  {
+   "line": 0,
+   "w": "lo",
+   "start": 0.54,
+   "end": 0.64
+  },
+  {
+   "line": 0,
+   "w": "que",
+   "start": 0.64,
+   "end": 0.76
+  },
+  {
+   "line": 0,
+   "w": "vas",
+   "start": 0.76,
+   "end": 0.92
+  },
+  {
+   "line": 0,
+   "w": "a",
+   "start": 0.92,
+   "end": 1.06
+  },
+  {
+   "line": 0,
+   "w": "ganar",
+   "start": 1.06,
+   "end": 1.42
+  },
+  {
+   "line": 0,
+   "w": "no",
+   "start": 1.42,
+   "end": 1.56
+  },
+  {
+   "line": 0,
+   "w": "lo",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "line": 0,
+   "w": "pone",
+   "start": 1.68,
+   "end": 1.88
+  },
+  {
+   "line": 0,
+   "w": "tu",
+   "start": 1.88,
+   "end": 2.1
+  },
+  {
+   "line": 0,
+   "w": "talento.",
+   "start": 2.1,
+   "end": 2.54
+  },
+  {
+   "line": 0,
+   "w": "Lo",
+   "start": 2.54,
+   "end": 3.2
+  },
+  {
+   "line": 0,
+   "w": "pone",
+   "start": 3.2,
+   "end": 3.42
+  },
+  {
+   "line": 0,
+   "w": "tu",
+   "start": 3.42,
+   "end": 3.62
+  },
+  {
+   "line": 0,
+   "w": "entorno.",
+   "start": 3.62,
+   "end": 4.04
+  },
+  {
+   "line": 1,
+   "w": "La",
+   "start": 4.583,
+   "end": 4.703
+  },
+  {
+   "line": 1,
+   "w": "mayoría",
+   "start": 4.703,
+   "end": 5.003
+  },
+  {
+   "line": 1,
+   "w": "cree",
+   "start": 5.003,
+   "end": 5.483
+  },
+  {
+   "line": 1,
+   "w": "que,",
+   "start": 5.483,
+   "end": 5.703
+  },
+  {
+   "line": 1,
+   "w": "si",
+   "start": 5.703,
+   "end": 5.903
+  },
+  {
+   "line": 1,
+   "w": "trabaja",
+   "start": 5.903,
+   "end": 6.363
+  },
+  {
+   "line": 1,
+   "w": "más",
+   "start": 6.363,
+   "end": 6.543
+  },
+  {
+   "line": 1,
+   "w": "que",
+   "start": 6.543,
+   "end": 6.723
+  },
+  {
+   "line": 1,
+   "w": "los",
+   "start": 6.723,
+   "end": 6.863
+  },
+  {
+   "line": 1,
+   "w": "de",
+   "start": 6.863,
+   "end": 7.003
+  },
+  {
+   "line": 1,
+   "w": "su",
+   "start": 7.003,
+   "end": 7.103
+  },
+  {
+   "line": 1,
+   "w": "alrededor,",
+   "start": 7.103,
+   "end": 7.603
+  },
+  {
+   "line": 1,
+   "w": "acabará",
+   "start": 7.603,
+   "end": 8.563
+  },
+  {
+   "line": 1,
+   "w": "por",
+   "start": 8.563,
+   "end": 8.743
+  },
+  {
+   "line": 1,
+   "w": "encima.",
+   "start": 8.743,
+   "end": 9.143
+  },
+  {
+   "line": 1,
+   "w": "Pero",
+   "start": 9.143,
+   "end": 10.243
+  },
+  {
+   "line": 1,
+   "w": "destacar",
+   "start": 10.243,
+   "end": 10.643
+  },
+  {
+   "line": 1,
+   "w": "en",
+   "start": 10.643,
+   "end": 10.743
+  },
+  {
+   "line": 1,
+   "w": "tu",
+   "start": 10.743,
+   "end": 10.883
+  },
+  {
+   "line": 1,
+   "w": "grupo",
+   "start": 10.883,
+   "end": 11.163
+  },
+  {
+   "line": 1,
+   "w": "no",
+   "start": 11.163,
+   "end": 11.383
+  },
+  {
+   "line": 1,
+   "w": "es",
+   "start": 11.383,
+   "end": 11.523
+  },
+  {
+   "line": 1,
+   "w": "salir",
+   "start": 11.523,
+   "end": 11.743
+  },
+  {
+   "line": 1,
+   "w": "de",
+   "start": 11.743,
+   "end": 11.943
+  },
+  {
+   "line": 1,
+   "w": "él.",
+   "start": 11.943,
+   "end": 12.123
+  },
+  {
+   "line": 2,
+   "w": "Ser",
+   "start": 12.576,
+   "end": 12.756
+  },
+  {
+   "line": 2,
+   "w": "el",
+   "start": 12.756,
+   "end": 12.896
+  },
+  {
+   "line": 2,
+   "w": "mejor",
+   "start": 12.896,
+   "end": 13.196
+  },
+  {
+   "line": 2,
+   "w": "de",
+   "start": 13.196,
+   "end": 13.376
+  },
+  {
+   "line": 2,
+   "w": "tu",
+   "start": 13.376,
+   "end": 13.516
+  },
+  {
+   "line": 2,
+   "w": "grupo",
+   "start": 13.516,
+   "end": 13.796
+  },
+  {
+   "line": 2,
+   "w": "te",
+   "start": 13.796,
+   "end": 14.016
+  },
+  {
+   "line": 2,
+   "w": "hace",
+   "start": 14.016,
+   "end": 14.216
+  },
+  {
+   "line": 2,
+   "w": "sentir",
+   "start": 14.216,
+   "end": 14.536
+  },
+  {
+   "line": 2,
+   "w": "arriba.",
+   "start": 14.536,
+   "end": 14.996
+  },
+  {
+   "line": 2,
+   "w": "Pero",
+   "start": 14.996,
+   "end": 15.596
+  },
+  {
+   "line": 2,
+   "w": "el",
+   "start": 15.596,
+   "end": 15.756
+  },
+  {
+   "line": 2,
+   "w": "grupo",
+   "start": 15.756,
+   "end": 15.976
+  },
+  {
+   "line": 2,
+   "w": "entero",
+   "start": 15.976,
+   "end": 16.416
+  },
+  {
+   "line": 2,
+   "w": "puede",
+   "start": 16.416,
+   "end": 16.656
+  },
+  {
+   "line": 2,
+   "w": "estar",
+   "start": 16.656,
+   "end": 16.976
+  },
+  {
+   "line": 2,
+   "w": "en",
+   "start": 16.976,
+   "end": 17.156
+  },
+  {
+   "line": 2,
+   "w": "el",
+   "start": 17.156,
+   "end": 17.256
+  },
+  {
+   "line": 2,
+   "w": "sótano.",
+   "start": 17.256,
+   "end": 17.636
+  },
+  {
+   "line": 3,
+   "w": "Imagina",
+   "start": 18.161,
+   "end": 18.681
+  },
+  {
+   "line": 3,
+   "w": "a",
+   "start": 18.681,
+   "end": 18.781
+  },
+  {
+   "line": 3,
+   "w": "Daniel.",
+   "start": 18.781,
+   "end": 19.041
+  },
+  {
+   "line": 3,
+   "w": "Es",
+   "start": 19.041,
+   "end": 19.801
+  },
+  {
+   "line": 3,
+   "w": "el",
+   "start": 19.801,
+   "end": 19.941
+  },
+  {
+   "line": 3,
+   "w": "que",
+   "start": 19.941,
+   "end": 20.061
+  },
+  {
+   "line": 3,
+   "w": "más",
+   "start": 20.061,
+   "end": 20.241
+  },
+  {
+   "line": 3,
+   "w": "gana",
+   "start": 20.241,
+   "end": 20.541
+  },
+  {
+   "line": 3,
+   "w": "de",
+   "start": 20.541,
+   "end": 20.661
+  },
+  {
+   "line": 3,
+   "w": "sus",
+   "start": 20.661,
+   "end": 20.801
+  },
+  {
+   "line": 3,
+   "w": "amigos:",
+   "start": 20.801,
+   "end": 21.161
+  },
+  {
+   "line": 3,
+   "w": "dos",
+   "start": 21.161,
+   "end": 21.921
+  },
+  {
+   "line": 3,
+   "w": "mil",
+   "start": 21.921,
+   "end": 22.141
+  },
+  {
+   "line": 3,
+   "w": "cien",
+   "start": 22.141,
+   "end": 22.461
+  },
+  {
+   "line": 3,
+   "w": "euros",
+   "start": 22.461,
+   "end": 22.681
+  },
+  {
+   "line": 3,
+   "w": "al",
+   "start": 22.681,
+   "end": 22.941
+  },
+  {
+   "line": 3,
+   "w": "mes.",
+   "start": 22.941,
+   "end": 23.121
+  },
+  {
+   "line": 4,
+   "w": "Sus",
+   "start": 23.684,
+   "end": 23.824
+  },
+  {
+   "line": 4,
+   "w": "amigos",
+   "start": 23.824,
+   "end": 24.244
+  },
+  {
+   "line": 4,
+   "w": "hablan",
+   "start": 24.244,
+   "end": 24.664
+  },
+  {
+   "line": 4,
+   "w": "de",
+   "start": 24.664,
+   "end": 24.804
+  },
+  {
+   "line": 4,
+   "w": "fútbol",
+   "start": 24.804,
+   "end": 25.264
+  },
+  {
+   "line": 4,
+   "w": "y",
+   "start": 25.264,
+   "end": 25.344
+  },
+  {
+   "line": 4,
+   "w": "de",
+   "start": 25.344,
+   "end": 25.464
+  },
+  {
+   "line": 4,
+   "w": "lo",
+   "start": 25.464,
+   "end": 25.564
+  },
+  {
+   "line": 4,
+   "w": "caro",
+   "start": 25.564,
+   "end": 25.884
+  },
+  {
+   "line": 4,
+   "w": "que",
+   "start": 25.884,
+   "end": 26.004
+  },
+  {
+   "line": 4,
+   "w": "está",
+   "start": 26.004,
+   "end": 26.184
+  },
+  {
+   "line": 4,
+   "w": "todo.",
+   "start": 26.184,
+   "end": 26.504
+  },
+  {
+   "line": 4,
+   "w": "Si",
+   "start": 26.504,
+   "end": 27.224
+  },
+  {
+   "line": 4,
+   "w": "propone",
+   "start": 27.224,
+   "end": 27.684
+  },
+  {
+   "line": 4,
+   "w": "montar",
+   "start": 27.684,
+   "end": 28.084
+  },
+  {
+   "line": 4,
+   "w": "algo,",
+   "start": 28.084,
+   "end": 28.324
+  },
+  {
+   "line": 4,
+   "w": "le",
+   "start": 28.324,
+   "end": 28.504
+  },
+  {
+   "line": 4,
+   "w": "dicen",
+   "start": 28.504,
+   "end": 28.784
+  },
+  {
+   "line": 4,
+   "w": "que",
+   "start": 28.784,
+   "end": 29.004
+  },
+  {
+   "line": 4,
+   "w": "eso",
+   "start": 29.004,
+   "end": 29.204
+  },
+  {
+   "line": 4,
+   "w": "es",
+   "start": 29.204,
+   "end": 29.344
+  },
+  {
+   "line": 4,
+   "w": "para",
+   "start": 29.344,
+   "end": 29.504
+  },
+  {
+   "line": 4,
+   "w": "otros.",
+   "start": 29.504,
+   "end": 29.764
+  },
+  {
+   "line": 5,
+   "w": "Un",
+   "start": 30.395,
+   "end": 30.535
+  },
+  {
+   "line": 5,
+   "w": "día,",
+   "start": 30.535,
+   "end": 30.735
+  },
+  {
+   "line": 5,
+   "w": "por",
+   "start": 30.735,
+   "end": 30.935
+  },
+  {
+   "line": 5,
+   "w": "trabajo,",
+   "start": 30.935,
+   "end": 31.495
+  },
+  {
+   "line": 5,
+   "w": "empieza",
+   "start": 31.495,
+   "end": 32.255
+  },
+  {
+   "line": 5,
+   "w": "a",
+   "start": 32.255,
+   "end": 32.415
+  },
+  {
+   "line": 5,
+   "w": "comer",
+   "start": 32.415,
+   "end": 32.615
+  },
+  {
+   "line": 5,
+   "w": "cada",
+   "start": 32.615,
+   "end": 32.915
+  },
+  {
+   "line": 5,
+   "w": "semana",
+   "start": 32.915,
+   "end": 33.335
+  },
+  {
+   "line": 5,
+   "w": "con",
+   "start": 33.335,
+   "end": 33.615
+  },
+  {
+   "line": 5,
+   "w": "tres",
+   "start": 33.615,
+   "end": 33.855
+  },
+  {
+   "line": 5,
+   "w": "clientes",
+   "start": 33.855,
+   "end": 34.415
+  },
+  {
+   "line": 5,
+   "w": "que",
+   "start": 34.415,
+   "end": 34.515
+  },
+  {
+   "line": 5,
+   "w": "tienen",
+   "start": 34.515,
+   "end": 34.815
+  },
+  {
+   "line": 5,
+   "w": "empresa.",
+   "start": 34.815,
+   "end": 35.155
+  },
+  {
+   "line": 6,
+   "w": "Hablan",
+   "start": 35.806,
+   "end": 36.086
+  },
+  {
+   "line": 6,
+   "w": "de",
+   "start": 36.086,
+   "end": 36.246
+  },
+  {
+   "line": 6,
+   "w": "precios",
+   "start": 36.246,
+   "end": 36.666
+  },
+  {
+   "line": 6,
+   "w": "y",
+   "start": 36.666,
+   "end": 36.846
+  },
+  {
+   "line": 6,
+   "w": "de",
+   "start": 36.846,
+   "end": 36.966
+  },
+  {
+   "line": 6,
+   "w": "cuánto",
+   "start": 36.966,
+   "end": 37.406
+  },
+  {
+   "line": 6,
+   "w": "cobrar",
+   "start": 37.406,
+   "end": 37.706
+  },
+  {
+   "line": 6,
+   "w": "por",
+   "start": 37.706,
+   "end": 37.926
+  },
+  {
+   "line": 6,
+   "w": "hora.",
+   "start": 37.926,
+   "end": 38.166
+  },
+  {
+   "line": 6,
+   "w": "Para",
+   "start": 38.166,
+   "end": 38.726
+  },
+  {
+   "line": 6,
+   "w": "ellos,",
+   "start": 38.726,
+   "end": 39.026
+  },
+  {
+   "line": 6,
+   "w": "pedir",
+   "start": 39.026,
+   "end": 39.426
+  },
+  {
+   "line": 6,
+   "w": "cinco",
+   "start": 39.426,
+   "end": 39.766
+  },
+  {
+   "line": 6,
+   "w": "mil",
+   "start": 39.766,
+   "end": 40.066
+  },
+  {
+   "line": 6,
+   "w": "euros",
+   "start": 40.066,
+   "end": 40.286
+  },
+  {
+   "line": 6,
+   "w": "por",
+   "start": 40.286,
+   "end": 40.546
+  },
+  {
+   "line": 6,
+   "w": "un",
+   "start": 40.546,
+   "end": 40.666
+  },
+  {
+   "line": 6,
+   "w": "proyecto",
+   "start": 40.666,
+   "end": 41.066
+  },
+  {
+   "line": 6,
+   "w": "es",
+   "start": 41.066,
+   "end": 41.306
+  },
+  {
+   "line": 6,
+   "w": "normal.",
+   "start": 41.306,
+   "end": 41.606
+  },
+  {
+   "line": 7,
+   "w": "A",
+   "start": 42.211,
+   "end": 42.311
+  },
+  {
+   "line": 7,
+   "w": "los",
+   "start": 42.311,
+   "end": 42.411
+  },
+  {
+   "line": 7,
+   "w": "seis",
+   "start": 42.411,
+   "end": 42.611
+  },
+  {
+   "line": 7,
+   "w": "meses,",
+   "start": 42.611,
+   "end": 42.971
+  },
+  {
+   "line": 7,
+   "w": "Daniel",
+   "start": 42.971,
+   "end": 43.751
+  },
+  {
+   "line": 7,
+   "w": "sube",
+   "start": 43.751,
+   "end": 44.131
+  },
+  {
+   "line": 7,
+   "w": "su",
+   "start": 44.131,
+   "end": 44.231
+  },
+  {
+   "line": 7,
+   "w": "tarifa.",
+   "start": 44.231,
+   "end": 44.691
+  },
+  {
+   "line": 7,
+   "w": "Al",
+   "start": 44.691,
+   "end": 45.291
+  },
+  {
+   "line": 7,
+   "w": "año,",
+   "start": 45.291,
+   "end": 45.531
+  },
+  {
+   "line": 7,
+   "w": "cobra",
+   "start": 45.531,
+   "end": 46.011
+  },
+  {
+   "line": 7,
+   "w": "el",
+   "start": 46.011,
+   "end": 46.191
+  },
+  {
+   "line": 7,
+   "w": "doble.",
+   "start": 46.191,
+   "end": 46.571
+  },
+  {
+   "line": 7,
+   "w": "No",
+   "start": 46.571,
+   "end": 47.131
+  },
+  {
+   "line": 7,
+   "w": "ha",
+   "start": 47.131,
+   "end": 47.271
+  },
+  {
+   "line": 7,
+   "w": "aprendido",
+   "start": 47.271,
+   "end": 47.791
+  },
+  {
+   "line": 7,
+   "w": "nada",
+   "start": 47.791,
+   "end": 47.971
+  },
+  {
+   "line": 7,
+   "w": "nuevo.",
+   "start": 47.971,
+   "end": 48.351
+  },
+  {
+   "line": 7,
+   "w": "Ha",
+   "start": 48.351,
+   "end": 49.011
+  },
+  {
+   "line": 7,
+   "w": "cambiado",
+   "start": 49.011,
+   "end": 49.531
+  },
+  {
+   "line": 7,
+   "w": "lo",
+   "start": 49.531,
+   "end": 49.651
+  },
+  {
+   "line": 7,
+   "w": "que",
+   "start": 49.651,
+   "end": 49.771
+  },
+  {
+   "line": 7,
+   "w": "le",
+   "start": 49.771,
+   "end": 49.891
+  },
+  {
+   "line": 7,
+   "w": "parece",
+   "start": 49.891,
+   "end": 50.191
+  },
+  {
+   "line": 7,
+   "w": "normal.",
+   "start": 50.191,
+   "end": 50.491
+  },
+  {
+   "line": 8,
+   "w": "Pasa",
+   "start": 51.176,
+   "end": 51.476
+  },
+  {
+   "line": 8,
+   "w": "porque",
+   "start": 51.476,
+   "end": 51.756
+  },
+  {
+   "line": 8,
+   "w": "no",
+   "start": 51.756,
+   "end": 51.976
+  },
+  {
+   "line": 8,
+   "w": "copias",
+   "start": 51.976,
+   "end": 52.396
+  },
+  {
+   "line": 8,
+   "w": "lo",
+   "start": 52.396,
+   "end": 52.536
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 52.536,
+   "end": 52.656
+  },
+  {
+   "line": 8,
+   "w": "te",
+   "start": 52.656,
+   "end": 52.776
+  },
+  {
+   "line": 8,
+   "w": "enseñan.",
+   "start": 52.776,
+   "end": 53.316
+  },
+  {
+   "line": 8,
+   "w": "Copias",
+   "start": 53.316,
+   "end": 54.036
+  },
+  {
+   "line": 8,
+   "w": "lo",
+   "start": 54.036,
+   "end": 54.176
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 54.176,
+   "end": 54.316
+  },
+  {
+   "line": 8,
+   "w": "ves",
+   "start": 54.316,
+   "end": 54.476
+  },
+  {
+   "line": 8,
+   "w": "cada",
+   "start": 54.476,
+   "end": 54.676
+  },
+  {
+   "line": 8,
+   "w": "día.",
+   "start": 54.676,
+   "end": 54.996
+  },
+  {
+   "line": 8,
+   "w": "Y",
+   "start": 54.996,
+   "end": 55.476
+  },
+  {
+   "line": 8,
+   "w": "las",
+   "start": 55.476,
+   "end": 55.616
+  },
+  {
+   "line": 8,
+   "w": "cifras",
+   "start": 55.616,
+   "end": 55.956
+  },
+  {
+   "line": 8,
+   "w": "que",
+   "start": 55.956,
+   "end": 56.156
+  },
+  {
+   "line": 8,
+   "w": "oyes",
+   "start": 56.156,
+   "end": 56.496
+  },
+  {
+   "line": 8,
+   "w": "se",
+   "start": 56.496,
+   "end": 56.636
+  },
+  {
+   "line": 8,
+   "w": "vuelven",
+   "start": 56.636,
+   "end": 56.976
+  },
+  {
+   "line": 8,
+   "w": "tu",
+   "start": 56.976,
+   "end": 57.176
+  },
+  {
+   "line": 8,
+   "w": "techo.",
+   "start": 57.176,
+   "end": 57.516
+  },
+  {
+   "line": 9,
+   "w": "Por",
+   "start": 58.005,
+   "end": 58.125
+  },
+  {
+   "line": 9,
+   "w": "eso,",
+   "start": 58.125,
+   "end": 58.365
+  },
+  {
+   "line": 9,
+   "w": "el",
+   "start": 58.365,
+   "end": 58.565
+  },
+  {
+   "line": 9,
+   "w": "que",
+   "start": 58.565,
+   "end": 58.725
+  },
+  {
+   "line": 9,
+   "w": "quiere",
+   "start": 58.725,
+   "end": 58.945
+  },
+  {
+   "line": 9,
+   "w": "ganar",
+   "start": 58.945,
+   "end": 59.325
+  },
+  {
+   "line": 9,
+   "w": "más",
+   "start": 59.325,
+   "end": 59.545
+  },
+  {
+   "line": 9,
+   "w": "no",
+   "start": 59.545,
+   "end": 59.865
+  },
+  {
+   "line": 9,
+   "w": "empieza",
+   "start": 59.865,
+   "end": 60.225
+  },
+  {
+   "line": 9,
+   "w": "por",
+   "start": 60.225,
+   "end": 60.525
+  },
+  {
+   "line": 9,
+   "w": "un",
+   "start": 60.525,
+   "end": 60.645
+  },
+  {
+   "line": 9,
+   "w": "curso.",
+   "start": 60.645,
+   "end": 60.985
+  },
+  {
+   "line": 9,
+   "w": "Empieza",
+   "start": 60.985,
+   "end": 61.945
+  },
+  {
+   "line": 9,
+   "w": "por",
+   "start": 61.945,
+   "end": 62.165
+  },
+  {
+   "line": 9,
+   "w": "cambiar",
+   "start": 62.165,
+   "end": 62.445
+  },
+  {
+   "line": 9,
+   "w": "de",
+   "start": 62.445,
+   "end": 62.705
+  },
+  {
+   "line": 9,
+   "w": "mesa.",
+   "start": 62.705,
+   "end": 62.945
+  },
+  {
+   "line": 10,
+   "w": "Claro,",
+   "start": 63.523,
+   "end": 63.763
+  },
+  {
+   "line": 10,
+   "w": "no",
+   "start": 63.763,
+   "end": 64.323
+  },
+  {
+   "line": 10,
+   "w": "se",
+   "start": 64.323,
+   "end": 64.483
+  },
+  {
+   "line": 10,
+   "w": "trata",
+   "start": 64.483,
+   "end": 64.803
+  },
+  {
+   "line": 10,
+   "w": "de",
+   "start": 64.803,
+   "end": 64.923
+  },
+  {
+   "line": 10,
+   "w": "abandonar",
+   "start": 64.923,
+   "end": 65.443
+  },
+  {
+   "line": 10,
+   "w": "a",
+   "start": 65.443,
+   "end": 65.503
+  },
+  {
+   "line": 10,
+   "w": "tus",
+   "start": 65.503,
+   "end": 65.663
+  },
+  {
+   "line": 10,
+   "w": "amigos.",
+   "start": 65.663,
+   "end": 65.983
+  },
+  {
+   "line": 10,
+   "w": "Se",
+   "start": 65.983,
+   "end": 66.663
+  },
+  {
+   "line": 10,
+   "w": "trata",
+   "start": 66.663,
+   "end": 67.003
+  },
+  {
+   "line": 10,
+   "w": "de",
+   "start": 67.003,
+   "end": 67.123
+  },
+  {
+   "line": 10,
+   "w": "sumar",
+   "start": 67.123,
+   "end": 67.483
+  },
+  {
+   "line": 10,
+   "w": "a",
+   "start": 67.483,
+   "end": 67.563
+  },
+  {
+   "line": 10,
+   "w": "alguien",
+   "start": 67.563,
+   "end": 67.803
+  },
+  {
+   "line": 10,
+   "w": "que",
+   "start": 67.803,
+   "end": 68.023
+  },
+  {
+   "line": 10,
+   "w": "vaya",
+   "start": 68.023,
+   "end": 68.183
+  },
+  {
+   "line": 10,
+   "w": "tres",
+   "start": 68.183,
+   "end": 68.543
+  },
+  {
+   "line": 10,
+   "w": "pasos",
+   "start": 68.543,
+   "end": 68.943
+  },
+  {
+   "line": 10,
+   "w": "por",
+   "start": 68.943,
+   "end": 69.103
+  },
+  {
+   "line": 10,
+   "w": "delante.",
+   "start": 69.103,
+   "end": 69.543
+  },
+  {
+   "line": 11,
+   "w": "El",
+   "start": 70.048,
+   "end": 70.168
+  },
+  {
+   "line": 11,
+   "w": "techo",
+   "start": 70.168,
+   "end": 70.508
+  },
+  {
+   "line": 11,
+   "w": "de",
+   "start": 70.508,
+   "end": 70.608
+  },
+  {
+   "line": 11,
+   "w": "lo",
+   "start": 70.608,
+   "end": 70.708
+  },
+  {
+   "line": 11,
+   "w": "que",
+   "start": 70.708,
+   "end": 70.828
+  },
+  {
+   "line": 11,
+   "w": "vas",
+   "start": 70.828,
+   "end": 71.008
+  },
+  {
+   "line": 11,
+   "w": "a",
+   "start": 71.008,
+   "end": 71.128
+  },
+  {
+   "line": 11,
+   "w": "ganar",
+   "start": 71.128,
+   "end": 71.488
+  },
+  {
+   "line": 11,
+   "w": "no",
+   "start": 71.488,
+   "end": 71.648
+  },
+  {
+   "line": 11,
+   "w": "lo",
+   "start": 71.648,
+   "end": 71.768
+  },
+  {
+   "line": 11,
+   "w": "pone",
+   "start": 71.768,
+   "end": 71.988
+  },
+  {
+   "line": 11,
+   "w": "tu",
+   "start": 71.988,
+   "end": 72.208
+  },
+  {
+   "line": 11,
+   "w": "talento.",
+   "start": 72.208,
+   "end": 72.648
+  },
+  {
+   "line": 11,
+   "w": "Lo",
+   "start": 72.648,
+   "end": 73.348
+  },
+  {
+   "line": 11,
+   "w": "pone",
+   "start": 73.348,
+   "end": 73.628
+  },
+  {
+   "line": 11,
+   "w": "lo",
+   "start": 73.628,
+   "end": 73.788
+  },
+  {
+   "line": 11,
+   "w": "que",
+   "start": 73.788,
+   "end": 73.928
+  },
+  {
+   "line": 11,
+   "w": "te",
+   "start": 73.928,
+   "end": 74.088
+  },
+  {
+   "line": 11,
+   "w": "parece",
+   "start": 74.088,
+   "end": 74.368
+  },
+  {
+   "line": 11,
+   "w": "normal.",
+   "start": 74.368,
+   "end": 74.688
+  }
+ ],
+ "engine": "fish",
+ "voice": "Marcus español",
+ "blocks": 12,
+ "cache_hits": 0,
+ "chars_sent": 1192
+}
