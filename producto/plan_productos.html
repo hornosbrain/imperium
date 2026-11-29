@@ -1,0 +1,440 @@
+<title>Productos Imperium</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Sora:wght@300;400;600;700&display=swap">
+<style>
+/* Layout: una columna de lectura (escalera de 3 peldaños), cada producto = portada a la izquierda + ficha a la derecha; en móvil se apila. Marca de un solo look (negro + oro). */
+:root{
+  --negro:#0B0B0C; --carbon:#151412; --linea:#2A2823;
+  --hueso:#F2EFE6; --gris:#8F8C85; --oro:#D9A93A; --oro-claro:#F0CF79; --rojo:#C0563F;
+  --display:'Cinzel', 'Trajan Pro', Georgia, serif;
+  --texto:'Sora', 'Segoe UI', system-ui, sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--negro);color:var(--hueso);font-family:var(--texto);font-size:15px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+.pag{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:72px}
+h1,h2,h3{font-family:var(--display);font-weight:700;text-wrap:balance;margin:0;letter-spacing:.02em}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08}
+h2{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.15}
+h3{font-size:1.1rem}
+p{margin:0;max-width:65ch}
+.eti{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--oro);font-weight:600}
+.suave{color:var(--gris)}
+.oro{color:var(--oro)}
+header{padding-top:48px;display:flex;flex-direction:column;gap:18px}
+.decision{border-left:2px solid var(--oro);padding:4px 0 4px 16px;font-size:1.05rem}
+/* Escalera */
+.escalera{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end}
+.peldano{background:var(--carbon);border:1px solid var(--linea);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.peldano:nth-child(1){min-height:150px}.peldano:nth-child(2){min-height:200px}.peldano:nth-child(3){min-height:250px;border-color:var(--oro)}
+.peldano .precio{font-family:var(--display);font-size:1.7rem;color:var(--oro);font-variant-numeric:tabular-nums}
+.peldano .n{font-family:var(--display);color:var(--gris);font-size:.85rem}
+.flujo{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.85rem;color:var(--gris);margin-top:14px}
+.flujo b{color:var(--hueso);font-weight:600;background:var(--carbon);border:1px solid var(--linea);padding:4px 10px;border-radius:99px}
+/* Producto */
+.prod{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px;align-items:start}
+.ficha{display:flex;flex-direction:column;gap:18px;min-width:0}
+.datos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.dato{border-top:1px solid var(--linea);padding-top:8px}
+.dato .v{font-family:var(--display);font-size:1.25rem;color:var(--hueso);font-variant-numeric:tabular-nums}
+.dato .k{font-size:.75rem;color:var(--gris)}
+ul.lista{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+ul.lista li::marker{color:var(--oro)}
+.partes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.parte{background:var(--carbon);border:1px solid var(--linea);border-radius:6px;padding:14px;min-width:0}
+.parte h3{font-size:.95rem;color:var(--oro);margin-bottom:6px}
+.parte p{font-size:.85rem;color:var(--gris)}
+/* Portadas */
+.libro{position:relative;aspect-ratio:2/3;max-width:100%;border-radius:3px 8px 8px 3px;overflow:hidden;
+  background:radial-gradient(120% 70% at 50% 38%,#1d1b17 0%,var(--negro) 70%);
+  box-shadow:inset 10px 0 18px -8px rgba(0,0,0,.9),inset 2px 0 0 rgba(255,255,255,.05),18px 24px 40px rgba(0,0,0,.6),0 0 0 1px #262420;
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:9% 8% 8%;text-align:center}
+.libro::before{content:"";position:absolute;inset:4.5%;border:1px solid rgba(217,169,58,.45);border-radius:2px;pointer-events:none}
+.libro .marca{font-family:var(--display);letter-spacing:.42em;font-size:clamp(.6rem,1.6vw,.78rem);color:var(--oro);padding-left:.42em}
+.libro .tit{font-family:var(--display);font-weight:900;color:var(--hueso);line-height:1.02;letter-spacing:.04em}
+.libro .sub{font-size:clamp(.62rem,1.7vw,.82rem);color:var(--gris);letter-spacing:.04em;max-width:24ch;margin:0 auto}
+.libro .pie{font-family:var(--display);font-size:clamp(.55rem,1.4vw,.7rem);letter-spacing:.3em;color:var(--gris)}
+.libro svg.emb{width:62%;height:auto}
+.grande .tit{font-size:clamp(1.5rem,4.6vw,2.15rem)}
+.mini .tit{font-size:clamp(.95rem,3.4vw,1.15rem)}
+.mini{padding:10% 7% 9%}
+.mini .sub{font-size:.62rem}
+.alts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.alt{display:flex;flex-direction:column;gap:8px;min-width:0}
+.alt .nota{font-size:.78rem;color:var(--gris)}
+.pdf{aspect-ratio:1/1.414;background:var(--hueso);color:var(--negro);border-radius:2px;padding:9% 8%;display:flex;flex-direction:column;justify-content:space-between;
+  box-shadow:14px 18px 36px rgba(0,0,0,.55);max-width:100%;position:relative}
+.pdf .marca{font-family:var(--display);letter-spacing:.42em;font-size:.72rem;color:#7a5a12}
+.pdf .tit{font-family:var(--display);font-weight:900;font-size:clamp(1.7rem,5vw,2.3rem);line-height:1;letter-spacing:.02em}
+.pdf .sub{font-size:.8rem;color:#55524b;max-width:26ch}
+.pdf .gratis{position:absolute;top:7%;right:-10px;background:var(--oro);color:var(--negro);font-weight:700;font-size:.7rem;letter-spacing:.14em;padding:5px 12px 5px 10px}
+.pdf svg{width:100%;height:auto}
+/* Caja del kit */
+.caja-esc{perspective:1100px;display:flex;justify-content:center;padding:10px 0 10px}
+.caja{position:relative;width:100%;max-width:300px;aspect-ratio:3/3.7;transform:rotateY(-18deg) rotateX(4deg);transform-style:preserve-3d}
+.cara{position:absolute;inset:0;background:linear-gradient(160deg,#17150f,var(--negro) 60%);border:1px solid #3a3426;border-radius:4px;
+  padding:9% 8%;display:flex;flex-direction:column;gap:6%;box-shadow:24px 30px 50px rgba(0,0,0,.65)}
+.lado{position:absolute;top:0;right:0;width:20%;height:100%;transform-origin:right center;transform:rotateY(90deg);
+  background:linear-gradient(90deg,#0e0d0b,#1b1912);border:1px solid #3a3426;display:flex;align-items:center;justify-content:center}
+.lado span{writing-mode:vertical-rl;font-family:var(--display);letter-spacing:.4em;color:var(--oro);font-size:.62rem}
+.caja .marca{font-family:var(--display);letter-spacing:.42em;font-size:.66rem;color:var(--oro)}
+.caja .tit{font-family:var(--display);font-weight:900;font-size:clamp(1.35rem,4.4vw,1.75rem);line-height:1.02;color:var(--hueso)}
+.caja .sub{font-size:.68rem;color:var(--gris);line-height:1.45}
+.rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;flex:1}
+.rejilla div{background:#1d1b16;border:1px solid #2e2a20;border-radius:3px;display:flex;align-items:center;justify-content:center}
+.rejilla svg{width:72%;height:auto}
+.caja .pie{font-size:.58rem;letter-spacing:.2em;color:var(--gris);text-transform:uppercase;text-align:center}
+/* Estilos del kit */
+.estilos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.estilo{background:var(--carbon);border:1px solid var(--linea);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.estilo svg{width:54px;height:54px}
+.estilo h3{font-size:.98rem}
+.estilo p{font-size:.84rem;color:var(--gris)}
+.estilo .canal{font-size:.72rem;color:var(--oro);letter-spacing:.06em}
+/* Fases */
+.fases{display:flex;flex-direction:column;border-top:1px solid var(--linea)}
+.fase{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--linea)}
+.fase .num{font-family:var(--display);color:var(--oro);font-size:1.1rem}
+.fase b{font-weight:600}
+.fase span{color:var(--gris);font-size:.88rem;display:block}
+.prompt{background:#11100d;border:1px solid #3a3426;border-radius:6px;padding:16px;font-size:.86rem;display:flex;flex-direction:column;gap:8px}
+.prompt code{font-family:ui-monospace,Consolas,monospace;font-size:.82rem;color:var(--oro-claro);white-space:pre-wrap;display:block;line-height:1.55}
+/* Avisos y calendario */
+.avisos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.aviso{border:1px solid var(--linea);border-radius:6px;padding:16px;min-width:0}
+.aviso h3{font-family:var(--texto);font-size:.9rem;font-weight:700;margin-bottom:8px}
+.aviso.no h3{color:var(--rojo)} .aviso.si h3{color:var(--oro)}
+.aviso ul{margin:0;padding-left:18px;font-size:.86rem;color:var(--gris);display:flex;flex-direction:column;gap:4px}
+.cal{width:100%;border-collapse:collapse;font-size:.88rem}
+.cal td{padding:10px 8px;border-bottom:1px solid var(--linea);vertical-align:top}
+.cal td:first-child{font-family:var(--display);color:var(--oro);white-space:nowrap;width:1%}
+.tabla{overflow-x:auto}
+.pide{background:var(--carbon);border:1px solid var(--oro);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.pide ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+section{display:flex;flex-direction:column;gap:22px}
+@media (max-width:760px){
+  .prod{grid-template-columns:1fr;gap:28px}
+  .prod>.portada{max-width:300px;margin:0 auto;width:100%}
+  .estilos{grid-template-columns:1fr 1fr}
+  .partes{grid-template-columns:1fr}
+  .avisos{grid-template-columns:1fr}
+}
+@media (max-width:460px){
+  .escalera{grid-template-columns:1fr}
+  .peldano{min-height:0!important}
+  .estilos{grid-template-columns:1fr}
+  .alts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .datos{grid-template-columns:1fr 1fr}
+}
+</style>
+
+<!-- Piezas reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="peon" viewBox="0 0 100 140">
+      <circle cx="50" cy="30" r="17" fill="currentColor"/>
+      <path d="M36 52h28l-4 8H40z" fill="currentColor"/>
+      <path d="M41 60h18l9 48H32z" fill="currentColor"/>
+      <rect x="22" y="108" width="56" height="10" rx="2" fill="currentColor"/>
+      <rect x="16" y="120" width="68" height="11" rx="2" fill="currentColor"/>
+    </symbol>
+    <symbol id="corona" viewBox="0 0 60 30">
+      <path d="M4 28 L2 6 L16 16 L30 2 L44 16 L58 6 L56 28 Z" fill="#D9A93A"/>
+      <circle cx="30" cy="4" r="3" fill="#F0CF79"/>
+    </symbol>
+    <ellipse id="hoja" cx="100" cy="17" rx="4.2" ry="10" fill="#D9A93A"/>
+    <symbol id="moneda" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="18" fill="#D9A93A"/><circle cx="20" cy="20" r="13" fill="none" stroke="#9c7520" stroke-width="2"/>
+      <text x="20" y="26" text-anchor="middle" font-family="Cinzel,serif" font-weight="900" font-size="16" fill="#7a5a12">€</text>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="pag">
+
+<header>
+  <span class="eti">Imperium · plan de productos · 29/11/2026</span>
+  <h1>Dos productos, <span class="oro">una escalera</span></h1>
+  <p class="suave">Gabi: aquí van las dos ideas con su portada, qué trae cada una, cuánto cuesta y cómo una lleva a la otra. Las portadas son demostraciones hechas con la marca; el contenido todavía no existe.</p>
+  <p class="decision"><b>Mi decisión:</b> primero el <b>ebook</b> de dinero, mente y poder, porque es justo lo que busca quien ve los videos. Después el <b>kit de animación</b>, que cuesta más y se vende mejor a quien ya te compró una vez. El PDF gratis abre la puerta a los dos.</p>
+</header>
+
+<!-- ESCALERA -->
+<section>
+  <span class="eti">Cómo se conectan</span>
+  <h2>La escalera</h2>
+  <div class="escalera">
+    <div class="peldano"><span class="n">Peldaño 1</span><span class="precio">0 €</span><b>Las 7 Leyes</b><span class="suave">PDF gratis. A cambio, el email.</span></div>
+    <div class="peldano"><span class="n">Peldaño 2</span><span class="precio">19 €</span><b>El Código del Emperador</b><span class="suave">Ebook. 14 € en la página de gracias del PDF.</span></div>
+    <div class="peldano"><span class="n">Peldaño 3</span><span class="precio">97 €</span><b>Fábrica Imperium</b><span class="suave">Kit de animación con IA. 67 € con el cupón del ebook. Cada estilo suelto a 29 €.</span></div>
+  </div>
+  <div class="flujo"><b>Video</b>→<b>link en bio</b>→<b>PDF gratis</b>→<b>oferta 14 €</b>→<b>última ley del ebook</b>→<b>cupón del kit</b></div>
+  <p class="suave">El conector: la última ley del ebook es «construye algo que trabaje sin tu cara». Ahí se cuenta que Imperium se hace entero con IA y se ofrece el kit con descuento. Quien compra el ebook ya confía; el kit le llega como el paso siguiente, no como un anuncio.</p>
+</section>
+
+<!-- PDF GRATIS -->
+<section>
+  <span class="eti">Peldaño 1 · gratis</span>
+  <div class="prod">
+    <div class="portada">
+      <div class="pdf" role="img" aria-label="Portada del PDF Las 7 Leyes">
+        <span class="gratis">GRATIS</span>
+        <span class="marca">IMPERIUM</span>
+        <svg viewBox="0 0 300 150" aria-hidden="true">
+          <g fill="#0B0B0C">
+            <rect x="18" y="95" width="30" height="45"/><rect x="58" y="80" width="30" height="60"/><rect x="98" y="65" width="30" height="75"/>
+            <rect x="138" y="50" width="30" height="90"/><rect x="178" y="35" width="30" height="105"/><rect x="218" y="20" width="30" height="120"/>
+          </g>
+          <rect x="258" y="5" width="30" height="135" fill="#D9A93A"/>
+          <rect x="10" y="140" width="286" height="4" fill="#0B0B0C"/>
+        </svg>
+        <div><div class="tit">LAS 7<br>LEYES</div><p class="sub" style="margin-top:10px">del dinero que nadie te explicó. Una página por ley, con su dibujo.</p></div>
+      </div>
+    </div>
+    <div class="ficha">
+      <h2>Las 7 Leyes</h2>
+      <p>Resumen de las Leyes 01 a 07 de los videos. Una página por ley: la frase, el dibujo del video y un ejercicio de dos minutos. Sirve para conseguir el email y para ofrecer el ebook justo después.</p>
+      <div class="datos">
+        <div class="dato"><div class="v">12 pág.</div><div class="k">extensión</div></div>
+        <div class="dato"><div class="v">2 días</div><div class="k">en hacerlo</div></div>
+        <div class="dato"><div class="v">Hotmart</div><div class="k">producto gratis</div></div>
+      </div>
+      <p class="suave">Los dibujos ya existen: salen de los renders de cada ley. Solo falta maquetar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EBOOK -->
+<section>
+  <span class="eti">Peldaño 2 · primero en venderse</span>
+  <div class="prod">
+    <div class="portada">
+      <div class="libro grande" role="img" aria-label="Portada del ebook El Código del Emperador">
+        <span class="marca">IMPERIUM</span>
+        <svg class="emb" viewBox="0 0 200 200" aria-hidden="true">
+          <g>
+            <use href="#hoja" transform="rotate(-160 100 100)"/><use href="#hoja" transform="rotate(-145 100 100)"/><use href="#hoja" transform="rotate(-130 100 100)"/>
+            <use href="#hoja" transform="rotate(-115 100 100)"/><use href="#hoja" transform="rotate(-100 100 100)"/><use href="#hoja" transform="rotate(-85 100 100)"/>
+            <use href="#hoja" transform="rotate(-70 100 100)"/><use href="#hoja" transform="rotate(-55 100 100)"/><use href="#hoja" transform="rotate(-40 100 100)"/>
+            <use href="#hoja" transform="rotate(160 100 100)"/><use href="#hoja" transform="rotate(145 100 100)"/><use href="#hoja" transform="rotate(130 100 100)"/>
+            <use href="#hoja" transform="rotate(115 100 100)"/><use href="#hoja" transform="rotate(100 100 100)"/><use href="#hoja" transform="rotate(85 100 100)"/>
+            <use href="#hoja" transform="rotate(70 100 100)"/><use href="#hoja" transform="rotate(55 100 100)"/><use href="#hoja" transform="rotate(40 100 100)"/>
+          </g>
+          <use href="#corona" x="76" y="30" width="48" height="24"/>
+          <use href="#peon" x="64" y="54" width="72" height="100" style="color:#F2EFE6"/>
+        </svg>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div class="tit">EL CÓDIGO<br>DEL EMPERADOR</div>
+          <p class="sub">33 leyes de dinero, mente y poder que no te enseñaron en el colegio</p>
+        </div>
+        <span class="pie">LIBRO I</span>
+      </div>
+    </div>
+    <div class="ficha">
+      <h2>El Código del Emperador</h2>
+      <p>El libro del canal. Mezcla filosofía estoica (Marco Aurelio, Séneca), dinero práctico y psicología oscura con el enfoque de Imperium: el truco que usan contigo y cómo defenderte. Cada ley cabe en dos páginas: la idea, una historia corta y qué haces mañana.</p>
+      <div class="partes">
+        <div class="parte"><h3>I · Mente</h3><p>11 leyes. Disciplina, ego, miedo a perder, decidir en frío.</p></div>
+        <div class="parte"><h3>II · Dinero</h3><p>11 leyes. Ahorro frente a activos, precios, entorno, primeros 10.000 €.</p></div>
+        <div class="parte"><h3>III · Poder</h3><p>11 leyes. Negociar, leer manipulaciones, anclas, silencio, reciprocidad.</p></div>
+      </div>
+      <div class="datos">
+        <div class="dato"><div class="v">19 €</div><div class="k">precio (14 € de lanzamiento)</div></div>
+        <div class="dato"><div class="v">~90 pág.</div><div class="k">PDF + ePub</div></div>
+        <div class="dato"><div class="v">7 días</div><div class="k">en hacerlo</div></div>
+      </div>
+      <ul class="lista">
+        <li><b>Extras:</b> plantilla de reparto del sueldo, 10 frases para negociar precios, reto de 30 días.</li>
+        <li><b>Reutiliza:</b> cada ley se vuelve video. 33 leyes = 33 videos de la serie, y cada video vende el libro.</li>
+        <li><b>Sin promesas de dinero:</b> la portada no dice «gana X», así evitamos problemas con Hotmart y con la gente.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:12px">Otros títulos posibles</h3>
+  <div class="alts">
+    <div class="alt">
+      <div class="libro mini" role="img" aria-label="Portada alternativa Psicología del Poder">
+        <span class="marca">IMPERIUM</span>
+        <svg class="emb" viewBox="0 0 200 170" aria-hidden="true">
+          <use href="#peon" x="40" y="20" width="120" height="150" style="color:#2a2722"/>
+          <use href="#corona" x="82" y="18" width="36" height="18"/>
+          <use href="#peon" x="70" y="70" width="60" height="96" style="color:#F2EFE6"/>
+        </svg>
+        <div class="tit">PSICOLOGÍA<br>DEL PODER</div>
+        <p class="sub">el manual oscuro para que nadie te use</p>
+      </div>
+      <span class="nota">Más clic en TikTok, más polémico.</span>
+    </div>
+    <div class="alt">
+      <div class="libro mini" role="img" aria-label="Portada alternativa Filosofía del Imperio">
+        <span class="marca">IMPERIUM</span>
+        <svg class="emb" viewBox="0 0 200 170" aria-hidden="true">
+          <g fill="#F2EFE6"><rect x="40" y="95" width="22" height="60"/><rect x="74" y="75" width="22" height="80"/><rect x="108" y="55" width="22" height="100"/></g>
+          <rect x="142" y="30" width="22" height="125" fill="#D9A93A"/>
+          <rect x="30" y="155" width="144" height="5" fill="#F2EFE6"/>
+        </svg>
+        <div class="tit">FILOSOFÍA<br>DEL IMPERIO</div>
+        <p class="sub">pensar como los que construyen</p>
+      </div>
+      <span class="nota">Más serio, más de marca.</span>
+    </div>
+    <div class="alt">
+      <div class="libro mini" role="img" aria-label="Portada alternativa El Primer Millón">
+        <span class="marca">IMPERIUM</span>
+        <svg class="emb" viewBox="0 0 200 170" aria-hidden="true">
+          <use href="#moneda" x="70" y="122" width="60" height="40"/><use href="#moneda" x="70" y="108" width="60" height="40"/>
+          <use href="#moneda" x="70" y="94" width="60" height="40"/><use href="#moneda" x="70" y="80" width="60" height="40"/>
+          <use href="#moneda" x="70" y="66" width="60" height="40"/><use href="#moneda" x="70" y="52" width="60" height="40"/>
+          <use href="#corona" x="82" y="26" width="36" height="18"/>
+        </svg>
+        <div class="tit">EL PRIMER<br>MILLÓN</div>
+        <p class="sub">las leyes que separan al peón del rey</p>
+      </div>
+      <span class="nota">Vende fácil, pero suena a promesa.</span>
+    </div>
+  </div>
+</section>
+
+<!-- KIT -->
+<section>
+  <span class="eti">Peldaño 3 · segundo en venderse</span>
+  <div class="prod">
+    <div class="portada caja-esc">
+      <div class="caja" role="img" aria-label="Caja del kit Fábrica Imperium">
+        <div class="cara">
+          <span class="marca">IMPERIUM</span>
+          <div class="tit">FÁBRICA<br>IMPERIUM</div>
+          <p class="sub">Animación con IA · 6 estilos de canal sin cara, del guion al render</p>
+          <div class="rejilla" aria-hidden="true">
+            <div><svg viewBox="0 0 60 60"><use href="#corona" x="19" y="4" width="22" height="11"/><use href="#peon" x="16" y="14" width="28" height="42" style="color:#F2EFE6"/></svg></div>
+            <div><svg viewBox="0 0 60 60"><path d="M30 4l6 12 13-4-5 12 12 6-12 6 5 12-13-4-6 12-6-12-13 4 5-12-12-6 12-6-5-12 13 4z" fill="#D9A93A"/><text x="30" y="35" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="#0B0B0C">POW</text></svg></div>
+            <div><svg viewBox="0 0 60 60"><path d="M22 10l3-2 4 2 4-2 3 3-1 4 2 4-3 3h-9l-3-3 1-4z M18 26h22l3 26h-6l-2-14-2 14h-8l-2-14-2 14h-6z" fill="#F2EFE6"/></svg></div>
+            <div><svg viewBox="0 0 60 60"><circle cx="30" cy="16" r="10" fill="#F2EFE6" stroke="#0B0B0C" stroke-width="3"/><path d="M30 26v16M30 42l-8 12M30 42l8 12M18 32h24" stroke="#F2EFE6" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg></div>
+            <div><svg viewBox="0 0 60 60"><path d="M12 6h36" stroke="#D9A93A" stroke-width="3"/><path d="M18 6v14M42 6v24M30 6v6" stroke="#8F8C85" stroke-width="1"/><circle cx="30" cy="20" r="8" fill="#F2EFE6"/><path d="M22 30h16l-3 16h-10z" fill="#F2EFE6"/><path d="M25 46l-3 10M35 46l3 10M22 32l-4-12M38 32l4-2" stroke="#F2EFE6" stroke-width="3" stroke-linecap="round"/></svg></div>
+            <div><svg viewBox="0 0 60 60"><ellipse cx="30" cy="32" rx="18" ry="16" fill="#F2EFE6"/><path d="M30 34l14 4-14 5z" fill="#D9A93A"/><circle cx="24" cy="28" r="3" fill="#0B0B0C"/><circle cx="36" cy="28" r="3" fill="#0B0B0C"/></svg></div>
+          </div>
+          <span class="pie">Guías · Skills · Plantillas · Prompts</span>
+        </div>
+        <div class="lado"><span>FÁBRICA IMPERIUM</span></div>
+      </div>
+    </div>
+    <div class="ficha">
+      <h2>Fábrica Imperium</h2>
+      <p>El kit para hacer canales animados sin cara como los nuestros. Cada estilo es un módulo que se compra suelto o en el pack: la guía paso a paso, la skill de Claude, el proyecto plantilla listo para abrir y los prompts exactos de cada fase.</p>
+      <div class="datos">
+        <div class="dato"><div class="v">97 €</div><div class="k">pack de 6 estilos</div></div>
+        <div class="dato"><div class="v">29 €</div><div class="k">cada estilo suelto</div></div>
+        <div class="dato"><div class="v">3–5 sem.</div><div class="k">en hacerlo</div></div>
+      </div>
+      <p class="suave">Para que no parezca «pega la skill y listo»: el método va en 7 fases con controles de calidad. La skill hace el trabajo pesado, pero el comprador sigue la guía, da las órdenes en el orden correcto y revisa con las medidas que nosotros usamos. Es como trabajamos de verdad.</p>
+    </div>
+  </div>
+
+  <h3>Los 6 estilos (uno por canal)</h3>
+  <div class="estilos">
+    <div class="estilo">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><use href="#corona" x="19" y="4" width="22" height="11"/><use href="#peon" x="16" y="14" width="28" height="42" style="color:#F2EFE6"/></svg>
+      <span class="canal">Imperium</span><h3>Finanzas premium 2D</h3>
+      <p>Negro y oro, peones, monedas, contadores. Videos de dinero que parecen de estudio.</p>
+    </div>
+    <div class="estilo">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 4l6 12 13-4-5 12 12 6-12 6 5 12-13-4-6 12-6-12-13 4 5-12-12-6 12-6-5-12 13 4z" fill="#D9A93A"/><text x="30" y="35" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="#0B0B0C">POW</text></svg>
+      <span class="canal">O amigo duro</span><h3>Cartoon explicativo goofy</h3>
+      <p>Personaje dibujado en código, rayos, POW y golpes de cámara. Ciencia y cuentas con humor.</p>
+    </div>
+    <div class="estilo">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M22 10l3-2 4 2 4-2 3 3-1 4 2 4-3 3h-9l-3-3 1-4z M18 26h22l3 26h-6l-2-14-2 14h-8l-2-14-2 14h-6z" fill="#F2EFE6"/></svg>
+      <span class="canal">¿Sobrevives? · Paco</span><h3>Papel recortado interactivo</h3>
+      <p>Figuras de papel, el video se congela y eliges A, B o C. Desastres con ciencia real.</p>
+    </div>
+    <div class="estilo">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="16" r="10" fill="#F2EFE6" stroke="#0B0B0C" stroke-width="3"/><path d="M30 26v16M30 42l-8 12M30 42l8 12M18 32h24" stroke="#F2EFE6" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg>
+      <span class="canal">GusGus · JojoLore</span><h3>What If de palitos</h3>
+      <p>Personajes palito con cabeza redonda. Historias «¿y si…?» cortas y largos de 8–11 min.</p>
+    </div>
+    <div class="estilo">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M12 6h36" stroke="#D9A93A" stroke-width="3"/><path d="M18 6v14M42 6v24M30 6v6" stroke="#8F8C85" stroke-width="1"/><circle cx="30" cy="20" r="8" fill="#F2EFE6"/><path d="M22 30h16l-3 16h-10z" fill="#F2EFE6"/><path d="M25 46l-3 10M35 46l3 10M22 32l-4-12M38 32l4-2" stroke="#F2EFE6" stroke-width="3" stroke-linecap="round"/></svg>
+      <span class="canal">Narrando Animes</span><h3>Marionetas narradas</h3>
+      <p>Marionetas SVG con escenarios y voz. Historias épicas en reels de 60–70 s.</p>
+    </div>
+    <div class="estilo">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="30" cy="32" rx="18" ry="16" fill="#F2EFE6"/><path d="M30 34l14 4-14 5z" fill="#D9A93A"/><circle cx="24" cy="28" r="3" fill="#0B0B0C"/><circle cx="36" cy="28" r="3" fill="#0B0B0C"/></svg>
+      <span class="canal">ereunanimal</span><h3>«Tu amigo es un…» animales</h3>
+      <p>Memes de animales con doble sentido. Rápidos de hacer, buenos para volumen.</p>
+    </div>
+  </div>
+  <p class="suave">Católica Explicada puede ser el séptimo módulo más adelante.</p>
+
+  <h3>El método: 7 fases por video</h3>
+  <div class="fases">
+    <div class="fase"><span class="num">1</span><div><b>Premisa y palabra clave</b><span>Elegir el tema del banco y la frase que la gente busca en TikTok.</span></div></div>
+    <div class="fase"><span class="num">2</span><div><b>Guion con fórmula medida</b><span>Gancho en 3 s, bucle abierto, más de 60 s, sin muletillas de IA.</span></div></div>
+    <div class="fase"><span class="num">3</span><div><b>Storyboard con tiempos</b><span>Escena por escena, qué se ve y en qué segundo. Se aprueba antes de animar.</span></div></div>
+    <div class="fase"><span class="num">4</span><div><b>Voz y alineado</b><span>Fish Audio línea por línea, tiempos de cada palabra para sincronizar.</span></div></div>
+    <div class="fase"><span class="num">5</span><div><b>Animar y revisar fotogramas</b><span>Plantilla Remotion, hoja de fotogramas para cazar errores sin ver todo el video.</span></div></div>
+    <div class="fase"><span class="num">6</span><div><b>Diseño de sonido</b><span>Efectos en el fotograma exacto, máster a −14 LUFS, informe sin avisos.</span></div></div>
+    <div class="fase"><span class="num">7</span><div><b>Render H y V + copy</b><span>Dos formatos, versión liviana, descripción y hashtags por red.</span></div></div>
+  </div>
+  <div class="prompt">
+    <span class="eti">Ejemplo de la guía · fase 3</span>
+    <code>«Con el guion aprobado y voz.json, escribe el storyboard escena por escena.
+Para cada escena: segundo de entrada, qué se ve, qué se mueve y con qué palabra.
+Máximo 8 gestos cada 10 s. Ningún hueco de más de 4 s sin movimiento.
+No animes nada todavía: espera mi OK.»</code>
+    <span class="suave" style="font-size:.8rem">Cada fase trae su prompt así, más la lista de qué revisar antes de pasar a la siguiente.</span>
+  </div>
+
+  <div class="avisos">
+    <div class="aviso si">
+      <h3>Lo que sí puede ir en el kit</h3>
+      <ul>
+        <li>Nuestras skills: amigo-duro, diseno-sonido, tiktok-copy, personajes-whatif.</li>
+        <li>Plantillas de proyecto sin claves ni datos tuyos.</li>
+        <li>Personajes y escenarios genéricos dibujados por nosotros.</li>
+        <li>Un script que baja los sonidos libres con sus créditos.</li>
+      </ul>
+    </div>
+    <div class="aviso no">
+      <h3>Lo que no puede ir</h3>
+      <ul>
+        <li>Skills de otros: earshot, real-sfx, real-sound, ui-ux-pro-max, plugins.</li>
+        <li>El curso de dropshipping de Marc Verdú.</li>
+        <li>Personajes de JoJo o de cualquier anime: el kit enseña la técnica con personajes propios.</li>
+        <li>Claves de Fish o ElevenLabs, ni los sonidos CC BY sueltos sin créditos.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="suave">El comprador necesita Claude Code (unos 20 $/mes), Node, ffmpeg y una cuenta de Fish Audio. Va escrito en la página de venta para que nadie se sienta engañado.</p>
+</section>
+
+<!-- CALENDARIO -->
+<section>
+  <span class="eti">Orden de trabajo</span>
+  <h2>Calendario</h2>
+  <div class="tabla">
+    <table class="cal">
+      <tr><td>Días 1–2</td><td>PDF «Las 7 Leyes» maquetado con los dibujos de los videos. Producto gratis en Hotmart.</td></tr>
+      <tr><td>Días 3–9</td><td>Ebook: índice de las 33 leyes → textos → maqueta → portada final. Oferta de 14 € en la página de gracias del PDF.</td></tr>
+      <tr><td>Semana 3</td><td>Kit, primeros 2 módulos: Imperium y O amigo duro, a 29 € cada uno. Así se prueba si se vende antes de hacer los 6.</td></tr>
+      <tr><td>Semanas 4–5</td><td>Los otros 4 módulos y el pack de 97 €. Cupón de 67 € dentro del ebook.</td></tr>
+      <tr><td>Siempre</td><td>Los videos siguen saliendo. Una de cada 7 leyes del ebook se vuelve video y termina con «link en bio».</td></tr>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="pide">
+    <span class="eti">Lo que necesito de ti</span>
+    <ol>
+      <li>Elegir título del ebook: <b>El Código del Emperador</b> (mi favorito), Psicología del Poder, Filosofía del Imperio o El Primer Millón.</li>
+      <li>OK a los precios: 0 € / 19 € / 97 € (29 € por estilo).</li>
+      <li>Crear la cuenta de Hotmart tú mismo (yo no puedo crear cuentas ni poner datos de cobro).</li>
+      <li>Decirme si arranco por el PDF gratis mañana.</li>
+    </ol>
+  </div>
+</section>
+
+</div>
