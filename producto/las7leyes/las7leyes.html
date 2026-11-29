@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Las 7 Leyes · Imperium</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Sora:wght@300;400;600;700&display=block">
+<style>
+@page{size:A4;margin:0}
+:root{--negro:#0B0B0C;--carbon:#151412;--linea:#2A2823;--hueso:#F2EFE6;--gris:#8F8C85;--oro:#D9A93A;--oroOsc:#7a5a12}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#444}
+body{font-family:'Sora',sans-serif;color:var(--hueso)}
+.hoja{width:210mm;height:297mm;overflow:hidden;position:relative;background:var(--negro);page-break-after:always;break-after:page;
+  padding:22mm 20mm 18mm;display:flex;flex-direction:column}
+.hoja:last-child{page-break-after:auto;break-after:auto}
+.marca{font-family:'Cinzel',serif;letter-spacing:.42em;font-size:9pt;color:var(--oro)}
+.folio{position:absolute;bottom:10mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--gris);letter-spacing:.2em;font-family:'Cinzel',serif}
+h1,h2{font-family:'Cinzel',serif;font-weight:900;letter-spacing:.02em;line-height:1.05}
+p{font-size:10.5pt;line-height:1.65;color:#d6d2c8}
+/* Portada */
+.portada{background:var(--hueso);color:var(--negro);justify-content:space-between}
+.portada .marca{color:var(--oroOsc);font-size:11pt}
+.portada h1{font-size:64pt;color:var(--negro)}
+.portada .sub{font-size:13pt;color:#55524b;max-width:110mm;line-height:1.5}
+.portada .gratis{position:absolute;top:24mm;right:0;background:var(--oro);color:var(--negro);font-weight:700;font-size:10pt;letter-spacing:.2em;padding:3mm 8mm 3mm 6mm}
+.portada svg{width:100%;height:auto}
+.portada .pie{font-size:8pt;letter-spacing:.2em;color:#55524b;font-family:'Cinzel',serif}
+/* Intro */
+.intro h2{font-size:30pt;margin:10mm 0 8mm}
+.intro p{margin-bottom:5mm;max-width:150mm}
+.indice{margin-top:8mm;border-top:1px solid var(--linea)}
+.indice div{display:grid;grid-template-columns:18mm 1fr;padding:3.2mm 0;border-bottom:1px solid var(--linea);font-size:11pt}
+.indice b{font-family:'Cinzel',serif;color:var(--oro);font-weight:700}
+/* Ley */
+.ley .num{font-family:'Cinzel',serif;color:var(--oro);font-size:11pt;letter-spacing:.3em;margin-top:6mm}
+.ley h2{font-size:30pt;margin:3mm 0 7mm;max-width:160mm}
+.ley .dibujo{width:100%;aspect-ratio:1460/713;border:1px solid var(--linea);border-radius:2mm;overflow:hidden;background:#0e0e0f}
+.ley .dibujo img,.ley .dibujo svg{width:100%;height:100%;object-fit:cover;display:block}
+.ley .texto{margin-top:8mm;display:flex;flex-direction:column;gap:4mm}
+.ley .texto p{font-size:12.5pt}
+.ejercicio p{font-size:11.5pt!important}
+.ley .frase{margin-top:7mm;font-family:'Cinzel',serif;font-weight:900;font-size:19pt;color:var(--oro);letter-spacing:.03em}
+.ejercicio{margin-top:auto;margin-bottom:6mm;border:1px solid var(--oro);border-radius:2mm;padding:6mm 7mm;display:flex;flex-direction:column;gap:2.5mm}
+.ejercicio .eti{font-size:7.5pt;letter-spacing:.24em;color:var(--oro);font-weight:700}
+.ejercicio p{color:var(--hueso);font-size:10.5pt}
+.linea{border-bottom:1px solid #3a3830;height:9mm}
+/* Resumen */
+.resumen h2{font-size:28pt;margin:10mm 0 8mm}
+.check{display:flex;flex-direction:column;border-top:1px solid var(--linea)}
+.check div{display:grid;grid-template-columns:10mm 16mm 1fr;align-items:center;padding:4.2mm 0;border-bottom:1px solid var(--linea)}
+.check i{width:5mm;height:5mm;border:1.5px solid var(--oro);border-radius:1mm;display:block}
+.check b{font-family:'Cinzel',serif;color:var(--gris);font-size:10pt}
+.check span{font-family:'Cinzel',serif;font-weight:700;font-size:13pt}
+/* Oferta */
+.oferta{justify-content:center;align-items:center;text-align:center;gap:7mm}
+.oferta .libro{width:78mm;aspect-ratio:2/3;background:radial-gradient(120% 70% at 50% 38%,#1d1b17 0%,#0B0B0C 70%);border-radius:1mm 3mm 3mm 1mm;
+  box-shadow:inset 5mm 0 8mm -4mm rgba(0,0,0,.9),0 0 0 1px #3a3426,8mm 10mm 16mm rgba(0,0,0,.7);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:8mm 6mm}
+.oferta .libro::before{content:"";position:absolute;inset:3.5mm;border:1px solid rgba(217,169,58,.45)}
+.oferta .libro .t{font-family:'Cinzel',serif;font-weight:900;font-size:15pt;line-height:1.05}
+.oferta .libro .s{font-size:6.5pt;color:var(--gris)}
+.oferta .libro svg{width:60%}
+.oferta h2{font-size:24pt;max-width:150mm}
+.oferta p{max-width:130mm}
+.oferta .precio{font-family:'Cinzel',serif;font-size:13pt;color:var(--hueso)}
+.oferta .precio s{color:var(--gris)}
+.oferta .precio b{color:var(--oro);font-size:22pt}
+.oferta .cta{background:var(--oro);color:var(--negro);font-weight:700;letter-spacing:.14em;font-size:10pt;padding:4mm 9mm;border-radius:1mm}
+/* Cierre */
+.fin{justify-content:center;align-items:center;text-align:center;gap:8mm}
+.fin svg{width:70mm}
+.fin h2{font-size:26pt;letter-spacing:.3em}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="peon" viewBox="0 0 100 140">
+      <circle cx="50" cy="30" r="17" fill="currentColor"/><path d="M36 52h28l-4 8H40z" fill="currentColor"/>
+      <path d="M41 60h18l9 48H32z" fill="currentColor"/><rect x="22" y="108" width="56" height="10" rx="2" fill="currentColor"/>
+      <rect x="16" y="120" width="68" height="11" rx="2" fill="currentColor"/>
+    </symbol>
+    <symbol id="corona" viewBox="0 0 60 30"><path d="M4 28 L2 6 L16 16 L30 2 L44 16 L58 6 L56 28 Z" fill="#D9A93A"/><circle cx="30" cy="4" r="3" fill="#F0CF79"/></symbol>
+    <ellipse id="hoja" cx="100" cy="17" rx="4.2" ry="10" fill="#D9A93A"/>
+  </defs>
+</svg>
+
+<!-- 1 · Portada -->
+<section class="hoja portada">
+  <span class="gratis">GRATIS</span>
+  <span class="marca">IMPERIUM</span>
+  <svg viewBox="0 0 300 150">
+    <g fill="#0B0B0C"><rect x="18" y="95" width="30" height="45"/><rect x="58" y="80" width="30" height="60"/><rect x="98" y="65" width="30" height="75"/>
+    <rect x="138" y="50" width="30" height="90"/><rect x="178" y="35" width="30" height="105"/><rect x="218" y="20" width="30" height="120"/></g>
+    <rect x="258" y="5" width="30" height="135" fill="#D9A93A"/><rect x="10" y="140" width="286" height="4" fill="#0B0B0C"/>
+  </svg>
+  <div>
+    <h1>LAS 7<br>LEYES</h1>
+    <p class="sub" style="margin-top:6mm">del dinero que nadie te explicó. Una página por ley, con su dibujo y un ejercicio de dos minutos.</p>
+  </div>
+  <span class="pie">IMPERIUM · DINERO · MENTE · PODER</span>
+</section>
+
+<!-- 2 · Intro -->
+<section class="hoja intro">
+  <span class="marca">IMPERIUM</span>
+  <h2>Antes de empezar</h2>
+  <p>En el colegio te enseñaron a sumar, pero no a hacer que el dinero trabaje para ti. Estas siete leyes salen de los videos de Imperium. Cada una cabe en una página.</p>
+  <p>Léelas en orden. Al final de cada página hay un ejercicio de dos minutos. Hazlo antes de pasar a la siguiente: una ley que no aplicas es solo una frase bonita.</p>
+  <div class="indice">
+    <div><b>01</b>Tus primeros 10.000 €</div>
+    <div><b>02</b>Ganar dinero no es hacerse rico</div>
+    <div><b>03</b>El que más falla, gana</div>
+    <div><b>04</b>Te pagan por el problema, no por el esfuerzo</div>
+    <div><b>05</b>Ahorrar no te hace rico</div>
+    <div><b>06</b>Tu entorno es tu techo</div>
+    <div><b>07</b>Tu hora no escala</div>
+  </div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>02</span></div>
+</section>
+
+<!-- 3 · Ley 01 -->
+<section class="hoja ley">
+  <span class="marca">IMPERIUM</span>
+  <span class="num">LEY 01</span>
+  <h2>Tus primeros 10.000 €</h2>
+  <div class="dibujo"><img src="img/ley01.png" alt=""></div>
+  <div class="texto">
+    <p>Tus primeros 10.000 € cuestan más que los 100.000 siguientes. Al principio empujas la piedra con las manos: cada euro sale de tu tiempo y de tu esfuerzo.</p>
+    <p>Lo que importa no es el dinero, es la máquina que construyes mientras llegas: clientes, sistemas, reputación. Cuando la máquina existe, la piedra sube sola.</p>
+  </div>
+  <div class="frase">CONSTRUYE LA MÁQUINA.</div>
+  <div class="ejercicio"><span class="eti">EJERCICIO · 2 MINUTOS</span>
+    <p>Escribe una tarea que haces a mano cada semana y que podría hacerse sola: una plantilla, un sistema, alguien a quien delegarla.</p>
+    <div class="linea"></div></div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>03</span></div>
+</section>
+
+<!-- 4 · Ley 02 -->
+<section class="hoja ley">
+  <span class="marca">IMPERIUM</span>
+  <span class="num">LEY 02</span>
+  <h2>Ganar dinero no es hacerse rico</h2>
+  <div class="dibujo"><img src="img/ley02.png" alt=""></div>
+  <div class="texto">
+    <p>Puedes ganar mucho y seguir corriendo en una cinta: cobras, pagas facturas y el mes siguiente empiezas de cero. Eso es ganar dinero.</p>
+    <p>Hacerse rico es otra cosa. Uno te paga una vez; el otro te sigue pagando cuando ya no estás trabajando. La diferencia no es cuánto cobras, sino qué parte sigue entrando sin ti.</p>
+  </div>
+  <div class="frase">CONSTRUYE LO QUE TE PAGUE SIEMPRE.</div>
+  <div class="ejercicio"><span class="eti">EJERCICIO · 2 MINUTOS</span>
+    <p>De lo que ganaste el mes pasado, ¿cuánto te pagaron una sola vez y cuánto sigue entrando sin ti? Apunta los dos números.</p>
+    <div class="linea"></div></div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>04</span></div>
+</section>
+
+<!-- 5 · Ley 03 -->
+<section class="hoja ley">
+  <span class="marca">IMPERIUM</span>
+  <span class="num">LEY 03</span>
+  <h2>El que más falla, gana</h2>
+  <div class="dibujo"><img src="img/ley03.png" alt=""></div>
+  <div class="texto">
+    <p>En el colegio cada error te bajaba la nota. Fuera, nadie cuenta tus errores: solo cuenta lo que funciona.</p>
+    <p>El que lanza diez cosas y falla en nueve tiene una que funciona. El que espera a tenerlo perfecto tiene cero. Fallar solo sale caro si te paras.</p>
+  </div>
+  <div class="frase">FALLA MÁS RÁPIDO.</div>
+  <div class="ejercicio"><span class="eti">EJERCICIO · 2 MINUTOS</span>
+    <p>Apunta algo que llevas meses «preparando». Ponle fecha para lanzarlo en 7 días, aunque sea en versión fea.</p>
+    <div class="linea"></div></div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>05</span></div>
+</section>
+
+<!-- 6 · Ley 04 -->
+<section class="hoja ley">
+  <span class="marca">IMPERIUM</span>
+  <span class="num">LEY 04</span>
+  <h2>Te pagan por el problema, no por el esfuerzo</h2>
+  <div class="dibujo"><img src="img/ley04.png" alt=""></div>
+  <div class="texto">
+    <p>Pablo pasó seis meses creando una app con 40 funciones y nadie la pagó. Ana hizo en una tarde una hoja de cálculo que le ahorra cinco horas a la semana a un restaurante. Hoy 30 restaurantes le pagan 49 € al mes.</p>
+    <p>El precio no lo pone lo difícil que fue hacerlo. Lo pone el dolor que quita.</p>
+  </div>
+  <div class="frase">BUSCA EL DOLOR, NO LA DIFICULTAD.</div>
+  <div class="ejercicio"><span class="eti">EJERCICIO · 2 MINUTOS</span>
+    <p>Pregunta a tres personas de tu sector qué tarea les quita más tiempo cada semana. Apunta la respuesta que se repita.</p>
+    <div class="linea"></div></div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>06</span></div>
+</section>
+
+<!-- 7 · Ley 05 -->
+<section class="hoja ley">
+  <span class="marca">IMPERIUM</span>
+  <span class="num">LEY 05</span>
+  <h2>Ahorrar no te hace rico</h2>
+  <div class="dibujo"><img src="img/ley05.png" alt=""></div>
+  <div class="texto">
+    <p>Sergio guardó 300 € al mes durante diez años: 36.000 € en el banco, y la inflación comiéndose una parte cada año. Su prima Elena gastó sus ahorros en un curso, un ordenador y una web. Al tercer año, su servicio le deja 400 € al mes.</p>
+    <p>Ahorrar te protege de ser pobre, pero no te acerca a ser rico. Ten un colchón. Lo que pase de ahí, ponlo a trabajar.</p>
+  </div>
+  <div class="frase">GASTA PARA CONSTRUIR.</div>
+  <div class="ejercicio"><span class="eti">EJERCICIO · 2 MINUTOS</span>
+    <p>Calcula tu colchón: seis meses de gastos fijos. Si tienes más que eso parado, escribe en qué lo pondrías a trabajar.</p>
+    <div class="linea"></div></div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>07</span></div>
+</section>
+
+<!-- 8 · Ley 06 -->
+<section class="hoja ley">
+  <span class="marca">IMPERIUM</span>
+  <span class="num">LEY 06</span>
+  <h2>Tu entorno es tu techo</h2>
+  <div class="dibujo"><img src="img/ley06.png" alt=""></div>
+  <div class="texto">
+    <p>Daniel era el que más ganaba de sus amigos: 2.100 € al mes. Empezó a comer cada semana con tres clientes para los que pedir 5.000 € por un proyecto era normal. Al año cobraba el doble sin haber aprendido nada nuevo.</p>
+    <p>Había cambiado lo que le parecía normal. No se trata de abandonar a tus amigos, sino de sumar a alguien que vaya tres pasos por delante.</p>
+  </div>
+  <div class="frase">CAMBIA DE MESA.</div>
+  <div class="ejercicio"><span class="eti">EJERCICIO · 2 MINUTOS</span>
+    <p>Escribe el nombre de una persona que vaya tres pasos por delante de ti. Este mes, pídele 20 minutos.</p>
+    <div class="linea"></div></div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>08</span></div>
+</section>
+
+<!-- 9 · Ley 07 (nueva, dibujo propio) -->
+<section class="hoja ley">
+  <span class="marca">IMPERIUM</span>
+  <span class="num">LEY 07</span>
+  <h2>Tu hora no escala</h2>
+  <div class="dibujo">
+    <svg viewBox="0 0 1460 713" preserveAspectRatio="xMidYMid slice">
+      <rect width="1460" height="713" fill="#0e0e0f"/>
+      <line x1="120" y1="560" x2="1340" y2="560" stroke="#8F8C85" stroke-width="3" stroke-dasharray="10 12"/>
+      <!-- izquierda: peón atado al reloj -->
+      <circle cx="430" cy="300" r="120" fill="none" stroke="#F2EFE6" stroke-width="10"/>
+      <line x1="430" y1="300" x2="430" y2="215" stroke="#F2EFE6" stroke-width="10" stroke-linecap="round"/>
+      <line x1="430" y1="300" x2="495" y2="330" stroke="#F2EFE6" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="430" cy="300" r="10" fill="#F2EFE6"/>
+      <path d="M352 400 Q330 470 300 470" fill="none" stroke="#8F8C85" stroke-width="5"/>
+      <use href="#peon" x="235" y="410" width="110" height="154" style="color:#8F8C85"/>
+      <text x="430" y="640" text-anchor="middle" font-family="Sora" font-weight="700" font-size="30" letter-spacing="6" fill="#8F8C85">1 HORA = 1 PAGO</text>
+      <!-- derecha: un producto que se copia -->
+      <g>
+        <rect x="900" y="210" width="150" height="190" rx="10" fill="#1d1b16" stroke="#3a3426" stroke-width="4"/>
+        <rect x="930" y="190" width="150" height="190" rx="10" fill="#1d1b16" stroke="#3a3426" stroke-width="4"/>
+        <rect x="960" y="170" width="150" height="190" rx="10" fill="#151412" stroke="#D9A93A" stroke-width="5"/>
+        <rect x="990" y="210" width="90" height="12" rx="6" fill="#D9A93A"/>
+        <rect x="990" y="240" width="70" height="8" rx="4" fill="#8F8C85"/><rect x="990" y="260" width="80" height="8" rx="4" fill="#8F8C85"/>
+      </g>
+      <use href="#corona" x="1180" y="352" width="70" height="35"/>
+      <use href="#peon" x="1160" y="385" width="110" height="154" style="color:#F2EFE6"/>
+      <g fill="#D9A93A"><circle cx="1110" cy="440" r="18"/><circle cx="1070" cy="480" r="18"/><circle cx="1120" cy="500" r="18"/><circle cx="1050" cy="530" r="18"/></g>
+      <text x="1110" y="640" text-anchor="middle" font-family="Sora" font-weight="700" font-size="30" letter-spacing="6" fill="#D9A93A">1 VEZ = MIL PAGOS</text>
+    </svg>
+  </div>
+  <div class="texto">
+    <p>Si cobras por hora, tu techo es el reloj. El día tiene 24 horas, duermes ocho, y ninguna se puede vender dos veces.</p>
+    <p>Lo que sí escala es lo que haces una vez y vendes muchas: una guía, una plantilla, un curso, un sistema. Tu conocimiento empaquetado trabaja mientras tú duermes.</p>
+  </div>
+  <div class="frase">VENDE ALGO QUE NO SEA TU HORA.</div>
+  <div class="ejercicio"><span class="eti">EJERCICIO · 2 MINUTOS</span>
+    <p>Apunta la pregunta que más te hacen sobre tu trabajo. Esa respuesta, escrita una vez, puede ser tu primer producto.</p>
+    <div class="linea"></div></div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>09</span></div>
+</section>
+
+<!-- 10 · Resumen -->
+<section class="hoja resumen">
+  <span class="marca">IMPERIUM</span>
+  <h2>Las 7 leyes en una página</h2>
+  <p style="margin-bottom:8mm">Imprímela o hazle una captura. Marca cada ley cuando hayas hecho su ejercicio.</p>
+  <div class="check">
+    <div><i></i><b>01</b><span>CONSTRUYE LA MÁQUINA.</span></div>
+    <div><i></i><b>02</b><span>CONSTRUYE LO QUE TE PAGUE SIEMPRE.</span></div>
+    <div><i></i><b>03</b><span>FALLA MÁS RÁPIDO.</span></div>
+    <div><i></i><b>04</b><span>BUSCA EL DOLOR, NO LA DIFICULTAD.</span></div>
+    <div><i></i><b>05</b><span>GASTA PARA CONSTRUIR.</span></div>
+    <div><i></i><b>06</b><span>CAMBIA DE MESA.</span></div>
+    <div><i></i><b>07</b><span>VENDE ALGO QUE NO SEA TU HORA.</span></div>
+  </div>
+  <div class="folio"><span>LAS 7 LEYES</span><span>10</span></div>
+</section>
+
+<!-- 11 · Oferta del ebook -->
+<section class="hoja oferta">
+  <span class="marca">EL SIGUIENTE PASO</span>
+  <div class="libro">
+    <span class="marca" style="font-size:6pt">IMPERIUM</span>
+    <svg viewBox="0 0 200 200">
+      <g>
+        <use href="#hoja" transform="rotate(-160 100 100)"/><use href="#hoja" transform="rotate(-140 100 100)"/><use href="#hoja" transform="rotate(-120 100 100)"/>
+        <use href="#hoja" transform="rotate(-100 100 100)"/><use href="#hoja" transform="rotate(-80 100 100)"/><use href="#hoja" transform="rotate(-60 100 100)"/><use href="#hoja" transform="rotate(-40 100 100)"/>
+        <use href="#hoja" transform="rotate(160 100 100)"/><use href="#hoja" transform="rotate(140 100 100)"/><use href="#hoja" transform="rotate(120 100 100)"/>
+        <use href="#hoja" transform="rotate(100 100 100)"/><use href="#hoja" transform="rotate(80 100 100)"/><use href="#hoja" transform="rotate(60 100 100)"/><use href="#hoja" transform="rotate(40 100 100)"/>
+      </g>
+      <use href="#corona" x="76" y="30" width="48" height="24"/>
+      <use href="#peon" x="64" y="54" width="72" height="100" style="color:#F2EFE6"/>
+    </svg>
+    <div class="t">EL CÓDIGO<br>DEL EMPERADOR</div>
+    <span class="s">33 leyes de dinero, mente y poder</span>
+  </div>
+  <h2>Siete leyes son el principio. El Código tiene 33.</h2>
+  <p>Mente, dinero y poder: once leyes en cada parte, con su historia y su ejercicio. La tercera parte enseña los trucos de manipulación que usan contigo al negociar y cómo frenarlos.</p>
+  <p class="precio"><s>19 €</s> &nbsp; <b>14 €</b> &nbsp; para quien ha leído este PDF</p>
+  <span class="cta">ENLACE EN LA BIO DE IMPERIUM</span>
+  <div class="folio"><span>LAS 7 LEYES</span><span>11</span></div>
+</section>
+
+<!-- 12 · Cierre -->
+<section class="hoja fin">
+  <svg viewBox="0 0 120 130">
+    <g fill="#F2EFE6"><rect x="8" y="70" width="18" height="50"/><rect x="36" y="50" width="18" height="70"/><rect x="64" y="30" width="18" height="90"/></g>
+    <rect x="92" y="10" width="18" height="110" fill="#D9A93A"/>
+  </svg>
+  <h2>IMPERIUM</h2>
+  <p style="color:var(--gris)">Una ley nueva cada semana en TikTok, Instagram y YouTube.</p>
+</section>
+</body>
+</html>
