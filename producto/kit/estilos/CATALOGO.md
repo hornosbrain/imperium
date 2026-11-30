@@ -5,6 +5,7 @@ Lo que la skill `estudio` le muestra al usuario para elegir. Cada estilo tiene s
 | Estilo | Se ve | Sirve para | Formato |
 |---|---|---|---|
 | `finanzas-2d` | Fondo oscuro, líneas finas, peón que gana la corona, acento solo en el dinero | dinero, negocios, mentalidad, psicología | corto vertical + horizontal |
+| `retro-8bit` | Mundo 3D de caricatura pixelado como consola de los 90, HUD de videojuego con vidas, puntos y niveles, música 8-bit propia | historias «¿y si…?», retos, curiosidades, humor, animales | corto vertical + horizontal |
 
 <!--
 INTERNO (borrar antes de vender). Estado de la conversión y de dónde sale cada estilo.
@@ -24,7 +25,7 @@ probado con dos marcas distintas antes de marcarlo listo.
 | marionetas-epicas | narrandoanimes/ep01 (HyperFrames) + voz/; personajes propios, sin JoJo/One Piece | pendiente |
 | peleas-3d | jojos_whatif/estilo_C + videos/*_3d (sin IP ni OST) | pendiente |
 | cartoon-3d-goofy | reels-animales-rd/cartoon3d (lib3d, motor3d) + amigo/ | pendiente |
-| retro-8bit | reels-animales-rd/cartoon3d/retro.js + puercos2 | pendiente |
+| retro-8bit | reels-animales-rd/cartoon3d (lib3d, retro.js) + amigo/audio_fx.py (8 bits) | LISTO (30/11/2026) |
 | simulacion-dias | jojos_whatif/estilo_A | pendiente |
 | cinematico-tu | jojos_whatif/videos/_comunE.js + wonder_u_E | pendiente |
 | cartoon-contorno | jojos_whatif/videos/_comun2d.js + *_2d | pendiente |

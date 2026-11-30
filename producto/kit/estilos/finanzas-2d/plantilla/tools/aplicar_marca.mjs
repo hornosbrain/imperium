@@ -2,6 +2,7 @@
 // Uso (dentro de la plantilla): node tools/aplicar_marca.mjs ../marca.json
 import fs from 'node:fs';
 import path from 'node:path';
+import {createRequire} from 'node:module';
 
 const origen = path.resolve(process.argv[2] ?? '../marca.json');
 const m = JSON.parse(fs.readFileSync(origen, 'utf8'));
@@ -15,7 +16,8 @@ for (const k of ['fondo', 'texto', 'secundario', 'acento']) {
 // Las tipografías de Google Fonts se importan por nombre sin espacios: «Playfair Display» -> PlayfairDisplay.
 const modulo = (n) => n.replace(/\s+/g, '');
 for (const n of [m.tipografias.titulos, m.tipografias.texto]) {
-  if (!fs.existsSync(path.resolve('node_modules/@remotion/google-fonts/dist/esm', modulo(n) + '.mjs'))) {
+  const esm = path.join(path.dirname(createRequire(path.resolve('package.json')).resolve('@remotion/google-fonts/package.json')), 'dist/esm');
+  if (!fs.existsSync(path.join(esm, modulo(n) + '.mjs'))) {
     throw new Error(`La tipografía «${n}» no está en Google Fonts (o falta npm install). Elige otra de fonts.google.com.`);
   }
 }

@@ -1,0 +1,50 @@
+{
+  "canal": "Canal Ejemplo",
+  "handle": "@canal.ejemplo",
+  "idioma": "es-ES",
+  "acento": "español de España",
+  "tema": "dinero y mentalidad para gente que empieza a emprender",
+  "publico": "25-40 años, quiere su primer negocio, le preocupa el dinero",
+  "redes": [
+    "tiktok",
+    "instagram",
+    "youtube_shorts"
+  ],
+  "formatos": [
+    "vertical"
+  ],
+  "duracion": {
+    "tipo": "corto",
+    "objetivo_s": 70
+  },
+  "frecuencia_semana": 5,
+  "paleta": {
+    "fondo": "#0B0B0C",
+    "texto": "#F2EFE6",
+    "secundario": "#8F8C85",
+    "acento": "#D9A93A"
+  },
+  "tipografias": {
+    "titulos": "Cinzel",
+    "texto": "Sora"
+  },
+  "logo": "marca/logo.svg",
+  "voz": {
+    "motor": "fish",
+    "id": "",
+    "tempo": 1.0
+  },
+  "cierre": {
+    "frase": "UNA IDEA NUEVA CADA DÍA",
+    "muestra_logo": true
+  },
+  "tono": {
+    "prohibido": [],
+    "notas": ""
+  },
+  "moneda": {
+    "simbolo": "€",
+    "locale": "es-ES",
+    "delante": false
+  }
+}

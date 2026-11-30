@@ -14,6 +14,29 @@ Esta skill es el centro del pack. Cada estilo de animación vive en `estilos/<es
 - Una pregunta por vez en la entrevista. Si duda, ofrece 2–3 opciones con la que recomiendas primero.
 - Antes de cada paso largo (instalar, grabar voz, renderizar), di qué vas a hacer y cuánto tarda más o menos.
 
+## Al abrir: el menú
+El usuario nunca tiene que saber qué pedir. Al empezar cada conversación:
+- **Si no existe `mi-canal/marca.json`**: saluda en una línea («Soy tu estudio de animación. En unos 10 minutos dejamos tu canal listo y te hago un video de prueba.») y arranca por el paso 0.
+- **Si ya existe**: saluda por el nombre de su canal y muestra este menú (con números, que conteste con uno):
+  1. 🎬 Hacer un video nuevo
+  2. 💡 Ideas para esta semana (10 premisas de su nicho que no haya hecho ya)
+  3. 🎨 Probar otro estilo del pack
+  4. ✏️ Cambiar algo de mi marca (colores, logo, voz, cierre)
+  5. 📊 Ver mis videos hechos
+
+Lleva el registro en `mi-canal/videos.md` (una línea por video: número, fecha, título, estilo, palabra clave, ruta del MP4). Así nunca repites un tema y puedes decir «vas por el video 12».
+
+## Entrevista de cada video (opción 1)
+Antes de escribir nada, de a una pregunta y con opciones para elegir rápido:
+1. **¿De qué trata?** Si no sabe, dale 5 ideas de su nicho que no estén en `videos.md`.
+2. **¿Qué estilo?** El último que usó, otro que ya tenga instalado, o uno nuevo del catálogo.
+3. **¿Formato?** Vertical, horizontal o los dos (por defecto, lo de `marca.json`).
+4. **¿Duración?** Por defecto la de `marca.json`; recuérdale que en TikTok, para monetizar, tiene que pasar de 60 s.
+5. **¿Algo que sí o sí tenga que salir?** Un dato, una frase, un producto, un personaje que se repita.
+6. **¿Tono de este?** Serio, gracioso o dramático (por defecto, el de la marca).
+
+Si dice «tú decide» o «lo de siempre», usa lo de `marca.json` y el último video, y sigue. Con las respuestas, pasa a las 7 fases del paso 4.
+
 ## 0 · Primera vez: preparar la PC
 Comprueba cada herramienta y, si falta, instálala tú. El usuario no tiene que hacer nada más que aceptar los permisos.
 
@@ -70,7 +93,7 @@ Cada estilo tiene en su `ESTILO.md` la fórmula de guion, el vocabulario de esce
 4. **Voz y alineado.** `python -I -X utf8 tools/voz.py videos/<NNN>` graba línea por línea con caché (si cambia una línea solo se paga esa) y saca `voz.wav` + `timing.json` con el tiempo de cada palabra. Comprueba la pronunciación de nombres y cifras escuchando los tramos dudosos.
 5. **Animar y revisar.** Escribe las escenas con los componentes del estilo. Revisa con la hoja de fotogramas (`node tools/fotos.mjs …`, ver `ESTILO.md`), nunca a ojo: nada cortado, nada tapando caras ni textos, todo legible en un celular.
 6. **Sonido.** Efectos en el fotograma exacto de lo que se ve, con la skill `diseno-sonido` (incluida). Máster a −14 LUFS y pico ≤ −1 dBTP; el informe tiene que salir sin avisos.
-7. **Render y entrega.** Render final en los formatos de `marca.json`, una copia liviana (< 30 MB) para el celular y la descripción con la skill `tiktok-copy` (incluida). Entrega: MP4, copia liviana y copy listo para pegar.
+7. **Render y entrega.** Render final en los formatos de `marca.json`, una copia liviana (< 30 MB) para el celular y la descripción con la skill `tiktok-copy` (incluida). Entrega: MP4, copia liviana y copy listo para pegar. Anota el video en `mi-canal/videos.md` y vuelve a mostrar el menú.
 
 **Un video por vez.** Renderizar dos a la vez satura cualquier PC normal.
 
