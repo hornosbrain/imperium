@@ -93,6 +93,7 @@ ul.lista li::marker{color:var(--oro)}
 .estilo h3{font-size:.98rem}
 .estilo p{font-size:.84rem;color:var(--gris)}
 .estilo .canal{font-size:.72rem;color:var(--oro);letter-spacing:.06em}
+.estilo .canal b{font-weight:700;letter-spacing:.08em}.estilo .canal .listo{color:#7fc77a}.estilo .canal .falta{color:var(--rojo)}
 /* Fases */
 .fases{display:flex;flex-direction:column;border-top:1px solid var(--linea)}
 .fase{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--linea)}
@@ -168,7 +169,7 @@ section{display:flex;flex-direction:column;gap:22px}
   <div class="escalera">
     <div class="peldano"><span class="n">Peldaño 1</span><span class="precio">0 €</span><b>Las 7 Leyes</b><span class="suave">PDF gratis. A cambio, el email.</span></div>
     <div class="peldano"><span class="n">Peldaño 2</span><span class="precio">19 €</span><b>El Código del Emperador</b><span class="suave">Ebook. 14 € en la página de gracias del PDF.</span></div>
-    <div class="peldano"><span class="n">Peldaño 3</span><span class="precio">97 €</span><b>Fábrica Imperium</b><span class="suave">Kit de animación con IA. 67 € con el cupón del ebook. Cada estilo suelto a 29 €.</span></div>
+    <div class="peldano"><span class="n">Peldaño 3</span><span class="precio">147 €</span><b>Fábrica de Animación IA</b><span class="suave">16 estilos de animación con IA, con la marca del comprador. 97 € de lanzamiento. Cada estilo suelto a 29 €.</span></div>
   </div>
   <div class="flujo"><b>Video</b>→<b>link en bio</b>→<b>PDF gratis</b>→<b>oferta 14 €</b>→<b>última ley del ebook</b>→<b>cupón del kit</b></div>
   <p class="suave">El conector: la última ley del ebook es «construye algo que trabaje sin tu cara». Ahí se cuenta que Imperium se hace entero con IA y se ofrece el kit con descuento. Quien compra el ebook ya confía; el kit le llega como el paso siguiente, no como un anuncio.</p>
@@ -303,11 +304,11 @@ section{display:flex;flex-direction:column;gap:22px}
   <span class="eti">Peldaño 3 · segundo en venderse</span>
   <div class="prod">
     <div class="portada caja-esc">
-      <div class="caja" role="img" aria-label="Caja del kit Fábrica Imperium">
+      <div class="caja" role="img" aria-label="Caja del kit Fábrica de Animación IA">
         <div class="cara">
           <span class="marca">IMPERIUM</span>
-          <div class="tit">FÁBRICA<br>IMPERIUM</div>
-          <p class="sub">Animación con IA · 6 estilos de canal sin cara, del guion al render</p>
+          <div class="tit">FÁBRICA DE<br>ANIMACIÓN IA</div>
+          <p class="sub">16 estilos para canales sin cara · tu marca, tu idioma, tu voz · del guion al video</p>
           <div class="rejilla" aria-hidden="true">
             <div><svg viewBox="0 0 60 60"><use href="#corona" x="19" y="4" width="22" height="11"/><use href="#peon" x="16" y="14" width="28" height="42" style="color:#F2EFE6"/></svg></div>
             <div><svg viewBox="0 0 60 60"><path d="M30 4l6 12 13-4-5 12 12 6-12 6 5 12-13-4-6 12-6-12-13 4 5-12-12-6 12-6-5-12 13 4z" fill="#D9A93A"/><text x="30" y="35" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="#0B0B0C">POW</text></svg></div>
@@ -318,55 +319,50 @@ section{display:flex;flex-direction:column;gap:22px}
           </div>
           <span class="pie">Guías · Skills · Plantillas · Prompts</span>
         </div>
-        <div class="lado"><span>FÁBRICA IMPERIUM</span></div>
+        <div class="lado"><span>16 ESTILOS</span></div>
       </div>
     </div>
     <div class="ficha">
-      <h2>Fábrica Imperium</h2>
-      <p>El kit para hacer canales animados sin cara como los nuestros. Cada estilo es un módulo que se compra suelto o en el pack: la guía paso a paso, la skill de Claude, el proyecto plantilla listo para abrir y los prompts exactos de cada fase.</p>
+      <h2>Fábrica de Animación IA</h2>
+      <p>Un pack de 16 estilos de animación para cualquier canal sin cara, de cualquier tema y en cualquier idioma. Nada lleva el nombre de nuestras cuentas: cada estilo se presenta por cómo se ve y para qué sirve. El comprador lo instala, Claude le hace la entrevista de marca (nombre, idioma, nicho, duración, colores, logo, voz) y desde ahí todos los videos salen con <b>su</b> marca.</p>
       <div class="datos">
-        <div class="dato"><div class="v">97 €</div><div class="k">pack de 6 estilos</div></div>
+        <div class="dato"><div class="v">147 €</div><div class="k">pack de 16 estilos (97 € de lanzamiento)</div></div>
         <div class="dato"><div class="v">29 €</div><div class="k">cada estilo suelto</div></div>
-        <div class="dato"><div class="v">3–5 sem.</div><div class="k">en hacerlo</div></div>
+        <div class="dato"><div class="v">1 skill</div><div class="k">central que hace todo</div></div>
       </div>
       <p class="suave">Para que no parezca «pega la skill y listo»: el método va en 7 fases con controles de calidad. La skill hace el trabajo pesado, pero el comprador sigue la guía, da las órdenes en el orden correcto y revisa con las medidas que nosotros usamos. Es como trabajamos de verdad.</p>
     </div>
   </div>
 
-  <h3>Los 6 estilos (uno por canal)</h3>
-  <div class="estilos">
-    <div class="estilo">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><use href="#corona" x="19" y="4" width="22" height="11"/><use href="#peon" x="16" y="14" width="28" height="42" style="color:#F2EFE6"/></svg>
-      <span class="canal">Imperium</span><h3>Finanzas premium 2D</h3>
-      <p>Negro y oro, peones, monedas, contadores. Videos de dinero que parecen de estudio.</p>
-    </div>
-    <div class="estilo">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 4l6 12 13-4-5 12 12 6-12 6 5 12-13-4-6 12-6-12-13 4 5-12-12-6 12-6-5-12 13 4z" fill="#D9A93A"/><text x="30" y="35" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="11" fill="#0B0B0C">POW</text></svg>
-      <span class="canal">O amigo duro</span><h3>Cartoon explicativo goofy</h3>
-      <p>Personaje dibujado en código, rayos, POW y golpes de cámara. Ciencia y cuentas con humor.</p>
-    </div>
-    <div class="estilo">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M22 10l3-2 4 2 4-2 3 3-1 4 2 4-3 3h-9l-3-3 1-4z M18 26h22l3 26h-6l-2-14-2 14h-8l-2-14-2 14h-6z" fill="#F2EFE6"/></svg>
-      <span class="canal">¿Sobrevives? · Paco</span><h3>Papel recortado interactivo</h3>
-      <p>Figuras de papel, el video se congela y eliges A, B o C. Desastres con ciencia real.</p>
-    </div>
-    <div class="estilo">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="16" r="10" fill="#F2EFE6" stroke="#0B0B0C" stroke-width="3"/><path d="M30 26v16M30 42l-8 12M30 42l8 12M18 32h24" stroke="#F2EFE6" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg>
-      <span class="canal">GusGus · JojoLore</span><h3>What If de palitos</h3>
-      <p>Personajes palito con cabeza redonda. Historias «¿y si…?» cortas y largos de 8–11 min.</p>
-    </div>
-    <div class="estilo">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M12 6h36" stroke="#D9A93A" stroke-width="3"/><path d="M18 6v14M42 6v24M30 6v6" stroke="#8F8C85" stroke-width="1"/><circle cx="30" cy="20" r="8" fill="#F2EFE6"/><path d="M22 30h16l-3 16h-10z" fill="#F2EFE6"/><path d="M25 46l-3 10M35 46l3 10M22 32l-4-12M38 32l4-2" stroke="#F2EFE6" stroke-width="3" stroke-linecap="round"/></svg>
-      <span class="canal">Narrando Animes</span><h3>Marionetas narradas</h3>
-      <p>Marionetas SVG con escenarios y voz. Historias épicas en reels de 60–70 s.</p>
-    </div>
-    <div class="estilo">
-      <svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="30" cy="32" rx="18" ry="16" fill="#F2EFE6"/><path d="M30 34l14 4-14 5z" fill="#D9A93A"/><circle cx="24" cy="28" r="3" fill="#0B0B0C"/><circle cx="36" cy="28" r="3" fill="#0B0B0C"/></svg>
-      <span class="canal">ereunanimal</span><h3>«Tu amigo es un…» animales</h3>
-      <p>Memes de animales con doble sentido. Rápidos de hacer, buenos para volumen.</p>
-    </div>
+  <h3>Cómo funciona para el comprador</h3>
+  <div class="fases">
+    <div class="fase"><span class="num">1</span><div><b>Instala el pack</b><span>Pega la carpeta y abre Claude. Claude instala solo lo que falte (Node, ffmpeg, Python).</span></div></div>
+    <div class="fase"><span class="num">2</span><div><b>Entrevista de marca</b><span>Claude le pregunta todo, de a una: nombre, @, idioma y acento, tema, público, redes, duración, colores, logo (o le crea 3), voz y cierre.</span></div></div>
+    <div class="fase"><span class="num">3</span><div><b>Elige estilo</b><span>Claude le recomienda 1–2 según su tema, aplica su marca y le hace un video de prueba de 10 s.</span></div></div>
+    <div class="fase"><span class="num">4</span><div><b>Hace videos</b><span>Las 7 fases de abajo, con su nombre, su logo y su voz. Nunca aparece nada nuestro.</span></div></div>
   </div>
-  <p class="suave">Católica Explicada puede ser el séptimo módulo más adelante.</p>
+
+  <h3>Los 16 estilos</h3>
+  <p class="suave">Ya probé el primero con dos marcas inventadas: «Canal Ejemplo» (negro y oro, euros) y «Mente Fría» (azul y turquesa, dólares, otras letras y otro logo). El mismo video cambia entero de marca con un solo comando.</p>
+  <div class="estilos">
+    <div class="estilo"><span class="canal">2D · corto y largo · <b class="listo">LISTO</b></span><h3>Finanzas premium</h3><p>Fondo oscuro, líneas finas, un peón que gana la corona y el acento solo en el dinero. Dinero, negocios, mentalidad.</p></div>
+    <div class="estilo"><span class="canal">2D · corto</span><h3>Cartoon explicativo con mascota</h3><p>Mascota con contorno grueso, contadores, chats de celular y texto karaoke. Ciencia y cuentas con humor.</p></div>
+    <div class="estilo"><span class="canal">2D · corto interactivo</span><h3>Papel recortado A/B/C</h3><p>Figuras de cartón a saltos, el video se congela y el que mira elige A, B o C. Retención altísima.</p></div>
+    <div class="estilo"><span class="canal">2D · largo 8–12 min</span><h3>Palitos «¿Y si…?» para YouTube</h3><p>Personajes palito con cabeza redonda sobre fondos ilustrados. Historias largas que monetizan.</p></div>
+    <div class="estilo"><span class="canal">2D en 3D · corto</span><h3>Palitos en mundo 3D</h3><p>Personajes 2D dentro de un mundo 3D con acabado de tinta. Se ve caro con poco trabajo.</p></div>
+    <div class="estilo"><span class="canal">2D · corto</span><h3>Marionetas de fábula</h3><p>Marionetas de papel que parpadean y mueven la boca con la voz, grano suave, una palabra en pantalla. Fábulas y reflexiones.</p></div>
+    <div class="estilo"><span class="canal">2D · corto</span><h3>Pizarra negra en segunda persona</h3><p>Tiza sobre pizarra, palitos y un HUD que te habla de «TÚ». Psicología, hábitos, motivación.</p></div>
+    <div class="estilo"><span class="canal">2D · corto y largo</span><h3>Marionetas épicas narradas</h3><p>Marionetas SVG con escenarios, barridos y subtítulos palabra por palabra. Historias, resúmenes, leyendas.</p></div>
+    <div class="estilo"><span class="canal">3D · corto</span><h3>Peleas 3D cel-shading</h3><p>3D con contorno de dibujo animado, pantalla dividida VS y auras. «¿Quién ganaría?» de lo que sea.</p></div>
+    <div class="estilo"><span class="canal">3D · corto</span><h3>Cartoon 3D goofy</h3><p>Colores planos, ojos grandes, estirar y aplastar. Animales y personajes con humor.</p></div>
+    <div class="estilo"><span class="canal">3D · corto</span><h3>Retro 8-bit con HUD de videojuego</h3><p>Píxeles duros, vidas, niveles y «MISIÓN FALLIDA», efectos de 8 bits. Nuestro formato con mejores números.</p></div>
+    <div class="estilo"><span class="canal">2D · corto</span><h3>Simulación «Día 1 · 7 · 30»</h3><p>Vector plano con fichas y saltos de tiempo. «¿Qué pasa si haces X durante 30 días?»</p></div>
+    <div class="estilo"><span class="canal">2D · corto</span><h3>Cinemático en segunda persona</h3><p>Fondos profundos, un «tú» grande y serio, cintas doradas y subtítulos de 2–3 palabras.</p></div>
+    <div class="estilo"><span class="canal">2D · corto</span><h3>Cartoon de contorno grueso</h3><p>Dibujo expresivo con banners y rayos de luz. Reacciones, rankings, curiosidades.</p></div>
+    <div class="estilo"><span class="canal">2D · corto · <b class="falta">FALTA TRAERLO</b></span><h3>Pictogramas nocturnos</h3><p>Pictogramas blancos sobre negro, sin voz, ambiente y subtítulos. Terror y motivación.</p></div>
+    <div class="estilo"><span class="canal">corto · <b class="falta">FALTA TRAERLO</b></span><h3>Terror (segundo estilo)</h3><p>El otro estilo de terror que hicimos en el mismo chat.</p></div>
+  </div>
+  <p class="suave"><b>Extra para negocios:</b> promos de producto con foto («¿cuál elegís?», banner con logo), para vender el pack también a tiendas y emprendedores.</p>
 
   <h3>El método: 7 fases por video</h3>
   <div class="fases">
@@ -391,7 +387,7 @@ No animes nada todavía: espera mi OK.»</code>
     <div class="aviso si">
       <h3>Lo que sí puede ir en el kit</h3>
       <ul>
-        <li>Nuestras skills: amigo-duro, diseno-sonido, tiktok-copy, personajes-whatif.</li>
+        <li>Nuestras skills, rehechas en limpio: la central (entrevista + 7 fases), una por estilo, diseño de sonido y copy.</li>
         <li>Plantillas de proyecto sin claves ni datos tuyos.</li>
         <li>Personajes y escenarios genéricos dibujados por nosotros.</li>
         <li>Un script que baja los sonidos libres con sus créditos.</li>
@@ -418,8 +414,8 @@ No animes nada todavía: espera mi OK.»</code>
     <table class="cal">
       <tr><td>Días 1–2</td><td>PDF «Las 7 Leyes» maquetado con los dibujos de los videos. Producto gratis en Hotmart.</td></tr>
       <tr><td>Días 3–9</td><td>Ebook: índice de las 33 leyes → textos → maqueta → portada final. Oferta de 14 € en la página de gracias del PDF.</td></tr>
-      <tr><td>Semana 3</td><td>Kit, primeros 2 módulos: Imperium y O amigo duro, a 29 € cada uno. Así se prueba si se vende antes de hacer los 6.</td></tr>
-      <tr><td>Semanas 4–5</td><td>Los otros 4 módulos y el pack de 97 €. Cupón de 67 € dentro del ebook.</td></tr>
+      <tr><td>Semana 3</td><td>Kit: convertir los estilos de a uno (ya está el primero). Se puede vender cada estilo suelto a 29 € en cuanto esté listo.</td></tr>
+      <tr><td>Semanas 4–5</td><td>Los 16 estilos y el pack a 147 € (97 € de lanzamiento). Cupón dentro del ebook.</td></tr>
       <tr><td>Siempre</td><td>Los videos siguen saliendo. Una de cada 7 leyes del ebook se vuelve video y termina con «link en bio».</td></tr>
     </table>
   </div>
@@ -427,12 +423,17 @@ No animes nada todavía: espera mi OK.»</code>
 
 <section>
   <div class="pide">
-    <span class="eti">Lo que necesito de ti</span>
+    <span class="eti">Para tener el PDF gratis funcionando</span>
     <ol>
-      <li>Elegir título del ebook: <b>El Código del Emperador</b> (mi favorito), Psicología del Poder, Filosofía del Imperio o El Primer Millón.</li>
-      <li>OK a los precios: 0 € / 19 € / 97 € (29 € por estilo).</li>
-      <li>Crear la cuenta de Hotmart tú mismo (yo no puedo crear cuentas ni poner datos de cobro).</li>
-      <li>Decirme si arranco por el PDF gratis mañana.</li>
+      <li>Crea la cuenta de Hotmart (yo no puedo crear cuentas ni poner datos de cobro) y las cuentas de Imperium en las redes.</li>
+      <li>En Hotmart: Productos → Crear producto → eBook → precio <b>gratis</b>. Sube <b>Las_7_Leyes_Imperium.pdf</b> (te lo mando otra vez). Hotmart pide el email al descargar: esa es la lista.</li>
+      <li>Copia el enlace del producto y pásamelo: armo la página de entrada con la portada y lo dejas en la bio.</li>
+      <li>Ya está listo para publicar: la página del ebook dice «próximamente, te avisamos por email». Cuando el ebook exista, se cambia por la oferta de 14 €.</li>
+    </ol>
+    <span class="eti" style="margin-top:8px">Lo que falta que decidas</span>
+    <ol>
+      <li>OK a los precios nuevos del pack: 147 € (97 € de lanzamiento) y 29 € por estilo.</li>
+      <li>Los dos estilos de terror están en un chat en la nube («Terror Shortform»): pídele allí que suba el código a GitHub, o pásame los archivos.</li>
     </ol>
   </div>
 </section>
