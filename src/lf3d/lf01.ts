@@ -35,6 +35,7 @@ export const PRESETS: Record<string, Preset> = {
   mansion: { pos: O("mansion", -12, 1.8, 24), look: O("mansion", 0, 5.0, -6), fov: 42, focus: O("mansion", 0, 4, -4), cInf: 10, light: "golden", cast: "none", sunAz: 130, sunEl: 14 },
   juzgado: { pos: O("juzgado", 0.4, 2.9, 6.0), look: O("juzgado", 0, 1.5, -2.5), fov: 48, focus: O("juzgado", 0, 1.8, -2.8), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55 },
   redaccion: { pos: O("redaccion", -1.0, 2.2, 7.4), look: O("redaccion", 0.4, 1.5, -1.5), fov: 52, focus: O("redaccion", 0, 1.5, -1), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55 },
+  galeria: { pos: O("mansion", 0, 1.6, 22), look: O("mansion", 0, 1.1, 14), fov: 44, focus: O("mansion", 0, 1.1, 14), cInf: 8, light: "day", cast: "galeria", sunAz: 160, sunEl: 45 },
   escenario: { pos: O("escenario", 0, 3.2, 9.5), look: O("escenario", 0, 1.6, -5), fov: 44, focus: O("escenario", 0, 2.5, -4), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55,
     fog: { col: "#121118", top: "#121118", near: 18, far: 60 } },
 };

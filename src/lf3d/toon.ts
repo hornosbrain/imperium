@@ -17,7 +17,7 @@ export type Build = "adult" | "stout" | "kid";
 export type Outfit = {
   jacket: string; pants: string; boots: string; hat?: string | null; belt?: string | null; buttons?: string; rifle?: boolean;
   sash?: string; sword?: boolean; moustache?: string; skin?: string; head?: number; cap?: string; hair?: string; dress?: string;
-  build?: Build; flower?: string;
+  build?: Build; flower?: string; beard?: string; glasses?: boolean;
 };
 type P2 = [number, number];
 
@@ -55,6 +55,15 @@ export const OFFICER: Outfit = { ...RIFLEMAN, hat: "shako_tall", buttons: "#e8c4
 export const PONZI: Outfit = { jacket: "#2f3a56", pants: "#2f3a56", boots: "#2a1e1a", hat: "boater", buttons: "#e8c45a", moustache: "#2a1c14", belt: null, rifle: false, flower: "#d8344a" };
 export const PONZI_YOUNG: Outfit = { jacket: "#5a4a3a", pants: "#3b3f52", boots: "#2a1e1a", hat: "cap", cap: "#4a4f5a", moustache: "#2a1c14", buttons: "#3a3530" };
 export const PONZI_COOK: Outfit = { ...PONZI_YOUNG, jacket: "#f1efe6", hat: "hair", hair: "#2a1c14", buttons: "#c9c2b0" };
+export const PONZI_OLD: Outfit = { jacket: "#e9e6dc", pants: "#c9c4b6", boots: "#3a3530", hat: "hair", hair: "#d8d6d0", moustache: "#cfcac0", buttons: "#bdb7a8" }; // Rio 1949: hospital gown, white hair
+export const ZAROSSI: Outfit = { jacket: "#3a3a42", pants: "#3a3a42", boots: "#1e1a18", hat: "tophat", moustache: "#1e1814", buttons: "#c9a65a", build: "stout" };
+export const BARRON: Outfit = { jacket: "#2e3440", pants: "#2e3440", boots: "#1e1a18", hat: "hair", hair: "#eeeeea", beard: "#f4f4f0", buttons: "#6a6f7a", build: "stout" };
+export const MCMASTERS: Outfit = { jacket: "#7a6a52", pants: "#5a5040", boots: "#2a1e1a", hat: "hair", hair: "#6b4a2a", glasses: true, buttons: "#4a3e30" };
+export const AGENT: Outfit = { jacket: "#3b3f52", pants: "#3b3f52", boots: "#1e1a18", hat: "boater", buttons: "#2a2a30" };
+export const BANKER: Outfit = { jacket: "#22252e", pants: "#22252e", boots: "#141210", hat: "tophat", moustache: "#5a4a3a", buttons: "#c9a65a", glasses: true, build: "stout" };
+export const BAKER: Outfit = { jacket: "#f4f1e8", pants: "#c9c2b0", boots: "#3a3530", hat: "hair", hair: "#8a5a34", moustache: "#6b4a2a", buttons: "#d8d0bc", build: "stout" };
+export const NEIGHBOUR: Outfit = { jacket: "#6a7a5a", pants: "#4a4f5a", boots: "#2a1e1a", hat: "cap", cap: "#5a5040", glasses: true, buttons: "#3a3530" };
+export const DEALER: Outfit = { jacket: "#8a5a34", pants: "#4a3e30", boots: "#2a1e1a", hat: "cap", cap: "#3a3530", moustache: "#3a2a1e", buttons: "#c9b27f" };
 export const KID: Outfit = { jacket: "#f08a2c", pants: "#3b5b9a", boots: "#f4f1ea", hat: "cap", cap: "#e2453c", build: "kid" };
 export const PARENT: Outfit = { jacket: "#7b5ac9", pants: "#3b3f52", boots: "#5a3b2a", hat: "hair", hair: "#5a3b2a" };
 export const SKINS = [SKIN, "#f5c9a0", "#ecd0b6", "#c99067"];
@@ -435,7 +444,7 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
 // ---------------- bodies ----------------
 export type Arms = [P2[], P2[]];
 /** held prop; for the hammer the number is the strike 0 (raised) .. 1 (struck) */
-export type Prop = null | "icecream" | "shako" | "cane" | "suitcase" | "plate" | ["hammer", number];
+export type Prop = null | "icecream" | "shako" | "cane" | "suitcase" | "plate" | "notebook" | ["hammer", number];
 
 const BUILD: Record<Build, { a: number; torso: number; legs: number; tw: number }> = {
   adult: { a: 118, torso: 1.1, legs: 1.4, tw: 0.8 },
@@ -615,6 +624,10 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     p.arc(hx, hy + 5 * u, 6 * u, 5 * u, 180, 360, 2.5 * u);
     p.dot(hx, hy, 5.5 * u);
   }
+  if (prop === "notebook") { // libreta de periodista delante del pecho
+    p.poly([[tcx - 0.1 * T.a - 16 * u, chin + 0.5 * HH], [tcx - 0.1 * T.a + 16 * u, chin + 0.5 * HH], [tcx - 0.1 * T.a + 16 * u, chin + 0.78 * HH], [tcx - 0.1 * T.a - 16 * u, chin + 0.78 * HH]], "#f4efe2", 2.2 * u);
+    for (const k of [0.58, 0.64, 0.7]) p.band([[tcx - 0.1 * T.a - 10 * u, chin + k * HH], [tcx - 0.1 * T.a + 10 * u, chin + k * HH]], "#8a8f9a", 1.4 * u, 0);
+  }
   if (prop === "plate") { // plato que friega, delante del pecho
     const [hx, hy] = arms[0].pts[2];
     p.ell(tcx - 0.1 * T.a, chin + 0.62 * HH, 22 * u, 9 * u, "#f7f4ec", 2.2 * u);
@@ -636,7 +649,12 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   p.inkRing(hp, ow, thick);
   hatOn(p, o, hp, H, 300, hc, light, seed, facing, false);
   const brim = !!o.hat && o.hat !== "hair" && o.hat !== "bonnet" && o.hat !== "cap";
+  if (o.beard) { const u = W / 100, bx = 300 + 8 * u * facing; // big full beard under the mouth (Barron)
+    for (const [dx, dy, rx, ry] of [[0, 52, 30, 26], [-24, 36, 18, 20], [24, 36, 18, 20], [-12, 70, 16, 14], [12, 70, 16, 14], [0, 30, 22, 12]]) p.ell(bx + dx * u, hc + dy * u, rx * u, ry * u, o.beard, 2.2 * u); }
   faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout");
+  if (o.glasses) { const u = W / 100, fx = 300 + 7 * u * facing; // round wire glasses
+    for (const sd of [-1, 1]) p.ell(fx + sd * 13 * u, hc, 9.5 * u, 9.5 * u, null, 2.2 * u);
+    p.band([[fx - 3.5 * u, hc - 1 * u], [fx + 3.5 * u, hc - 1 * u]], "#221f2e", 2 * u, 0); }
   p.rot = null;
 };
 

@@ -5,7 +5,7 @@
 // Cards, effects and blobs live on the NOINK layer so the world ink pass never outlines their quads.
 import * as THREE from "three";
 import {
-  Pen, bodyFront, bodySide, swingKid, soldier, townsfolk, OFFICER, PONZI, PONZI_YOUNG, PONZI_COOK, KID, PARENT, fxNote, fxBurst, fxSplash, fxStars, fxCreak, fxRing, fxBlob, fxShadow, fxContact, fxPlank, fxDrum,
+  Pen, bodyFront, bodySide, swingKid, soldier, townsfolk, OFFICER, PONZI, PONZI_YOUNG, PONZI_COOK, PONZI_OLD, ZAROSSI, BARRON, MCMASTERS, AGENT, BANKER, BAKER, NEIGHBOUR, DEALER, KID, PARENT, fxNote, fxBurst, fxSplash, fxStars, fxCreak, fxRing, fxBlob, fxShadow, fxContact, fxPlank, fxDrum,
   Outfit, Expr, FrontOpts, SideOpts, SKINS, mix,
 } from "./toon";
 import {
@@ -436,7 +436,14 @@ const solo = (k: string, o: Outfit, okey: string, dx: number, dz: number, fo: Pa
 };
 const LF_CAST: Record<string, (cam: CamInfo, t: number, out: Stage) => void> = { calle: (c, t, o) => queue20(c, t, o), oficina: officeCast, none: () => {},
   puerto: solo("puerto", PONZI_YOUNG, "ponziY", -6, -6, { expr: "smile", prop: "suitcase", look: 1 }),
-  cocina: solo("cocina", PONZI_COOK, "ponziC", -0.8, -0.6, { expr: "nervous", prop: "plate" }) };
+  cocina: solo("cocina", PONZI_COOK, "ponziC", -0.8, -0.6, { expr: "nervous", prop: "plate" }),
+  galeria: (cam, t, out) => { // character lineup for review (mansion lawn)
+    const L: [Outfit, string, Partial<FrontOpts>][] = [[PONZI_OLD, "ponziO", { expr: "relief" }], [ZAROSSI, "zarossi", { expr: "grin" }], [BARRON, "barron", { expr: "stern" }],
+      [MCMASTERS, "mcm", { prop: "notebook" }], [AGENT, "agent", { prop: "suitcase" }], [BANKER, "banker", {}], [BAKER, "baker", { expr: "smile" }], [NEIGHBOUR, "neigh", {}], [DEALER, "dealer", {}]];
+    const [ox, oz] = ORIGIN.mansion;
+    L.forEach(([o, okey, fo], i) => { const x = ox + (i - 4) * 1.15, z = oz + 14;
+      out.places.push(person(cam, { i: 80 + i, o, okey }, x, D0, z, { side: false, mirror: false }, { mode: "stand", blink: lidAt(t, 80 + i), ...fo }, {})); blob(out, x, D0, z); });
+  } };
 
 // swing in the park (shot 12): pushes land at the back end of every swing, the arc grows
 export const SWING_T = 1.55, PUSH0 = 48.79;
