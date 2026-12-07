@@ -1,0 +1,45 @@
+// LF01 Ponzi: test views of each set, chosen with the Remotion inputProp `set` (stills: SET=oficina node tools/lf3d-stills.mjs …).
+// Shot 16 of the timeline renders whichever preset is picked; the real LF01 timeline comes later from the storyboard.
+import { getInputProps } from "remotion";
+
+type V3 = [number, number, number];
+const D0 = 6.0; // same ground height as story.ts (not imported: story.ts imports this file)
+
+export type Preset = { pos: V3; look: V3; fov: number; focus: V3; cInf: number; light: "day" | "golden"; cast: string; sunAz?: number; sunEl?: number;
+  fog?: { col: string; top: string; near: number; far: number } };
+
+/** set origins in the world (x, z); every set is built around its own origin, far from the bridge town */
+export const ORIGIN: Record<string, [number, number]> = {
+  oficina: [190, -80],
+  leccion: [230, -80],
+  puerto: [-300, -30], // on the river quay (z = -30 is the quay edge), far west of the bridge town
+  cocina: [190, -130],
+  montreal: [-200, -150],
+  celda: [230, -130], hospital: [270, -130], juzgado: [230, -180], redaccion: [270, -180],
+  mansion: [-120, -300], escenario: [310, -80],
+};
+
+const O = (k: string, x: number, y: number, z: number): V3 => [ORIGIN[k][0] + x, D0 + y, ORIGIN[k][1] + z];
+
+export const PRESETS: Record<string, Preset> = {
+  calle: { pos: [-1.5, D0 + 1.8, -198], look: [6, D0 + 2.2, -206.5], fov: 40, focus: [3.3, D0 + 1.9, -206.8], cInf: 10, light: "day", cast: "calle" },
+  oficina: { pos: O("oficina", 1.6, 2.3, 6.8), look: O("oficina", -0.2, 1.25, -1.2), fov: 42, focus: O("oficina", -0.4, 1.9, 0.6), cInf: 7, light: "day", cast: "oficina", sunAz: 150, sunEl: 50 }, // interior: sun from behind the lens, high
+  leccion: { pos: O("leccion", 1.8, 2.9, 5.2), look: O("leccion", 0, 1.0, -0.6), fov: 40, focus: O("leccion", 0.2, 1.2, 0), cInf: 6, light: "day", cast: "none", sunAz: 160, sunEl: 60 },
+  puerto: { pos: O("puerto", -15, 2.6, -15), look: O("puerto", 0, 5.0, 5), fov: 42, focus: O("puerto", -6, 1.6, -6), cInf: 8, light: "day", cast: "puerto", sunAz: 120, sunEl: 25,
+    fog: { col: "#c9d2d8", top: "#aab8c4", near: 8, far: 110 } },
+  cocina: { pos: O("cocina", 1.4, 2.0, 6.4), look: O("cocina", -0.6, 1.3, -1.5), fov: 42, focus: O("cocina", -0.8, 1.7, -0.6), cInf: 7, light: "day", cast: "cocina", sunAz: 150, sunEl: 50 },
+  montreal: { pos: O("montreal", -9, 1.7, -3.5), look: O("montreal", 4, 3.2, 6.5), fov: 42, focus: O("montreal", 2, 2.5, 7), cInf: 6, light: "day", cast: "none", sunAz: 110, sunEl: 30,
+    fog: { col: "#dfe6ee", top: "#b9c8d8", near: 15, far: 160 } },
+  celda: { pos: O("celda", 1.3, 1.9, 5.4), look: O("celda", -0.6, 1.3, -1.8), fov: 44, focus: O("celda", -1.6, 1.0, -2.0), cInf: 7, light: "day", cast: "none", sunAz: 155, sunEl: 55 },
+  hospital: { pos: O("hospital", 0.9, 2.0, 5.0), look: O("hospital", 0, 1.1, -1.5), fov: 44, focus: O("hospital", 0, 0.8, -1.0), cInf: 7, light: "day", cast: "none", sunAz: 160, sunEl: 35 },
+  mansion: { pos: O("mansion", -12, 1.8, 24), look: O("mansion", 0, 5.0, -6), fov: 42, focus: O("mansion", 0, 4, -4), cInf: 10, light: "golden", cast: "none", sunAz: 130, sunEl: 14 },
+  juzgado: { pos: O("juzgado", 0.4, 2.9, 6.0), look: O("juzgado", 0, 1.5, -2.5), fov: 48, focus: O("juzgado", 0, 1.8, -2.8), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55 },
+  redaccion: { pos: O("redaccion", -1.0, 2.2, 7.4), look: O("redaccion", 0.4, 1.5, -1.5), fov: 52, focus: O("redaccion", 0, 1.5, -1), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55 },
+  escenario: { pos: O("escenario", 0, 3.2, 9.5), look: O("escenario", 0, 1.6, -5), fov: 44, focus: O("escenario", 0, 2.5, -4), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55,
+    fog: { col: "#121118", top: "#121118", near: 18, far: 60 } },
+};
+
+export const SET = ((getInputProps() as { set?: string }).set ?? "calle") as string;
+export const LF: Preset = PRESETS[SET] ?? PRESETS.calle;
+/** office dressing: 1919 empty / 1920 overflowing with money */
+export const OFFICE_FULL = (getInputProps() as { full?: boolean }).full ?? true;
