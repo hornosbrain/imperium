@@ -1,0 +1,1479 @@
+[
+ {
+  "id": "S0_00",
+  "sec": 0,
+  "text": "Boston, julio de 1920.",
+  "t0": 0.0,
+  "dur": 2.8
+ },
+ {
+  "id": "S0_01",
+  "sec": 0,
+  "text": "Hay una cola que da la vuelta a la manzana.",
+  "t0": 3.1,
+  "dur": 2.047
+ },
+ {
+  "id": "S0_02",
+  "sec": 0,
+  "text": "No es para comprar pan. Ni para ver un partido.",
+  "t0": 5.447,
+  "dur": 3.36
+ },
+ {
+  "id": "S0_03",
+  "sec": 0,
+  "text": "Es para darle dinero a un hombre.",
+  "t0": 9.107,
+  "dur": 1.84
+ },
+ {
+  "id": "S0_04",
+  "sec": 0,
+  "text": "Se llama Charles Ponzi, y promete algo imposible: un cincuenta por ciento de beneficio en cuarenta y cinco días.",
+  "t0": 11.247,
+  "dur": 7.52
+ },
+ {
+  "id": "S0_05",
+  "sec": 0,
+  "text": "Lo raro no es la promesa.",
+  "t0": 19.067,
+  "dur": 1.831
+ },
+ {
+  "id": "S0_06",
+  "sec": 0,
+  "text": "Lo raro es que cumple.",
+  "t0": 21.198,
+  "dur": 1.67
+ },
+ {
+  "id": "S0_07",
+  "sec": 0,
+  "text": "Ha pagado a miles de personas. Con dinero de verdad.",
+  "t0": 23.167,
+  "dur": 3.301
+ },
+ {
+  "id": "S0_08",
+  "sec": 0,
+  "text": "Ese mes entran en su oficina unos doscientos cincuenta mil dólares al día.",
+  "t0": 26.769,
+  "dur": 4.18
+ },
+ {
+  "id": "S0_09",
+  "sec": 0,
+  "text": "Y él no vende nada.",
+  "t0": 31.249,
+  "dur": 1.84
+ },
+ {
+  "id": "S0_10",
+  "sec": 0,
+  "text": "Ni fábrica, ni tienda, ni barcos.",
+  "t0": 33.389,
+  "dur": 2.776
+ },
+ {
+  "id": "S0_11",
+  "sec": 0,
+  "text": "Nada.",
+  "t0": 36.465,
+  "dur": 0.517
+ },
+ {
+  "id": "S0_12",
+  "sec": 0,
+  "text": "Hoy vas a ver cómo lo hizo, por qué toda una ciudad le creyó… y la regla que te protege de que te pase lo mismo, porque este truco sigue funcionando cien años después.",
+  "t0": 37.282,
+  "dur": 11.568
+ },
+ {
+  "id": "S0_13",
+  "sec": 0,
+  "text": "Pero para entenderlo hay que volver diecisiete años atrás, a un barco.",
+  "t0": 49.15,
+  "dur": 4.582
+ },
+ {
+  "id": "S1_00",
+  "sec": 1,
+  "text": "Noviembre de 1903.",
+  "t0": 54.631,
+  "dur": 2.08
+ },
+ {
+  "id": "S1_01",
+  "sec": 1,
+  "text": "Un italiano de veintiún años baja de un barco en Boston.",
+  "t0": 57.011,
+  "dur": 3.193
+ },
+ {
+  "id": "S1_02",
+  "sec": 1,
+  "text": "Había salido de Italia con unos doscientos dólares.",
+  "t0": 60.504,
+  "dur": 2.854
+ },
+ {
+  "id": "S1_03",
+  "sec": 1,
+  "text": "Llega con dos dólares y cincuenta centavos.",
+  "t0": 63.658,
+  "dur": 3.04
+ },
+ {
+  "id": "S1_04",
+  "sec": 1,
+  "text": "¿El resto? Se lo jugó a las cartas durante el viaje.",
+  "t0": 66.998,
+  "dur": 3.365
+ },
+ {
+  "id": "S1_05",
+  "sec": 1,
+  "text": "Años después lo contaría así: «Llegué con dos dólares y medio en efectivo y un millón en esperanzas».",
+  "t0": 70.663,
+  "dur": 6.961
+ },
+ {
+  "id": "S1_06",
+  "sec": 1,
+  "text": "Las esperanzas no pagaban el alquiler.",
+  "t0": 77.924,
+  "dur": 2.653
+ },
+ {
+  "id": "S1_07",
+  "sec": 1,
+  "text": "Friega platos. Duerme encima de la cocina.",
+  "t0": 80.877,
+  "dur": 3.182
+ },
+ {
+  "id": "S1_08",
+  "sec": 1,
+  "text": "Le ascienden a camarero.",
+  "t0": 84.358,
+  "dur": 1.304
+ },
+ {
+  "id": "S1_09",
+  "sec": 1,
+  "text": "Y le echan por darle mal el cambio a los clientes.",
+  "t0": 85.963,
+  "dur": 3.044
+ },
+ {
+  "id": "S1_10",
+  "sec": 1,
+  "text": "Ojo a ese detalle, porque es todo Ponzi en una frase: no le interesa trabajar más.",
+  "t0": 89.307,
+  "dur": 5.86
+ },
+ {
+  "id": "S1_11",
+  "sec": 1,
+  "text": "Le interesa que el dinero cambie de mano… y que una parte se quede en la suya.",
+  "t0": 95.466,
+  "dur": 4.724
+ },
+ {
+  "id": "S1_12",
+  "sec": 1,
+  "text": "Y aquí va la primera lección de dinero del video.",
+  "t0": 100.49,
+  "dur": 2.658
+ },
+ {
+  "id": "S1_13",
+  "sec": 1,
+  "text": "El dinero de verdad sale de crear algo que otro quiere pagar: un pan, un servicio, una casa.",
+  "t0": 103.448,
+  "dur": 6.814
+ },
+ {
+  "id": "S1_14",
+  "sec": 1,
+  "text": "Si alguien gana dinero sin crear nada, no ha desaparecido el coste.",
+  "t0": 110.562,
+  "dur": 4.274
+ },
+ {
+  "id": "S1_15",
+  "sec": 1,
+  "text": "Solo lo está pagando otra persona que todavía no lo sabe.",
+  "t0": 115.137,
+  "dur": 3.612
+ },
+ {
+  "id": "S1_16",
+  "sec": 1,
+  "text": "Pero en Boston nadie le da esa oportunidad.",
+  "t0": 119.049,
+  "dur": 2.543
+ },
+ {
+  "id": "S1_17",
+  "sec": 1,
+  "text": "Así que se va al norte. A Canadá.",
+  "t0": 121.892,
+  "dur": 2.947
+ },
+ {
+  "id": "S1_18",
+  "sec": 1,
+  "text": "Y allí encuentra al maestro que le enseña el truco.",
+  "t0": 125.139,
+  "dur": 3.05
+ },
+ {
+  "id": "S2_00",
+  "sec": 2,
+  "text": "Montreal, 1907.",
+  "t0": 129.089,
+  "dur": 2.621
+ },
+ {
+  "id": "S2_01",
+  "sec": 2,
+  "text": "Luigi Zarossi tiene un banco pequeño para inmigrantes italianos.",
+  "t0": 132.011,
+  "dur": 3.804
+ },
+ {
+  "id": "S2_02",
+  "sec": 2,
+  "text": "Y paga un seis por ciento de interés. El doble que los demás.",
+  "t0": 136.115,
+  "dur": 3.947
+ },
+ {
+  "id": "S2_03",
+  "sec": 2,
+  "text": "Los clientes hacen cola. Ponzi entra a trabajar ahí.",
+  "t0": 140.362,
+  "dur": 3.947
+ },
+ {
+  "id": "S2_04",
+  "sec": 2,
+  "text": "Y descubre de dónde sale ese seis por ciento.",
+  "t0": 144.61,
+  "dur": 3.147
+ },
+ {
+  "id": "S2_05",
+  "sec": 2,
+  "text": "No sale de préstamos. No sale de inversiones.",
+  "t0": 148.056,
+  "dur": 3.025
+ },
+ {
+  "id": "S2_06",
+  "sec": 2,
+  "text": "Sale de los depósitos de los clientes nuevos.",
+  "t0": 151.381,
+  "dur": 2.48
+ },
+ {
+  "id": "S2_07",
+  "sec": 2,
+  "text": "Segunda lección de dinero.",
+  "t0": 154.161,
+  "dur": 2.08
+ },
+ {
+  "id": "S2_08",
+  "sec": 2,
+  "text": "Rentabilidad y riesgo van siempre juntos.",
+  "t0": 156.541,
+  "dur": 3.2
+ },
+ {
+  "id": "S2_09",
+  "sec": 2,
+  "text": "Si alguien te paga el doble que todos los demás, no es que sea el doble de listo.",
+  "t0": 160.041,
+  "dur": 4.72
+ },
+ {
+  "id": "S2_10",
+  "sec": 2,
+  "text": "Es que estás comprando un riesgo que nadie te ha enseñado.",
+  "t0": 165.061,
+  "dur": 3.232
+ },
+ {
+  "id": "S2_11",
+  "sec": 2,
+  "text": "Cuando el dinero nuevo deja de llegar, el banco se hunde.",
+  "t0": 168.593,
+  "dur": 3.464
+ },
+ {
+  "id": "S2_12",
+  "sec": 2,
+  "text": "Zarossi huye a México con lo que queda.",
+  "t0": 172.358,
+  "dur": 2.646
+ },
+ {
+  "id": "S2_13",
+  "sec": 2,
+  "text": "Y Ponzi, sin un duro, falsifica un cheque.",
+  "t0": 175.304,
+  "dur": 2.917
+ },
+ {
+  "id": "S2_14",
+  "sec": 2,
+  "text": "Tres años de cárcel en Canadá.",
+  "t0": 178.521,
+  "dur": 1.917
+ },
+ {
+  "id": "S2_15",
+  "sec": 2,
+  "text": "Después, otros dos en Atlanta, por meter inmigrantes ilegales en Estados Unidos.",
+  "t0": 180.737,
+  "dur": 5.356
+ },
+ {
+  "id": "S2_16",
+  "sec": 2,
+  "text": "Cualquiera habría aprendido que el truco de Zarossi acaba mal.",
+  "t0": 186.393,
+  "dur": 3.561
+ },
+ {
+  "id": "S2_17",
+  "sec": 2,
+  "text": "Ponzi aprendió otra cosa.",
+  "t0": 190.254,
+  "dur": 2.074
+ },
+ {
+  "id": "S2_18",
+  "sec": 2,
+  "text": "Aprendió que funciona.",
+  "t0": 192.627,
+  "dur": 1.763
+ },
+ {
+  "id": "S2_19",
+  "sec": 2,
+  "text": "Solo que Zarossi lo hizo pequeño.",
+  "t0": 194.69,
+  "dur": 2.24
+ },
+ {
+  "id": "S3_00",
+  "sec": 3,
+  "text": "Boston, 1919.",
+  "t0": 197.83,
+  "dur": 2.24
+ },
+ {
+  "id": "S3_01",
+  "sec": 3,
+  "text": "Ponzi tiene treinta y siete años, una mujer, Rose, y una oficina vacía.",
+  "t0": 200.37,
+  "dur": 5.102
+ },
+ {
+  "id": "S3_02",
+  "sec": 3,
+  "text": "Un día le llega una carta de España.",
+  "t0": 205.772,
+  "dur": 2.291
+ },
+ {
+  "id": "S3_03",
+  "sec": 3,
+  "text": "Dentro viene un papelito: un cupón de respuesta internacional.",
+  "t0": 208.363,
+  "dur": 4.461
+ },
+ {
+  "id": "S3_04",
+  "sec": 3,
+  "text": "Sirve para que el otro te conteste sin pagar el sello.",
+  "t0": 213.124,
+  "dur": 3.28
+ },
+ {
+  "id": "S3_05",
+  "sec": 3,
+  "text": "Lo cambias en cualquier oficina de correos del mundo por sellos de tu país.",
+  "t0": 216.704,
+  "dur": 4.07
+ },
+ {
+  "id": "S3_06",
+  "sec": 3,
+  "text": "Y Ponzi ve algo.",
+  "t0": 221.075,
+  "dur": 1.87
+ },
+ {
+  "id": "S3_07",
+  "sec": 3,
+  "text": "Después de la guerra, la lira italiana vale muy poco.",
+  "t0": 223.245,
+  "dur": 3.206
+ },
+ {
+  "id": "S3_08",
+  "sec": 3,
+  "text": "Un cupón comprado en Italia cuesta unos céntimos.",
+  "t0": 226.75,
+  "dur": 3.331
+ },
+ {
+  "id": "S3_09",
+  "sec": 3,
+  "text": "Cambiado en Estados Unidos, da sellos que valen bastante más.",
+  "t0": 230.381,
+  "dur": 3.644
+ },
+ {
+  "id": "S3_10",
+  "sec": 3,
+  "text": "Compras barato allí. Cambias caro aquí.",
+  "t0": 234.326,
+  "dur": 3.199
+ },
+ {
+  "id": "S3_11",
+  "sec": 3,
+  "text": "Según él, más de un cuatrocientos por ciento de beneficio.",
+  "t0": 237.825,
+  "dur": 3.498
+ },
+ {
+  "id": "S3_12",
+  "sec": 3,
+  "text": "Hay un pequeño problema.",
+  "t0": 241.623,
+  "dur": 1.344
+ },
+ {
+  "id": "S3_13",
+  "sec": 3,
+  "text": "Los sellos no se pueden volver a cambiar por dinero.",
+  "t0": 243.267,
+  "dur": 2.619
+ },
+ {
+  "id": "S3_14",
+  "sec": 3,
+  "text": "Y mover miles de cupones cuesta más papeleo que beneficio.",
+  "t0": 246.186,
+  "dur": 3.775
+ },
+ {
+  "id": "S3_15",
+  "sec": 3,
+  "text": "Y esa es la tercera lección.",
+  "t0": 250.26,
+  "dur": 2.127
+ },
+ {
+  "id": "S3_16",
+  "sec": 3,
+  "text": "Encontrar un precio barato en un sitio y caro en otro se llama arbitraje, y existe.",
+  "t0": 252.687,
+  "dur": 6.297
+ },
+ {
+  "id": "S3_17",
+  "sec": 3,
+  "text": "Pero los arbitrajes reales son pequeños, se acaban rápido y no admiten millones.",
+  "t0": 259.284,
+  "dur": 5.29
+ },
+ {
+  "id": "S3_18",
+  "sec": 3,
+  "text": "Si te venden uno gigante y para siempre, la pregunta no es cuánto gana.",
+  "t0": 264.874,
+  "dur": 4.713
+ },
+ {
+  "id": "S3_19",
+  "sec": 3,
+  "text": "Es si cabe.",
+  "t0": 269.887,
+  "dur": 0.833
+ },
+ {
+  "id": "S3_20",
+  "sec": 3,
+  "text": "El negocio, en la práctica, no funciona.",
+  "t0": 271.02,
+  "dur": 2.747
+ },
+ {
+  "id": "S3_21",
+  "sec": 3,
+  "text": "Pero Ponzi no necesita que funcione.",
+  "t0": 274.067,
+  "dur": 2.849
+ },
+ {
+  "id": "S3_22",
+  "sec": 3,
+  "text": "Necesita que suene bien.",
+  "t0": 277.216,
+  "dur": 1.497
+ },
+ {
+  "id": "S4_00",
+  "sec": 4,
+  "text": "A finales de 1919 abre su empresa.",
+  "t0": 279.613,
+  "dur": 3.315
+ },
+ {
+  "id": "S4_01",
+  "sec": 4,
+  "text": "La promesa: un cincuenta por ciento en cuarenta y cinco días.",
+  "t0": 283.228,
+  "dur": 4.48
+ },
+ {
+  "id": "S4_02",
+  "sec": 4,
+  "text": "El banco de la esquina te da un cinco por ciento al año.",
+  "t0": 288.008,
+  "dur": 2.83
+ },
+ {
+  "id": "S4_03",
+  "sec": 4,
+  "text": "Cuarta lección, y es la más útil de todo el video.",
+  "t0": 291.138,
+  "dur": 3.455
+ },
+ {
+  "id": "S4_04",
+  "sec": 4,
+  "text": "Pasa siempre la rentabilidad a un año.",
+  "t0": 294.893,
+  "dur": 2.542
+ },
+ {
+  "id": "S4_05",
+  "sec": 4,
+  "text": "Un cincuenta por ciento cada cuarenta y cinco días, reinvertido, son más de dos mil quinientos por ciento al año.",
+  "t0": 297.735,
+  "dur": 7.184
+ },
+ {
+  "id": "S4_06",
+  "sec": 4,
+  "text": "El banco te da cinco.",
+  "t0": 305.219,
+  "dur": 1.474
+ },
+ {
+  "id": "S4_07",
+  "sec": 4,
+  "text": "Ninguna empresa del mundo da dos mil quinientos.",
+  "t0": 306.994,
+  "dur": 2.895
+ },
+ {
+  "id": "S4_08",
+  "sec": 4,
+  "text": "Si una cifra solo suena razonable porque te la dan en semanas o en días, ya sabes por qué te la dan así.",
+  "t0": 310.188,
+  "dur": 6.306
+ },
+ {
+  "id": "S4_09",
+  "sec": 4,
+  "text": "Los primeros clientes son pocos: vecinos, amigos, un par de curiosos.",
+  "t0": 316.794,
+  "dur": 5.659
+ },
+ {
+  "id": "S4_10",
+  "sec": 4,
+  "text": "Y aquí viene la jugada que lo cambia todo.",
+  "t0": 322.753,
+  "dur": 2.558
+ },
+ {
+  "id": "S4_11",
+  "sec": 4,
+  "text": "A los cuarenta y cinco días…",
+  "t0": 325.611,
+  "dur": 1.599
+ },
+ {
+  "id": "S4_12",
+  "sec": 4,
+  "text": "les paga.",
+  "t0": 327.51,
+  "dur": 2.08
+ },
+ {
+  "id": "S4_13",
+  "sec": 4,
+  "text": "Cien dólares entran. Ciento cincuenta salen.",
+  "t0": 329.89,
+  "dur": 3.6
+ },
+ {
+  "id": "S4_14",
+  "sec": 4,
+  "text": "Con dinero de verdad.",
+  "t0": 333.79,
+  "dur": 1.037
+ },
+ {
+  "id": "S4_15",
+  "sec": 4,
+  "text": "Ese vecino se lo cuenta a su cuñado. El cuñado, a su jefe. El jefe, a media oficina.",
+  "t0": 335.126,
+  "dur": 6.184
+ },
+ {
+  "id": "S4_16",
+  "sec": 4,
+  "text": "En febrero de 1920 entran unos cinco mil dólares.",
+  "t0": 341.611,
+  "dur": 4.439
+ },
+ {
+  "id": "S4_17",
+  "sec": 4,
+  "text": "En marzo, veinticinco mil.",
+  "t0": 346.35,
+  "dur": 1.848
+ },
+ {
+  "id": "S4_18",
+  "sec": 4,
+  "text": "En mayo, más de cuatrocientos mil.",
+  "t0": 348.498,
+  "dur": 2.23
+ },
+ {
+  "id": "S4_19",
+  "sec": 4,
+  "text": "Verás, esto es como pagar la tarjeta de crédito con otra tarjeta.",
+  "t0": 351.028,
+  "dur": 4.075
+ },
+ {
+  "id": "S4_20",
+  "sec": 4,
+  "text": "El primer mes parece que eres rico.",
+  "t0": 355.403,
+  "dur": 1.911
+ },
+ {
+  "id": "S4_21",
+  "sec": 4,
+  "text": "Pero no has ganado nada: solo has movido la deuda a un sitio donde todavía no se ve.",
+  "t0": 357.614,
+  "dur": 5.361
+ },
+ {
+  "id": "S4_22",
+  "sec": 4,
+  "text": "Ponzi no invierte el dinero del cliente nuevo.",
+  "t0": 363.275,
+  "dur": 2.969
+ },
+ {
+  "id": "S4_23",
+  "sec": 4,
+  "text": "Se lo da al cliente viejo.",
+  "t0": 366.544,
+  "dur": 2.0
+ },
+ {
+  "id": "S4_24",
+  "sec": 4,
+  "text": "Y el cliente viejo, feliz, se convierte en su mejor vendedor.",
+  "t0": 368.844,
+  "dur": 3.989
+ },
+ {
+  "id": "S4_25",
+  "sec": 4,
+  "text": "Esa es la parte oscura del truco: no te convence él.",
+  "t0": 373.134,
+  "dur": 3.617
+ },
+ {
+  "id": "S4_26",
+  "sec": 4,
+  "text": "Te convence tu vecino, que ha cobrado de verdad.",
+  "t0": 377.051,
+  "dur": 2.804
+ },
+ {
+  "id": "S4_27",
+  "sec": 4,
+  "text": "Y de tu vecino no desconfías.",
+  "t0": 380.154,
+  "dur": 2.147
+ },
+ {
+  "id": "S4_28",
+  "sec": 4,
+  "text": "Quinta lección.",
+  "t0": 382.601,
+  "dur": 0.962
+ },
+ {
+  "id": "S4_29",
+  "sec": 4,
+  "text": "Que otros hayan ganado no es una prueba de que el negocio funcione.",
+  "t0": 383.863,
+  "dur": 3.715
+ },
+ {
+  "id": "S4_30",
+  "sec": 4,
+  "text": "Es una prueba de que el dinero entró antes que el tuyo.",
+  "t0": 387.878,
+  "dur": 2.983
+ },
+ {
+  "id": "S4_31",
+  "sec": 4,
+  "text": "Ponzi lo lleva un paso más allá.",
+  "t0": 391.162,
+  "dur": 2.557
+ },
+ {
+  "id": "S4_32",
+  "sec": 4,
+  "text": "Contrata agentes que van por los barrios buscando clientes.",
+  "t0": 394.019,
+  "dur": 3.212
+ },
+ {
+  "id": "S4_33",
+  "sec": 4,
+  "text": "Por cada dólar que traen, se llevan diez céntimos.",
+  "t0": 397.53,
+  "dur": 3.185
+ },
+ {
+  "id": "S4_34",
+  "sec": 4,
+  "text": "Así que ahora tiene a cientos de personas que ganan dinero si tú te lo crees.",
+  "t0": 401.015,
+  "dur": 4.498
+ },
+ {
+  "id": "S4_35",
+  "sec": 4,
+  "text": "Ninguno de ellos va a hacerte la pregunta incómoda.",
+  "t0": 405.813,
+  "dur": 3.046
+ },
+ {
+  "id": "S4_36",
+  "sec": 4,
+  "text": "Y luego está lo que siente el que no ha entrado.",
+  "t0": 409.159,
+  "dur": 2.528
+ },
+ {
+  "id": "S4_37",
+  "sec": 4,
+  "text": "El panadero ve que su vecino ha cobrado. Y su cuñado. Y el cartero.",
+  "t0": 411.988,
+  "dur": 5.241
+ },
+ {
+  "id": "S4_38",
+  "sec": 4,
+  "text": "Ya no tiene miedo de perder dinero.",
+  "t0": 417.529,
+  "dur": 1.76
+ },
+ {
+  "id": "S4_39",
+  "sec": 4,
+  "text": "Tiene miedo de ser el único tonto que no lo ganó.",
+  "t0": 419.589,
+  "dur": 2.839
+ },
+ {
+  "id": "S4_40",
+  "sec": 4,
+  "text": "Ese miedo vende más que cualquier promesa.",
+  "t0": 422.727,
+  "dur": 2.483
+ },
+ {
+  "id": "S5_00",
+  "sec": 5,
+  "text": "En verano de 1920, Ponzi es una estrella.",
+  "t0": 426.11,
+  "dur": 3.92
+ },
+ {
+  "id": "S5_01",
+  "sec": 5,
+  "text": "Se compra una mansión de veinte habitaciones en Lexington, con piscina climatizada.",
+  "t0": 430.33,
+  "dur": 4.64
+ },
+ {
+  "id": "S5_02",
+  "sec": 5,
+  "text": "Coches. Trajes. Un bastón con mango de oro.",
+  "t0": 435.271,
+  "dur": 3.505
+ },
+ {
+  "id": "S5_03",
+  "sec": 5,
+  "text": "El dinero llega tan rápido que lo guardan en cajones, en papeleras, en armarios.",
+  "t0": 439.076,
+  "dur": 5.2
+ },
+ {
+  "id": "S5_04",
+  "sec": 5,
+  "text": "Y entonces hace algo que dice mucho de él.",
+  "t0": 444.576,
+  "dur": 2.963
+ },
+ {
+  "id": "S5_05",
+  "sec": 5,
+  "text": "Años antes, un banco de Boston, el Hanover Trust, le había negado un préstamo.",
+  "t0": 447.839,
+  "dur": 5.501
+ },
+ {
+  "id": "S5_06",
+  "sec": 5,
+  "text": "Ponzi entra en ese banco.",
+  "t0": 453.639,
+  "dur": 1.913
+ },
+ {
+  "id": "S5_07",
+  "sec": 5,
+  "text": "Y se compra el control.",
+  "t0": 455.852,
+  "dur": 1.36
+ },
+ {
+  "id": "S5_08",
+  "sec": 5,
+  "text": "Ya no es el lavaplatos del cambio mal dado.",
+  "t0": 457.512,
+  "dur": 2.635
+ },
+ {
+  "id": "S5_09",
+  "sec": 5,
+  "text": "Y fíjate en la sexta lección, porque hoy la verás en cualquier red social.",
+  "t0": 460.447,
+  "dur": 4.869
+ },
+ {
+  "id": "S5_10",
+  "sec": 5,
+  "text": "Los coches, la mansión y los trajes no prueban que el negocio gane dinero.",
+  "t0": 465.616,
+  "dur": 4.961
+ },
+ {
+  "id": "S5_11",
+  "sec": 5,
+  "text": "Prueban que el dinero entra.",
+  "t0": 470.877,
+  "dur": 1.758
+ },
+ {
+  "id": "S5_12",
+  "sec": 5,
+  "text": "Que entre y que se gane son cosas distintas.",
+  "t0": 472.935,
+  "dur": 2.825
+ },
+ {
+  "id": "S5_13",
+  "sec": 5,
+  "text": "Es el hombre al que toda la ciudad le hace cola.",
+  "t0": 476.06,
+  "dur": 2.562
+ },
+ {
+  "id": "S5_14",
+  "sec": 5,
+  "text": "En julio, un vendedor de muebles le denuncia y le reclama un millón de dólares.",
+  "t0": 478.921,
+  "dur": 5.309
+ },
+ {
+  "id": "S5_15",
+  "sec": 5,
+  "text": "Cualquier otro se habría escondido.",
+  "t0": 484.53,
+  "dur": 2.0
+ },
+ {
+  "id": "S5_16",
+  "sec": 5,
+  "text": "Ponzi sale en los periódicos como una víctima: el inmigrante honrado al que los ricos quieren hundir.",
+  "t0": 486.83,
+  "dur": 6.877
+ },
+ {
+  "id": "S5_17",
+  "sec": 5,
+  "text": "Y la denuncia le trae todavía más clientes.",
+  "t0": 494.007,
+  "dur": 3.284
+ },
+ {
+  "id": "S5_18",
+  "sec": 5,
+  "text": "Fíjate en la jugada.",
+  "t0": 497.591,
+  "dur": 1.223
+ },
+ {
+  "id": "S5_19",
+  "sec": 5,
+  "text": "Cuando alguien pone en duda a un estafador, el estafador no explica los números.",
+  "t0": 499.114,
+  "dur": 4.532
+ },
+ {
+  "id": "S5_20",
+  "sec": 5,
+  "text": "Se pone del lado de la gente y señala a un enemigo.",
+  "t0": 503.946,
+  "dur": 3.49
+ },
+ {
+  "id": "S5_21",
+  "sec": 5,
+  "text": "Así, quien duda de él parece que está del lado de los poderosos.",
+  "t0": 507.736,
+  "dur": 4.224
+ },
+ {
+  "id": "S5_22",
+  "sec": 5,
+  "text": "Pero cuanto más alto sube un número, más gente lo mira.",
+  "t0": 512.26,
+  "dur": 3.54
+ },
+ {
+  "id": "S5_23",
+  "sec": 5,
+  "text": "Y uno de esos que miraban sabía sumar.",
+  "t0": 516.1,
+  "dur": 2.605
+ },
+ {
+  "id": "S6_00",
+  "sec": 6,
+  "text": "Clarence Barron es el periodista financiero más respetado del país.",
+  "t0": 519.605,
+  "dur": 3.754
+ },
+ {
+  "id": "S6_01",
+  "sec": 6,
+  "text": "Lee lo de Ponzi y no se pregunta si paga.",
+  "t0": 523.658,
+  "dur": 2.874
+ },
+ {
+  "id": "S6_02",
+  "sec": 6,
+  "text": "Se pregunta otra cosa.",
+  "t0": 526.832,
+  "dur": 1.346
+ },
+ {
+  "id": "S6_03",
+  "sec": 6,
+  "text": "¿Cuántos cupones hacen falta?",
+  "t0": 528.478,
+  "dur": 1.608
+ },
+ {
+  "id": "S6_04",
+  "sec": 6,
+  "text": "Para mover el dinero que Ponzi dice mover, harían falta unos ciento sesenta millones de cupones.",
+  "t0": 530.386,
+  "dur": 5.6
+ },
+ {
+  "id": "S6_05",
+  "sec": 6,
+  "text": "En todo Estados Unidos circulan unos veintisiete mil.",
+  "t0": 536.286,
+  "dur": 3.133
+ },
+ {
+  "id": "S6_06",
+  "sec": 6,
+  "text": "Ciento sesenta millones contra veintisiete mil.",
+  "t0": 539.719,
+  "dur": 3.44
+ },
+ {
+  "id": "S6_07",
+  "sec": 6,
+  "text": "Y hay otra pregunta todavía más simple.",
+  "t0": 543.459,
+  "dur": 2.407
+ },
+ {
+  "id": "S6_08",
+  "sec": 6,
+  "text": "Si tu negocio da un cincuenta por ciento en cuarenta y cinco días… ¿por qué no metes tu propio dinero y te callas?",
+  "t0": 546.166,
+  "dur": 6.48
+ },
+ {
+  "id": "S6_09",
+  "sec": 6,
+  "text": "¿Por qué necesitas el mío?",
+  "t0": 552.946,
+  "dur": 1.329
+ },
+ {
+  "id": "S6_10",
+  "sec": 6,
+  "text": "Séptima lección: haz la cuenta de la servilleta.",
+  "t0": 554.575,
+  "dur": 3.2
+ },
+ {
+  "id": "S6_11",
+  "sec": 6,
+  "text": "No hace falta ser periodista financiero.",
+  "t0": 558.075,
+  "dur": 2.16
+ },
+ {
+  "id": "S6_12",
+  "sec": 6,
+  "text": "Toma lo que dice que mueve y pregúntate si el mundo es lo bastante grande para eso.",
+  "t0": 560.536,
+  "dur": 5.278
+ },
+ {
+  "id": "S6_13",
+  "sec": 6,
+  "text": "Barron no investigó a Ponzi. Solo multiplicó.",
+  "t0": 566.113,
+  "dur": 3.492
+ },
+ {
+  "id": "S6_14",
+  "sec": 6,
+  "text": "Barron lo publica a finales de julio.",
+  "t0": 569.906,
+  "dur": 2.144
+ },
+ {
+  "id": "S6_15",
+  "sec": 6,
+  "text": "Y en Boston empieza a pasar algo que Ponzi no puede permitirse.",
+  "t0": 572.35,
+  "dur": 3.863
+ },
+ {
+  "id": "S6_16",
+  "sec": 6,
+  "text": "La gente deja de hacer cola para meter dinero.",
+  "t0": 576.513,
+  "dur": 2.867
+ },
+ {
+  "id": "S6_17",
+  "sec": 6,
+  "text": "Y empieza a hacer cola para sacarlo.",
+  "t0": 579.679,
+  "dur": 2.111
+ },
+ {
+  "id": "S7_00",
+  "sec": 7,
+  "text": "Esto debería ser el final.",
+  "t0": 582.69,
+  "dur": 1.71
+ },
+ {
+  "id": "S7_01",
+  "sec": 7,
+  "text": "Cuando todo el mundo pide su dinero a la vez, un esquema así revienta en horas.",
+  "t0": 584.701,
+  "dur": 4.325
+ },
+ {
+  "id": "S7_02",
+  "sec": 7,
+  "text": "Pero Ponzi hace algo genial.",
+  "t0": 589.325,
+  "dur": 2.214
+ },
+ {
+  "id": "S7_03",
+  "sec": 7,
+  "text": "Sale a la calle. Reparte café y donuts.",
+  "t0": 591.84,
+  "dur": 3.04
+ },
+ {
+  "id": "S7_04",
+  "sec": 7,
+  "text": "Y paga.",
+  "t0": 595.18,
+  "dur": 0.54
+ },
+ {
+  "id": "S7_05",
+  "sec": 7,
+  "text": "A todos los que piden.",
+  "t0": 596.019,
+  "dur": 1.369
+ },
+ {
+  "id": "S7_06",
+  "sec": 7,
+  "text": "Con el dinero que le queda.",
+  "t0": 597.688,
+  "dur": 1.447
+ },
+ {
+  "id": "S7_07",
+  "sec": 7,
+  "text": "La cola ve que paga y se calma.",
+  "t0": 599.435,
+  "dur": 2.39
+ },
+ {
+  "id": "S7_08",
+  "sec": 7,
+  "text": "Algunos hasta vuelven a meter el dinero.",
+  "t0": 602.125,
+  "dur": 1.918
+ },
+ {
+  "id": "S7_09",
+  "sec": 7,
+  "text": "Es la misma jugada de siempre: si pago, nadie pregunta.",
+  "t0": 604.343,
+  "dur": 4.072
+ },
+ {
+  "id": "S7_10",
+  "sec": 7,
+  "text": "Octava lección.",
+  "t0": 608.715,
+  "dur": 1.02
+ },
+ {
+  "id": "S7_11",
+  "sec": 7,
+  "text": "La prueba de fuego de cualquier inversión es esta: ¿qué pasa si todo el mundo pide su dinero el mismo día?",
+  "t0": 610.035,
+  "dur": 6.96
+ },
+ {
+  "id": "S7_12",
+  "sec": 7,
+  "text": "Un negocio de verdad tiene activos que vender: edificios, mercancía, clientes que pagan.",
+  "t0": 617.295,
+  "dur": 5.84
+ },
+ {
+  "id": "S7_13",
+  "sec": 7,
+  "text": "Un Ponzi solo tiene la cola.",
+  "t0": 623.435,
+  "dur": 2.311
+ },
+ {
+  "id": "S7_14",
+  "sec": 7,
+  "text": "Pero esta vez, el que lo hunde no es un cliente.",
+  "t0": 626.046,
+  "dur": 3.337
+ },
+ {
+  "id": "S7_15",
+  "sec": 7,
+  "text": "Es su propio publicista, William McMasters.",
+  "t0": 629.683,
+  "dur": 3.446
+ },
+ {
+  "id": "S7_16",
+  "sec": 7,
+  "text": "Ha visto los libros por dentro.",
+  "t0": 633.428,
+  "dur": 1.663
+ },
+ {
+  "id": "S7_17",
+  "sec": 7,
+  "text": "Y el 2 de agosto le cuenta al Boston Post que Ponzi está en la ruina.",
+  "t0": 635.392,
+  "dur": 4.239
+ },
+ {
+  "id": "S7_18",
+  "sec": 7,
+  "text": "Días después, el mismo periódico descubre la ficha de la cárcel de Montreal.",
+  "t0": 639.931,
+  "dur": 4.235
+ },
+ {
+  "id": "S7_19",
+  "sec": 7,
+  "text": "El 12 de agosto de 1920, Ponzi se entrega.",
+  "t0": 644.466,
+  "dur": 3.659
+ },
+ {
+  "id": "S7_20",
+  "sec": 7,
+  "text": "En la caja faltan unos veinte millones de dólares de la época.",
+  "t0": 648.425,
+  "dur": 3.438
+ },
+ {
+  "id": "S7_21",
+  "sec": 7,
+  "text": "Seis bancos caen con él. Entre ellos, el que se había comprado.",
+  "t0": 652.163,
+  "dur": 4.399
+ },
+ {
+  "id": "S8_00",
+  "sec": 8,
+  "text": "Pasa casi catorce años en cárceles de Estados Unidos.",
+  "t0": 657.463,
+  "dur": 2.947
+ },
+ {
+  "id": "S8_01",
+  "sec": 8,
+  "text": "En 1934 lo deportan a Italia.",
+  "t0": 660.709,
+  "dur": 3.27
+ },
+ {
+  "id": "S8_02",
+  "sec": 8,
+  "text": "Termina en Brasil, en Río de Janeiro.",
+  "t0": 664.279,
+  "dur": 2.316
+ },
+ {
+  "id": "S8_03",
+  "sec": 8,
+  "text": "Muere en 1949 en un hospital para pobres.",
+  "t0": 666.895,
+  "dur": 3.817
+ },
+ {
+  "id": "S8_04",
+  "sec": 8,
+  "text": "Deja unos setenta y cinco dólares. Lo justo para el entierro.",
+  "t0": 671.011,
+  "dur": 4.143
+ },
+ {
+  "id": "S8_05",
+  "sec": 8,
+  "text": "El hombre que tuvo a Boston haciendo cola acabó sin nadie en la puerta.",
+  "t0": 675.455,
+  "dur": 3.883
+ },
+ {
+  "id": "S8_06",
+  "sec": 8,
+  "text": "Pero el truco no murió con él.",
+  "t0": 679.637,
+  "dur": 1.911
+ },
+ {
+  "id": "S8_07",
+  "sec": 8,
+  "text": "En 2008, Bernie Madoff hizo lo mismo durante décadas en Nueva York.",
+  "t0": 681.848,
+  "dur": 4.395
+ },
+ {
+  "id": "S8_08",
+  "sec": 8,
+  "text": "Sesenta y cinco mil millones de dólares en papel.",
+  "t0": 686.543,
+  "dur": 2.96
+ },
+ {
+  "id": "S8_09",
+  "sec": 8,
+  "text": "Sin sellos. Sin cupones. Con la misma jugada.",
+  "t0": 689.803,
+  "dur": 3.6
+ },
+ {
+  "id": "S9_00",
+  "sec": 9,
+  "text": "Hoy nadie te va a hablar de cupones de correos.",
+  "t0": 694.303,
+  "dur": 2.65
+ },
+ {
+  "id": "S9_01",
+  "sec": 9,
+  "text": "Te va a hablar de una plataforma que da un uno por ciento diario.",
+  "t0": 697.253,
+  "dur": 3.727
+ },
+ {
+  "id": "S9_02",
+  "sec": 9,
+  "text": "De un «gestor» de Instagram que te opera la cuenta y te enseña capturas.",
+  "t0": 701.281,
+  "dur": 3.937
+ },
+ {
+  "id": "S9_03",
+  "sec": 9,
+  "text": "De un plan donde ganas más cuanta más gente metes, aunque nadie sepa muy bien qué se vende.",
+  "t0": 705.518,
+  "dur": 5.67
+ },
+ {
+  "id": "S9_04",
+  "sec": 9,
+  "text": "Cambia el disfraz. La jugada es la de Ponzi.",
+  "t0": 711.487,
+  "dur": 3.212
+ },
+ {
+  "id": "S9_05",
+  "sec": 9,
+  "text": "Así que aquí tienes el test de cuatro preguntas que usaría Barron.",
+  "t0": 714.999,
+  "dur": 3.906
+ },
+ {
+  "id": "S9_06",
+  "sec": 9,
+  "text": "Uno. Pásalo a un año. Si da más de lo que da la bolsa en sus mejores años, desconfía.",
+  "t0": 719.205,
+  "dur": 7.44
+ },
+ {
+  "id": "S9_07",
+  "sec": 9,
+  "text": "Dos. ¿De dónde sale el dinero? Si no te lo explican en dos frases que entienda tu abuela, no lo sabes.",
+  "t0": 726.945,
+  "dur": 7.04
+ },
+ {
+  "id": "S9_08",
+  "sec": 9,
+  "text": "Tres. ¿Está registrado? En España, la CNMV tiene una lista pública de entidades sin autorización. Se mira en un minuto.",
+  "t0": 734.285,
+  "dur": 10.298
+ },
+ {
+  "id": "S9_09",
+  "sec": 9,
+  "text": "Y cuatro, la que casi nadie entiende.",
+  "t0": 744.883,
+  "dur": 2.647
+ },
+ {
+  "id": "S9_10",
+  "sec": 9,
+  "text": "Que te dejen sacar dinero no prueba nada.",
+  "t0": 747.83,
+  "dur": 2.173
+ },
+ {
+  "id": "S9_11",
+  "sec": 9,
+  "text": "Ponzi también pagaba.",
+  "t0": 750.303,
+  "dur": 1.677
+ },
+ {
+  "id": "S9_12",
+  "sec": 9,
+  "text": "De hecho, pagar a los primeros es exactamente cómo funciona.",
+  "t0": 752.28,
+  "dur": 4.381
+ },
+ {
+  "id": "S10_00",
+  "sec": 10,
+  "text": "Cien años después, el truco no ha cambiado ni una coma.",
+  "t0": 757.561,
+  "dur": 4.0
+ },
+ {
+  "id": "S10_01",
+  "sec": 10,
+  "text": "Un beneficio demasiado alto, demasiado rápido.",
+  "t0": 761.861,
+  "dur": 3.595
+ },
+ {
+  "id": "S10_02",
+  "sec": 10,
+  "text": "Un negocio que nadie sabe explicar.",
+  "t0": 765.756,
+  "dur": 2.406
+ },
+ {
+  "id": "S10_03",
+  "sec": 10,
+  "text": "Y los primeros que cobran, contándotelo con una sonrisa.",
+  "t0": 768.462,
+  "dur": 3.356
+ },
+ {
+  "id": "S10_04",
+  "sec": 10,
+  "text": "Ponzi pagó a todos con el dinero de todos.",
+  "t0": 772.118,
+  "dur": 2.955
+ },
+ {
+  "id": "S10_05",
+  "sec": 10,
+  "text": "Y la próxima vez que alguien te pague primero para que confíes después, acuérdate de la cola de Boston.",
+  "t0": 775.372,
+  "dur": 6.407
+ },
+ {
+  "id": "S10_06",
+  "sec": 10,
+  "text": "Si no sabes de dónde sale el dinero, el dinero eres tú.",
+  "t0": 782.079,
+  "dur": 3.869
+ }
+]

@@ -45,8 +45,8 @@ const useKit = () => {
   return kit;
 };
 
-const Inner: React.FC<{ id: number; kit: Kit }> = ({ id, kit }) => {
-  const f = useCurrentFrame();
+const Inner: React.FC<{ id: number; kit: Kit; fo?: number }> = ({ id, kit, fo }) => {
+  const cf = useCurrentFrame(), f = fo ?? cf;
   const { camera, scene, gl, size } = useThree();
   const world = useMemo(() => new World(kit), [kit]);
   const target = useMemo(() => new THREE.Vector3(), []);
@@ -92,11 +92,11 @@ const Inner: React.FC<{ id: number; kit: Kit }> = ({ id, kit }) => {
 
 /** test stills only: inputProps `{ post: { dpr: 0.5 } }` forces the WebGL buffer size (R3F clamps dpr to >= 1 by default) */
 const dprOverride = () => (getInputProps() as { post?: { dpr?: number } }).post?.dpr;
-const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, alpha }) => { const { width, height } = useVideoConfig(); return (
+const ShotView: React.FC<{ id: number; kit: Kit; alpha: number; fo?: number }> = ({ id, kit, alpha, fo }) => { const { width, height } = useVideoConfig(); return (
   <AbsoluteFill style={{ opacity: alpha }}>
     <ThreeCanvas width={width} height={height} {...(dprOverride() ? { dpr: dprOverride() } : {})} shadows gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }}
       camera={{ fov: 40, near: 0.2, far: 1500 }}>
-      <Inner id={id} kit={kit} />
+      <Inner id={id} kit={kit} fo={fo} />
     </ThreeCanvas>
   </AbsoluteFill>
 ); };
@@ -112,4 +112,12 @@ export const BridgeShort: React.FC = () => {
       {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
     </AbsoluteFill>
   );
+};
+
+/** LF01 timeline clip: shot 16 (the preset in inputProps.set, camera from inputProps.seg) at 24 fps on 30 fps story frames */
+export const LFSeg: React.FC = () => {
+  const f = useCurrentFrame();
+  const kit = useKit();
+  if (!kit) return null;
+  return <AbsoluteFill style={{ background: "#000" }}><ShotView id={16} kit={kit} alpha={1} fo={2025 + Math.round((f * 30) / 24)} /></AbsoluteFill>;
 };

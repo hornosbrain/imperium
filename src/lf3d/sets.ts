@@ -4,7 +4,7 @@ import * as THREE from "three";
 import { Batch, boxGeo, quad, V, lam } from "./build";
 import { ctex, planksHD, facadeHD, cobbleHD } from "./paint";
 import { ORIGIN, OFFICE_FULL, SET, LF } from "./lf01";
-const HAN = SET === "hanover"; // set I: the same room dressed as Hanover Trust (no money, other sign)
+const HAN = SET === "hanover" || SET === "zarossi"; // set I: the same room dressed as Hanover Trust (no money, other sign)
 
 const D0 = 6.0;
 const INK = "#221f2e";
@@ -50,8 +50,8 @@ const tex = {
     g.fillStyle = "#f4efe2"; g.font = "bold 44px Georgia, serif"; g.textAlign = "center"; g.fillText("JULIO", 128, 56);
     g.fillStyle = INK; g.font = "bold 120px Georgia, serif"; g.fillText("1920", 128, 220);
   }),
-  sign: () => ctex(HAN ? "hanoverSign" : "officeSign", 1024, 160, (g) => {
-    const T = HAN ? "HANOVER TRUST CO." : "SECURITIES EXCHANGE CO.";
+  sign: () => ctex(HAN ? SET + "Sign" : "officeSign", 1024, 160, (g) => {
+    const T = SET === "zarossi" ? "BANCO ZAROSSI" : HAN ? "HANOVER TRUST CO." : "SECURITIES EXCHANGE CO.";
     g.fillStyle = HAN ? "#2a2f4a" : "#24331f"; g.fillRect(0, 0, 1024, 160); g.strokeStyle = INK; g.lineWidth = 10; g.strokeRect(5, 5, 1014, 150);
     g.font = "bold 64px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle";
     g.lineWidth = 8; g.strokeText(T, 512, 82); g.fillStyle = "#efe3c8"; g.fillText(T, 512, 82);
@@ -109,9 +109,9 @@ export const buildOffice = (root: THREE.Object3D) => {
   b.add(quad(P(-1.9, 1.3, -3.94), P(1.9, 1.3, -3.94), P(1.9, 3.15, -3.94), P(-1.9, 3.15, -3.94)), lam("winStreet", () => ({ map: tex.street() })));
   for (const [x0, x1, y0, y1] of [[-2.05, 2.05, 1.18, 1.3], [-2.05, 2.05, 3.15, 3.27], [-2.05, -1.9, 1.18, 3.27], [1.9, 2.05, 1.18, 3.27], [-0.04, 0.04, 1.3, 3.15]])
     box(x0, y0, -3.95, x1, y1, -3.85, M.wood());
-  b.add(quad(P(-1.6, 3.4, -3.94), P(1.6, 3.4, -3.94), P(1.6, 3.9, -3.94), P(-1.6, 3.9, -3.94)), lam(HAN ? "hanoverSign" : "officeSign", () => ({ map: tex.sign() })));
+  b.add(quad(P(-1.6, 3.4, -3.94), P(1.6, 3.4, -3.94), P(1.6, 3.9, -3.94), P(-1.6, 3.9, -3.94)), lam(HAN ? SET + "Sign" : "officeSign", () => ({ map: tex.sign() })));
   b.add(quad(P(-4.0, 2.2, -3.94), P(-3.2, 2.2, -3.94), P(-3.2, 3.0, -3.94), P(-4.0, 3.0, -3.94)), lam("officeClock", () => ({ map: tex.clock(), alphaTest: 0.5 })));
-  b.add(quad(P(3.2, 1.8, -3.94), P(3.8, 1.8, -3.94), P(3.8, 2.55, -3.94), P(3.2, 2.55, -3.94)), lam("calendar1920", () => ({ map: tex.calendar() })));
+  if (full) b.add(quad(P(3.2, 1.8, -3.94), P(3.8, 1.8, -3.94), P(3.8, 2.55, -3.94), P(3.2, 2.55, -3.94)), lam("calendar1920", () => ({ map: tex.calendar() }))); // JULIO 1920: only in the 1920 office
   b = props;
   // counter in front of Ponzi (z 1.3..1.9) with a brass teller grille on the left half
   box(-3.2, 0, 1.3, 2.4, 0.86, 1.9, M.wood()); box(-3.3, 0.86, 1.25, 2.5, 0.93, 1.95, M.trim());

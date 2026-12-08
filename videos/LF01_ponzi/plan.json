@@ -1,0 +1,1997 @@
+{
+ "fps": 24,
+ "frames": 18877,
+ "clips": [
+  {
+   "id": "000",
+   "block": 0,
+   "f0": 0,
+   "set": "calle",
+   "seg": {
+    "frames": 147,
+    "move": "truck",
+    "ease": "io",
+    "amt": 3,
+    "dp": [
+     7.5,
+     -1.2,
+     -5.5
+    ],
+    "dl": [
+     8,
+     -1.0,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "001",
+   "block": 0,
+   "f0": 147,
+   "set": "calle",
+   "seg": {
+    "frames": 122,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -2.5,
+     4.2,
+     1
+    ],
+    "dl": [
+     4,
+     -0.7,
+     0.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "002",
+   "block": 1,
+   "f0": 269,
+   "set": "calle",
+   "seg": {
+    "frames": 144,
+    "move": "crane",
+    "ease": "io",
+    "amt": 1.2,
+    "dp": [
+     4.0,
+     -0.2,
+     -3
+    ],
+    "dl": [
+     -1,
+     -0.6,
+     -1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "003",
+   "block": 1,
+   "f0": 413,
+   "set": "calle",
+   "seg": {
+    "frames": 144,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     3.1,
+     -0.1,
+     -5.2
+    ],
+    "dl": [
+     -2.7,
+     -0.45,
+     -0.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "004",
+   "block": 2,
+   "f0": 557,
+   "set": "calle",
+   "seg": {
+    "frames": 113,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -8,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "005",
+   "block": 2,
+   "f0": 670,
+   "set": "calle",
+   "seg": {
+    "frames": 112,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.08
+   }
+  },
+  {
+   "id": "006",
+   "block": 2,
+   "f0": 782,
+   "set": "calle",
+   "seg": {
+    "frames": 113,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     4.0,
+     -0.2,
+     -3
+    ],
+    "dl": [
+     -1,
+     -0.6,
+     -1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "007",
+   "block": 3,
+   "f0": 895,
+   "set": "calle",
+   "seg": {
+    "frames": 227,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     3.1,
+     -0.1,
+     -5.2
+    ],
+    "dl": [
+     -2.7,
+     -0.45,
+     -0.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "008",
+   "block": 3,
+   "f0": 1122,
+   "set": "calle",
+   "seg": {
+    "frames": 188,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     -2.5,
+     4.2,
+     1
+    ],
+    "dl": [
+     4,
+     -0.7,
+     0.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "009",
+   "block": 4,
+   "f0": 1310,
+   "set": "puerto",
+   "seg": {
+    "frames": 211,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "010",
+   "block": 4,
+   "f0": 1521,
+   "set": "puerto",
+   "seg": {
+    "frames": 176,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     6,
+     -1.0,
+     5
+    ],
+    "dl": [
+     -6,
+     -3.6,
+     -11
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "011",
+   "block": 5,
+   "f0": 1697,
+   "set": "puerto",
+   "seg": {
+    "frames": 245,
+    "move": "zoom",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     6,
+     -1.0,
+     5
+    ],
+    "dl": [
+     -6,
+     -3.6,
+     -11
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "012",
+   "block": 6,
+   "f0": 1942,
+   "set": "cocina",
+   "seg": {
+    "frames": 156,
+    "move": "pan",
+    "ease": "io",
+    "amt": -6,
+    "dp": [
+     -3.0,
+     -0.4,
+     -5.8
+    ],
+    "dl": [
+     -2.1,
+     -0.1,
+     0.1
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "013",
+   "block": 6,
+   "f0": 2098,
+   "set": "cocina",
+   "seg": {
+    "frames": 157,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "014",
+   "block": 6,
+   "f0": 2255,
+   "set": "cocina",
+   "seg": {
+    "frames": 157,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.7,
+     -0.2,
+     -4.0
+    ],
+    "dl": [
+     -0.2,
+     0.2,
+     0.9
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "015",
+   "block": 7,
+   "f0": 2412,
+   "set": "leccion",
+   "seg": {
+    "frames": 343,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10
+   }
+  },
+  {
+   "id": "016",
+   "block": 7,
+   "f0": 2755,
+   "set": "leccion",
+   "seg": {
+    "frames": 343,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.2,
+    "dp": [
+     -2.95,
+     0.3,
+     -3.6
+    ],
+    "dl": [
+     -1.15,
+     -0.07,
+     0.5
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "017",
+   "block": 8,
+   "f0": 3098,
+   "set": "montreal",
+   "seg": {
+    "frames": 171,
+    "move": "truck",
+    "ease": "io",
+    "amt": 2
+   }
+  },
+  {
+   "id": "018",
+   "block": 8,
+   "f0": 3269,
+   "set": "zarossi",
+   "seg": {
+    "frames": 143,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "019",
+   "block": 8,
+   "f0": 3412,
+   "set": "montreal",
+   "seg": {
+    "frames": 142,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     8,
+     -0.1,
+     5.0
+    ],
+    "dl": [
+     -2,
+     -1.4,
+     0.1
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "020",
+   "block": 9,
+   "f0": 3554,
+   "set": "zarossi",
+   "seg": {
+    "frames": 147,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.4,
+     -0.4,
+     -3.6
+    ],
+    "dl": [
+     -0.2,
+     0.35,
+     1.8
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "021",
+   "block": 10,
+   "f0": 3701,
+   "set": "leccion",
+   "seg": {
+    "frames": 192,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     0.0,
+     -1.2,
+     -3.2
+    ],
+    "dl": [
+     1.2,
+     0.4,
+     0.6
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "022",
+   "block": 10,
+   "f0": 3893,
+   "set": "leccion",
+   "seg": {
+    "frames": 153,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10,
+    "dp": [
+     0.0,
+     -1.2,
+     -3.2
+    ],
+    "dl": [
+     1.2,
+     0.4,
+     0.6
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "023",
+   "block": 11,
+   "f0": 4046,
+   "set": "zarossi",
+   "seg": {
+    "frames": 119,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.15
+   }
+  },
+  {
+   "id": "024",
+   "block": 11,
+   "f0": 4165,
+   "set": "montreal",
+   "seg": {
+    "frames": 119,
+    "move": "truck",
+    "ease": "io",
+    "amt": 1.5,
+    "roll": 6,
+    "dp": [
+     8,
+     -0.1,
+     5.0
+    ],
+    "dl": [
+     -2,
+     -1.4,
+     0.1
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "025",
+   "block": 12,
+   "f0": 4284,
+   "set": "celda",
+   "seg": {
+    "frames": 253,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "026",
+   "block": 12,
+   "f0": 4537,
+   "set": "celda",
+   "seg": {
+    "frames": 210,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -1.5,
+     -0.2,
+     -3.8
+    ],
+    "dl": [
+     0.0,
+     0.3,
+     0.6
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "027",
+   "block": 13,
+   "f0": 4747,
+   "set": "oficina",
+   "seg": {
+    "frames": 280,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   },
+   "full": false
+  },
+  {
+   "id": "028",
+   "block": 13,
+   "f0": 5027,
+   "set": "oficina",
+   "seg": {
+    "frames": 279,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.4,
+     -0.4,
+     -3.6
+    ],
+    "dl": [
+     -0.2,
+     0.35,
+     1.8
+    ],
+    "fov": 38
+   },
+   "full": false
+  },
+  {
+   "id": "029",
+   "block": 14,
+   "f0": 5306,
+   "set": "leccion",
+   "seg": {
+    "frames": 317,
+    "move": "truck",
+    "ease": "io",
+    "amt": 0.8,
+    "dp": [
+     -2.95,
+     0.3,
+     -3.6
+    ],
+    "dl": [
+     -1.15,
+     -0.07,
+     0.5
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "030",
+   "block": 15,
+   "f0": 5623,
+   "set": "leccion",
+   "seg": {
+    "frames": 384,
+    "move": "zoom",
+    "ease": "io",
+    "amt": 0.2,
+    "dp": [
+     -2.95,
+     0.3,
+     -3.6
+    ],
+    "dl": [
+     -1.15,
+     -0.07,
+     0.5
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "031",
+   "block": 16,
+   "f0": 6007,
+   "set": "leccion_embudo",
+   "seg": {
+    "frames": 352,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "032",
+   "block": 16,
+   "f0": 6359,
+   "set": "leccion_embudo",
+   "seg": {
+    "frames": 351,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 12
+   }
+  },
+  {
+   "id": "033",
+   "block": 17,
+   "f0": 6710,
+   "set": "calle",
+   "seg": {
+    "frames": 138,
+    "move": "crane",
+    "ease": "io",
+    "amt": 1.2,
+    "dp": [
+     4.0,
+     -0.2,
+     -3
+    ],
+    "dl": [
+     -1,
+     -0.6,
+     -1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "034",
+   "block": 17,
+   "f0": 6848,
+   "set": "calle",
+   "seg": {
+    "frames": 138,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "035",
+   "block": 18,
+   "f0": 6986,
+   "set": "leccion",
+   "seg": {
+    "frames": 932,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "036",
+   "block": 19,
+   "f0": 7918,
+   "set": "calle",
+   "seg": {
+    "frames": 280,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "037",
+   "block": 20,
+   "f0": 8198,
+   "set": "calle",
+   "seg": {
+    "frames": 174,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.3,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "038",
+   "block": 20,
+   "f0": 8372,
+   "set": "calle",
+   "seg": {
+    "frames": 174,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.3
+   }
+  },
+  {
+   "id": "039",
+   "block": 20,
+   "f0": 8546,
+   "set": "calle",
+   "seg": {
+    "frames": 173,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -2.5,
+     4.2,
+     1
+    ],
+    "dl": [
+     4,
+     -0.7,
+     0.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "040",
+   "block": 21,
+   "f0": 8719,
+   "set": "leccion",
+   "seg": {
+    "frames": 463,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10
+   }
+  },
+  {
+   "id": "041",
+   "block": 22,
+   "f0": 9182,
+   "set": "calle",
+   "seg": {
+    "frames": 207,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.3,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "042",
+   "block": 23,
+   "f0": 9389,
+   "set": "calle",
+   "seg": {
+    "frames": 144,
+    "move": "truck",
+    "ease": "io",
+    "amt": 4,
+    "dp": [
+     -2.5,
+     4.2,
+     1
+    ],
+    "dl": [
+     4,
+     -0.7,
+     0.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "043",
+   "block": 23,
+   "f0": 9533,
+   "set": "calle",
+   "seg": {
+    "frames": 144,
+    "move": "truck",
+    "ease": "io",
+    "amt": 1.5,
+    "dp": [
+     4.0,
+     -0.2,
+     -3
+    ],
+    "dl": [
+     -1,
+     -0.6,
+     -1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "044",
+   "block": 23,
+   "f0": 9677,
+   "set": "calle",
+   "seg": {
+    "frames": 144,
+    "move": "truck",
+    "ease": "io",
+    "amt": 2,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "045",
+   "block": 24,
+   "f0": 9821,
+   "set": "calle",
+   "seg": {
+    "frames": 203,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     4.0,
+     -0.2,
+     -3
+    ],
+    "dl": [
+     -1,
+     -0.6,
+     -1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "046",
+   "block": 24,
+   "f0": 10024,
+   "set": "calle",
+   "seg": {
+    "frames": 202,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "047",
+   "block": 25,
+   "f0": 10226,
+   "set": "mansion",
+   "seg": {
+    "frames": 171,
+    "move": "crane",
+    "ease": "io",
+    "amt": -2.5
+   }
+  },
+  {
+   "id": "048",
+   "block": 25,
+   "f0": 10397,
+   "set": "mansion",
+   "seg": {
+    "frames": 141,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     10.5,
+     -0.3,
+     -15
+    ],
+    "dl": [
+     0,
+     -3.6,
+     10
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "049",
+   "block": 26,
+   "f0": 10538,
+   "set": "oficina",
+   "seg": {
+    "frames": 116,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -0.4,
+     -0.7,
+     -4.0
+    ],
+    "dl": [
+     1.0,
+     -0.3,
+     2.8
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "050",
+   "block": 26,
+   "f0": 10654,
+   "set": "oficina",
+   "seg": {
+    "frames": 116,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.4,
+     -0.4,
+     -3.6
+    ],
+    "dl": [
+     -0.2,
+     0.35,
+     1.8
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "051",
+   "block": 26,
+   "f0": 10770,
+   "set": "oficina",
+   "seg": {
+    "frames": 116,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "052",
+   "block": 27,
+   "f0": 10886,
+   "set": "hanover",
+   "seg": {
+    "frames": 82,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "053",
+   "block": 27,
+   "f0": 10968,
+   "set": "hanover",
+   "seg": {
+    "frames": 82,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.4,
+     -0.4,
+     -3.6
+    ],
+    "dl": [
+     -0.2,
+     0.35,
+     1.8
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "054",
+   "block": 28,
+   "f0": 11050,
+   "set": "mansion",
+   "seg": {
+    "frames": 444,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.2
+   }
+  },
+  {
+   "id": "055",
+   "block": 29,
+   "f0": 11494,
+   "set": "juzgado",
+   "seg": {
+    "frames": 149,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "056",
+   "block": 29,
+   "f0": 11643,
+   "set": "juzgado",
+   "seg": {
+    "frames": 150,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "roll": 6,
+    "dp": [
+     2.0,
+     -1.2,
+     -4.8
+    ],
+    "dl": [
+     3.6,
+     0.0,
+     1.1
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "057",
+   "block": 29,
+   "f0": 11793,
+   "set": "juzgado",
+   "seg": {
+    "frames": 149,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.6,
+     -1.3,
+     -2.4
+    ],
+    "dl": [
+     -2,
+     -0.1,
+     3.4
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "058",
+   "block": 30,
+   "f0": 11942,
+   "set": "calle",
+   "seg": {
+    "frames": 264,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "059",
+   "block": 30,
+   "f0": 12206,
+   "set": "calle",
+   "seg": {
+    "frames": 264,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     3.1,
+     -0.1,
+     -5.2
+    ],
+    "dl": [
+     -2.7,
+     -0.45,
+     -0.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "060",
+   "block": 31,
+   "f0": 12470,
+   "set": "redaccion",
+   "seg": {
+    "frames": 260,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15
+   }
+  },
+  {
+   "id": "061",
+   "block": 32,
+   "f0": 12730,
+   "set": "redaccion",
+   "seg": {
+    "frames": 223,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10,
+    "dp": [
+     3.2,
+     -0.4,
+     -6.2
+    ],
+    "dl": [
+     3.1,
+     -0.1,
+     -0.8
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "062",
+   "block": 33,
+   "f0": 12953,
+   "set": "redaccion",
+   "seg": {
+    "frames": 357,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     3.2,
+     -0.4,
+     -6.2
+    ],
+    "dl": [
+     3.1,
+     -0.1,
+     -0.8
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "063",
+   "block": 34,
+   "f0": 13310,
+   "set": "leccion_servilleta",
+   "seg": {
+    "frames": 270,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "064",
+   "block": 34,
+   "f0": 13580,
+   "set": "redaccion",
+   "seg": {
+    "frames": 189,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     3.2,
+     -0.4,
+     -6.2
+    ],
+    "dl": [
+     3.1,
+     -0.1,
+     -0.8
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "065",
+   "block": 34,
+   "f0": 13769,
+   "set": "calle",
+   "seg": {
+    "frames": 216,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "066",
+   "block": 35,
+   "f0": 13985,
+   "set": "calle_noche",
+   "seg": {
+    "frames": 218,
+    "move": "truck",
+    "ease": "io",
+    "amt": 1.5,
+    "roll": 8,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "067",
+   "block": 36,
+   "f0": 14203,
+   "set": "calle_noche",
+   "seg": {
+    "frames": 183,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     4.0,
+     -0.2,
+     -3
+    ],
+    "dl": [
+     -1,
+     -0.6,
+     -1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "068",
+   "block": 37,
+   "f0": 14386,
+   "set": "calle_noche",
+   "seg": {
+    "frames": 111,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 8,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "069",
+   "block": 37,
+   "f0": 14497,
+   "set": "calle_noche",
+   "seg": {
+    "frames": 112,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.08
+   }
+  },
+  {
+   "id": "070",
+   "block": 38,
+   "f0": 14609,
+   "set": "leccion_puerta",
+   "seg": {
+    "frames": 252,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15
+   }
+  },
+  {
+   "id": "071",
+   "block": 38,
+   "f0": 14861,
+   "set": "leccion_puerta",
+   "seg": {
+    "frames": 252,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10
+   }
+  },
+  {
+   "id": "072",
+   "block": 39,
+   "f0": 15113,
+   "set": "redaccion",
+   "seg": {
+    "frames": 245,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     0.0,
+     -0.5,
+     -2.8
+    ],
+    "dl": [
+     -1.8,
+     0.0,
+     3.1
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "073",
+   "block": 40,
+   "f0": 15358,
+   "set": "calle_noche",
+   "seg": {
+    "frames": 211,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -2.5,
+     4.2,
+     1
+    ],
+    "dl": [
+     4,
+     -0.7,
+     0.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "074",
+   "block": 40,
+   "f0": 15569,
+   "set": "calle_noche",
+   "seg": {
+    "frames": 211,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "075",
+   "block": 41,
+   "f0": 15780,
+   "set": "celda",
+   "seg": {
+    "frames": 226,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15
+   }
+  },
+  {
+   "id": "076",
+   "block": 42,
+   "f0": 16006,
+   "set": "hospital",
+   "seg": {
+    "frames": 166,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "077",
+   "block": 42,
+   "f0": 16172,
+   "set": "hospital",
+   "seg": {
+    "frames": 138,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.08,
+    "dp": [
+     0.3,
+     -0.3,
+     -2.6
+    ],
+    "dl": [
+     1.6,
+     0.4,
+     1.1
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "078",
+   "block": 43,
+   "f0": 16310,
+   "set": "calle",
+   "seg": {
+    "frames": 353,
+    "move": "crane",
+    "ease": "lin",
+    "amt": 4,
+    "dp": [
+     -2.5,
+     4.2,
+     1
+    ],
+    "dl": [
+     4,
+     -0.7,
+     0.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "079",
+   "block": 44,
+   "f0": 16663,
+   "set": "calle_movil",
+   "seg": {
+    "frames": 207,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "080",
+   "block": 44,
+   "f0": 16870,
+   "set": "calle_movil",
+   "seg": {
+    "frames": 206,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     10.5,
+     -0.2,
+     -3.5
+    ],
+    "dl": [
+     7,
+     -0.7,
+     0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "081",
+   "block": 45,
+   "f0": 17076,
+   "set": "calle_movil",
+   "seg": {
+    "frames": 185,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     3.1,
+     -0.1,
+     -5.2
+    ],
+    "dl": [
+     -2.7,
+     -0.45,
+     -0.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "082",
+   "block": 46,
+   "f0": 17261,
+   "set": "leccion",
+   "seg": {
+    "frames": 686,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.08
+   }
+  },
+  {
+   "id": "083",
+   "block": 47,
+   "f0": 17947,
+   "set": "oficina",
+   "seg": {
+    "frames": 118,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -0.4,
+     -0.7,
+     -4.0
+    ],
+    "dl": [
+     1.0,
+     -0.3,
+     2.8
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "084",
+   "block": 47,
+   "f0": 18065,
+   "set": "calle",
+   "seg": {
+    "frames": 117,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     3.1,
+     -0.1,
+     -5.2
+    ],
+    "dl": [
+     -2.7,
+     -0.45,
+     -0.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "085",
+   "block": 48,
+   "f0": 18182,
+   "set": "escenario",
+   "seg": {
+    "frames": 348,
+    "move": "truck",
+    "ease": "io",
+    "amt": 1.5,
+    "dp": [
+     -6,
+     -2.2,
+     -6.5
+    ],
+    "dl": [
+     0,
+     -0.6,
+     1
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "086",
+   "block": 49,
+   "f0": 18530,
+   "set": "escenario",
+   "seg": {
+    "frames": 240,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15
+   }
+  },
+  {
+   "id": "087",
+   "block": 50,
+   "f0": 18770,
+   "set": "escenario",
+   "seg": {
+    "frames": 107,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1,
+    "dp": [
+     0,
+     0.4,
+     -9.5
+    ],
+    "dl": [
+     0,
+     1.6,
+     -1
+    ],
+    "fov": 40
+   }
+  }
+ ],
+ "cards": [
+  {
+   "block": 0,
+   "f0": 108,
+   "frames": 60,
+   "kind": "place",
+   "text": "BOSTON, 1920"
+  },
+  {
+   "block": 1,
+   "f0": 413,
+   "frames": 84,
+   "kind": "big",
+   "text": "50 % EN 45 DÍAS"
+  },
+  {
+   "block": 3,
+   "f0": 1020,
+   "frames": 6,
+   "kind": "black",
+   "text": ""
+  },
+  {
+   "block": 4,
+   "f0": 1310,
+   "frames": 7,
+   "kind": "flash",
+   "text": ""
+  },
+  {
+   "block": 4,
+   "f0": 1454,
+   "frames": 60,
+   "kind": "place",
+   "text": "NOV. 1903"
+  },
+  {
+   "block": 5,
+   "f0": 1697,
+   "frames": 2,
+   "kind": "flash",
+   "text": ""
+  },
+  {
+   "block": 5,
+   "f0": 1745,
+   "frames": 144,
+   "kind": "quote",
+   "text": "«Llegué con 2,50 $ en efectivo y un millón en esperanzas»"
+  },
+  {
+   "block": 7,
+   "f0": 2412,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 1"
+  },
+  {
+   "block": 7,
+   "f0": 2450,
+   "frames": 288,
+   "kind": "lesson1",
+   "text": ""
+  },
+  {
+   "block": 8,
+   "f0": 3134,
+   "frames": 60,
+   "kind": "place",
+   "text": "MONTREAL, 1907"
+  },
+  {
+   "block": 10,
+   "f0": 3701,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 2"
+  },
+  {
+   "block": 13,
+   "f0": 4759,
+   "frames": 60,
+   "kind": "place",
+   "text": "BOSTON, 1919"
+  },
+  {
+   "block": 15,
+   "f0": 5767,
+   "frames": 72,
+   "kind": "big",
+   "text": "+400 %"
+  },
+  {
+   "block": 16,
+   "f0": 6007,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 3"
+  },
+  {
+   "block": 17,
+   "f0": 6806,
+   "frames": 96,
+   "kind": "compare",
+   "text": "50 % / 45 DÍAS|5 % / AÑO"
+  },
+  {
+   "block": 18,
+   "f0": 6986,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 4"
+  },
+  {
+   "block": 18,
+   "f0": 7025,
+   "frames": 720,
+   "kind": "calc",
+   "text": "50 % / 45 DÍAS|+2.500 % AL AÑO"
+  },
+  {
+   "block": 19,
+   "f0": 7990,
+   "frames": 96,
+   "kind": "big",
+   "text": "100 $ → 150 $"
+  },
+  {
+   "block": 20,
+   "f0": 8246,
+   "frames": 360,
+   "kind": "months",
+   "text": "FEB · 5.000 $|MAR · 25.000 $|MAY · +400.000 $"
+  },
+  {
+   "block": 21,
+   "f0": 8719,
+   "frames": 408,
+   "kind": "tube",
+   "text": ""
+  },
+  {
+   "block": 22,
+   "f0": 9182,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 5"
+  },
+  {
+   "block": 22,
+   "f0": 9221,
+   "frames": 144,
+   "kind": "billboard",
+   "text": ""
+  },
+  {
+   "block": 23,
+   "f0": 9629,
+   "frames": 96,
+   "kind": "big",
+   "text": "10 ¢ POR CADA $"
+  },
+  {
+   "block": 26,
+   "f0": 10538,
+   "frames": 2,
+   "kind": "flash",
+   "text": ""
+  },
+  {
+   "block": 28,
+   "f0": 11050,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 6"
+  },
+  {
+   "block": 28,
+   "f0": 11088,
+   "frames": 336,
+   "kind": "cardboard",
+   "text": ""
+  },
+  {
+   "block": 30,
+   "f0": 12134,
+   "frames": 96,
+   "kind": "big",
+   "text": "Y LE TRAE MÁS CLIENTES"
+  },
+  {
+   "block": 33,
+   "f0": 12977,
+   "frames": 288,
+   "kind": "compare",
+   "text": "160.000.000|27.000"
+  },
+  {
+   "block": 34,
+   "f0": 13310,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 7"
+  },
+  {
+   "block": 38,
+   "f0": 14609,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "LECCIÓN 8"
+  },
+  {
+   "block": 39,
+   "f0": 15233,
+   "frames": 72,
+   "kind": "place",
+   "text": "2 DE AGOSTO"
+  },
+  {
+   "block": 40,
+   "f0": 15406,
+   "frames": 72,
+   "kind": "place",
+   "text": "12 AGOSTO 1920"
+  },
+  {
+   "block": 40,
+   "f0": 15550,
+   "frames": 96,
+   "kind": "big",
+   "text": "−20.000.000 $"
+  },
+  {
+   "block": 41,
+   "f0": 15852,
+   "frames": 72,
+   "kind": "place",
+   "text": "1934"
+  },
+  {
+   "block": 42,
+   "f0": 16150,
+   "frames": 72,
+   "kind": "big",
+   "text": "75 $"
+  },
+  {
+   "block": 43,
+   "f0": 16430,
+   "frames": 120,
+   "kind": "big",
+   "text": "MADOFF 2008 · 65.000 M$"
+  },
+  {
+   "block": 44,
+   "f0": 16783,
+   "frames": 72,
+   "kind": "big",
+   "text": "1 % DIARIO"
+  },
+  {
+   "block": 44,
+   "f0": 16879,
+   "frames": 72,
+   "kind": "big",
+   "text": "«GESTOR» DE INSTAGRAM"
+  },
+  {
+   "block": 44,
+   "f0": 16975,
+   "frames": 72,
+   "kind": "big",
+   "text": "GANA RECLUTANDO"
+  },
+  {
+   "block": 46,
+   "f0": 17261,
+   "frames": 38,
+   "kind": "lesson",
+   "text": "TEST"
+  },
+  {
+   "block": 46,
+   "f0": 17299,
+   "frames": 624,
+   "kind": "test",
+   "text": "¿Lo pasas a un año?|¿De dónde sale el dinero?|¿Está registrado? (CNMV)|Sacar dinero no prueba nada"
+  },
+  {
+   "block": 47,
+   "f0": 18043,
+   "frames": 48,
+   "kind": "big",
+   "text": "¿Y?"
+  },
+  {
+   "block": 50,
+   "f0": 18770,
+   "frames": 96,
+   "kind": "kicker",
+   "text": "Si no sabes de dónde sale el dinero, el dinero eres tú."
+  }
+ ]
+}

@@ -436,10 +436,22 @@ const solo = (k: string, o: Outfit, okey: string, dx: number, dz: number, fo: Pa
   out.places.push(person(cam, { i: 98, o, okey }, x, D0, z, { side: false, mirror: false }, { mode: "stand", blink: lidAt(t, 98), ...fo }, {}));
   blob(out, x, D0, z);
 };
+const group = (k: string, L: [Outfit, string, number, number, Partial<FrontOpts>][]) => (cam: CamInfo, t: number, out: Stage) => {
+  const [ox, oz] = ORIGIN[k];
+  L.forEach(([o, okey, dx, dz, fo], i) => { const x = ox + dx, z = oz + dz;
+    out.places.push(person(cam, { i: 90 + i, o, okey }, x, D0, z, { side: false, mirror: false }, { mode: "stand", blink: lidAt(t, 90 + i), ...fo }, {})); blob(out, x, D0, z); });
+};
 const LF_CAST: Record<string, (cam: CamInfo, t: number, out: Stage) => void> = { calle: (c, t, o) => queue20(c, t, o), oficina: officeCast, none: () => {},
   puerto: solo("puerto", PONZI_YOUNG, "ponziY", -6, -6, { expr: "smile", prop: "suitcase", look: 1 }),
   cocina: solo("cocina", PONZI_COOK, "ponziC", -0.8, -0.6, { expr: "nervous", prop: "plate" }),
   hanover: solo("oficina", BANKER, "banker", -0.4, 0.6, { expr: "stern" }),
+  zarossi: solo("oficina", ZAROSSI, "zarossi", -0.4, 0.6, { expr: "grin" }),
+  celda: solo("celda", PONZI_COOK, "ponziC", -0.6, -1.2, { expr: "stern", look: -1 }),
+  hospital: solo("hospital", PONZI_OLD, "ponziO", 1.6, -0.4, { expr: "neutral", look: -1 }),
+  mansion: solo("mansion", PONZI, "ponzi", 0, 4, { expr: "grin", prop: "cane" }),
+  juzgado: group("juzgado", [[PONZI, "ponzi", -2.0, 0.9, { expr: "grin", prop: "cane" }], [DEALER, "dealer", 3.6, -1.4, { expr: "stern" }]]),
+  redaccion: group("redaccion", [[BARRON, "barron", 3.5, -2.3, { expr: "stern" }], [MCMASTERS, "mcm", -1.4, 1.6, { prop: "notebook" }]]),
+  montreal: group("montreal", [[ZAROSSI, "zarossi", 1.8, 6.6, { expr: "grin" }], [AGENT, "agent", -2, 5.8, { prop: "suitcase" }], [NEIGHBOUR, "neigh", 4.5, 6.2, {}]]),
   galeria: (cam, t, out) => { // character lineup for review (mansion lawn)
     const L: [Outfit, string, Partial<FrontOpts>][] = [[PONZI_OLD, "ponziO", { expr: "relief" }], [ZAROSSI, "zarossi", { expr: "grin" }], [BARRON, "barron", { expr: "stern" }],
       [MCMASTERS, "mcm", { prop: "notebook" }], [AGENT, "agent", { prop: "suitcase" }], [BANKER, "banker", {}], [BAKER, "baker", { expr: "smile" }], [NEIGHBOUR, "neigh", {}], [DEALER, "dealer", {}]];

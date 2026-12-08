@@ -2,9 +2,9 @@
 // story physics (column position, march phase, deck bounce, collapse) and the camera grammar measured in the
 // reference study: continuous slow push-ins; symmetric ease-in-out moves ~23 f (10 in / 10 out), peak ~15 px/f at 720p;
 // big reframes are cuts; impacts are 7-frame kicks that flip sign every frame; no hand-held float.
-import { LF } from "./lf01";
+import { LF, SEG, SEG_STORY_FRAMES, segCam, segFocus } from "./lf01";
 export const FPS = 30;
-export const TOTAL = 2205; // 2025 = end of the bridge film; 2025-2205 = Boston test shot (LF01 Ponzi)
+export const TOTAL = 2025 + SEG_STORY_FRAMES; // 2025 = end of the bridge film; 2025-2205 = Boston test shot (LF01 Ponzi)
 export const D0 = 6.0; // bank top + deck height (m)
 export const HALF = 27; // towers at z = +-27, span 54 m
 export const FILES = [-1.65, -0.55, 0.55, 1.65];
@@ -263,7 +263,7 @@ const CAMS: Record<number, Key[]> = {
 };
 CAMS[10] = CAMS[9];
 // shot 16 (Boston, street at z = -200): 3/4 from the roadway onto Ponzi at his door, the queue receding to the right
-CAMS[16] = [{ f: 2025, s: (f) => dolly(LF.pos, LF.look, pushK(f, 2025, 0.002), { fov: LF.fov }) }];
+CAMS[16] = [{ f: 2025, s: SEG ? segCam : (f) => dolly(LF.pos, LF.look, pushK(f, 2025, 0.002), { fov: LF.fov }) }];
 
 // impact kicks (reference v14): the image offset flips sign every frame (~3 px at 720p per unit), decays to 0 in
 // 7 f, roll +-0.23 deg per unit; they start on the first frame at/after the event. No hand-held float.
@@ -322,7 +322,7 @@ export const DOF: Dof[] = [
   { f: 1735, cInf: 8 }, // bank, dazed soldiers behind a foreground cart, focus = look
   { f: 1770, cInf: 12, focus: () => [3.35, D0 + 1.6, -31.55] }, // officer MS at the sign (his eyes), bush in front
   { f: 1863, cInf: 0 }, // tourists (busy crowd beat, kept sharp), crane out
-  { f: 2025, cInf: LF.cInf, focus: () => LF.focus }, // LF01 set preview: focus + blur from the preset
+  { f: 2025, cInf: LF.cInf, focus: () => segFocus() }, // LF01 set preview: focus + blur from the preset
 ];
 export const dofAt = (f: number) => {
   let i = 0; while (i + 1 < DOF.length && f >= DOF[i + 1].f) i++;
