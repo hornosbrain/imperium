@@ -60,8 +60,8 @@ if mus:
     inp += ["-stream_loop", "-1", "-i", mus]
     m = len(sfx) + 1
     # music bed ~−26 dB under voice, ducked further while Gabo talks, fade out on the tail
-    fl.append(f"[{m}:a]aresample=48000,aformat=channel_layouts=stereo,volume=-20dB,atrim=0:{dur},afade=t=out:st={dur-5}:d=5[mu]")
-    fl.append("[mu][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[mud]")
+    fl.append(f"[{m}:a]aresample=48000,aformat=channel_layouts=stereo,volume=-10dB,atrim=0:{dur},afade=t=out:st={dur-5}:d=5[mu]")
+    fl.append("[mu][vk]sidechaincompress=threshold=0.05:ratio=4:attack=20:release=400[mud]")
     fl.append("[v][sfx][mud]amix=inputs=3:normalize=0,apad,loudnorm=I=-14:TP=-1.5:LRA=11[out]")
 else:
     fl.append("[vk]anullsink;[v][sfx]amix=inputs=2:normalize=0,apad,loudnorm=I=-14:TP=-1.5:LRA=11[out]")
