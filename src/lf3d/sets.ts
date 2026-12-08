@@ -3,7 +3,8 @@
 import * as THREE from "three";
 import { Batch, boxGeo, quad, V, lam } from "./build";
 import { ctex, planksHD, facadeHD, cobbleHD } from "./paint";
-import { ORIGIN, OFFICE_FULL } from "./lf01";
+import { ORIGIN, OFFICE_FULL, SET, LF } from "./lf01";
+const HAN = SET === "hanover"; // set I: the same room dressed as Hanover Trust (no money, other sign)
 
 const D0 = 6.0;
 const INK = "#221f2e";
@@ -49,10 +50,11 @@ const tex = {
     g.fillStyle = "#f4efe2"; g.font = "bold 44px Georgia, serif"; g.textAlign = "center"; g.fillText("JULIO", 128, 56);
     g.fillStyle = INK; g.font = "bold 120px Georgia, serif"; g.fillText("1920", 128, 220);
   }),
-  sign: () => ctex("officeSign", 1024, 160, (g) => {
-    g.fillStyle = "#24331f"; g.fillRect(0, 0, 1024, 160); g.strokeStyle = INK; g.lineWidth = 10; g.strokeRect(5, 5, 1014, 150);
+  sign: () => ctex(HAN ? "hanoverSign" : "officeSign", 1024, 160, (g) => {
+    const T = HAN ? "HANOVER TRUST CO." : "SECURITIES EXCHANGE CO.";
+    g.fillStyle = HAN ? "#2a2f4a" : "#24331f"; g.fillRect(0, 0, 1024, 160); g.strokeStyle = INK; g.lineWidth = 10; g.strokeRect(5, 5, 1014, 150);
     g.font = "bold 64px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle";
-    g.lineWidth = 8; g.strokeText("SECURITIES EXCHANGE CO.", 512, 82); g.fillStyle = "#efe3c8"; g.fillText("SECURITIES EXCHANGE CO.", 512, 82);
+    g.lineWidth = 8; g.strokeText(T, 512, 82); g.fillStyle = "#efe3c8"; g.fillText(T, 512, 82);
   }),
   bill: () => ctex("goldBill", 256, 128, (g) => {
     g.fillStyle = GOLD; g.fillRect(0, 0, 256, 128);
@@ -89,7 +91,7 @@ const bills = (b: Batch, o: [number, number], x: number, y: number, z: number, n
 
 /** set B: Ponzi's office. Room x -5..5, z -4..4 around ORIGIN.oficina; open to +z (the lens) and to the sky */
 export const buildOffice = (root: THREE.Object3D) => {
-  const [ox, oz] = ORIGIN.oficina, shell = new Batch(), props = new Batch(), full = OFFICE_FULL;
+  const [ox, oz] = ORIGIN.oficina, shell = new Batch(), props = new Batch(), full = OFFICE_FULL && !HAN;
   let b = shell; // walls/floor/ceiling: no shadows (the sun reaches in through the open set); props cast
   const P = (x: number, y: number, z: number) => V(ox + x, D0 + y, oz + z);
   const box = (x0: number, y0: number, z0: number, x1: number, y1: number, z1: number, m: THREE.Material) => b.add(boxGeo(P(x0, y0, z0), P(x1, y1, z1)), m);
@@ -107,7 +109,7 @@ export const buildOffice = (root: THREE.Object3D) => {
   b.add(quad(P(-1.9, 1.3, -3.94), P(1.9, 1.3, -3.94), P(1.9, 3.15, -3.94), P(-1.9, 3.15, -3.94)), lam("winStreet", () => ({ map: tex.street() })));
   for (const [x0, x1, y0, y1] of [[-2.05, 2.05, 1.18, 1.3], [-2.05, 2.05, 3.15, 3.27], [-2.05, -1.9, 1.18, 3.27], [1.9, 2.05, 1.18, 3.27], [-0.04, 0.04, 1.3, 3.15]])
     box(x0, y0, -3.95, x1, y1, -3.85, M.wood());
-  b.add(quad(P(-1.6, 3.4, -3.94), P(1.6, 3.4, -3.94), P(1.6, 3.9, -3.94), P(-1.6, 3.9, -3.94)), lam("officeSign", () => ({ map: tex.sign() })));
+  b.add(quad(P(-1.6, 3.4, -3.94), P(1.6, 3.4, -3.94), P(1.6, 3.9, -3.94), P(-1.6, 3.9, -3.94)), lam(HAN ? "hanoverSign" : "officeSign", () => ({ map: tex.sign() })));
   b.add(quad(P(-4.0, 2.2, -3.94), P(-3.2, 2.2, -3.94), P(-3.2, 3.0, -3.94), P(-4.0, 3.0, -3.94)), lam("officeClock", () => ({ map: tex.clock(), alphaTest: 0.5 })));
   b.add(quad(P(3.2, 1.8, -3.94), P(3.8, 1.8, -3.94), P(3.8, 2.55, -3.94), P(3.2, 2.55, -3.94)), lam("calendar1920", () => ({ map: tex.calendar() })));
   b = props;
@@ -189,8 +191,37 @@ export const buildLessons = (root: THREE.Object3D) => {
   props.add(quad(P(-2.3, 0.925, 1.3), P(2.3, 0.925, 1.3), P(2.3, 0.925, -1.3), P(-2.3, 0.925, -1.3), 3, 2), lam("felt", () => ({ map: ltex.felt() })));
   for (const [x, z] of [[-2.2, -1.2], [2.2, -1.2], [-2.2, 1.2], [2.2, 1.2]]) box(props, x - 0.09, 0, z - 0.09, x + 0.09, 0.82, z + 0.09, M.wood());
   // lamp over the table (emissive shade underside)
+  if (!(SET === "leccion_embudo")) { // the funnel shot looks down from above: no lamp in the way
   props.add(new THREE.CylinderGeometry(0.02, 0.02, 1.4, 6).translate(ox, D0 + 3.85, oz), M.iron());
-  props.add(new THREE.ConeGeometry(0.55, 0.4, 20, 1, true).translate(ox, D0 + 2.95, oz), lam("lampShade", () => ({ color: "#2f6a43", side: THREE.DoubleSide })));
+  props.add(new THREE.ConeGeometry(0.55, 0.4, 20, 1, true).translate(ox, D0 + 2.95, oz), lam("lampShade", () => ({ color: "#2f6a43", side: THREE.DoubleSide }))); }
+  const VAR = SET.startsWith("leccion") ? LF.variant ?? "mapa" : "mapa";
+  if (VAR === "embudo") { // lesson 3: huge funnel, tiny spout, coupons jammed in the neck
+    props.add(new THREE.CylinderGeometry(0.95, 0.06, 1.3, 32, 1, true).translate(ox, D0 + 1.85, oz), lam("funnel", () => ({ color: "#9aa3ad", side: THREE.DoubleSide })));
+    props.add(new THREE.CylinderGeometry(0.06, 0.06, 0.25, 12, 1, true).translate(ox, D0 + 1.08, oz), lam("funnel", () => ({ color: "#9aa3ad", side: THREE.DoubleSide })));
+    box(props, -0.5, 0.93, -0.4, 0.5, 0.98, 0.4, M.wood()); // stand
+    const cp = lam("coupon", () => ({ map: ltex.label("CUPÓN") }));
+    for (let i = 0; i < 60; i++) { const a = i * 2.4, rr = 0.08 + (i % 8) * 0.09, y = 1.3 + rr * 1.35 + (i % 3) * 0.05; // jammed along the inner wall
+      props.add(new THREE.PlaneGeometry(0.34, 0.1).rotateX(-1.1 + (i % 5) * 0.3).rotateY(a).translate(ox + Math.cos(a) * rr * 0.8, D0 + y, oz + Math.sin(a) * rr * 0.8), cp); }
+    props.add(new THREE.PlaneGeometry(0.34, 0.1).rotateX(-1.4).translate(ox + 0.02, D0 + 0.99, oz + 0.05), cp); // the one that made it through
+  } else if (VAR === "servilleta") { // lesson 7: bar napkin with Barron's three-line sum
+    const nap = ctex("napkinBarron", 512, 512, (g) => {
+      g.fillStyle = "#fbf8f0"; g.fillRect(0, 0, 512, 512); g.strokeStyle = "#e3ddcc"; g.lineWidth = 6; g.strokeRect(20, 20, 472, 472);
+      g.fillStyle = "#3a3a44"; g.font = "italic 40px Georgia, serif";
+      g.fillText("necesita:  160.000.000", 60, 150); g.fillText("existen:          27.000", 60, 250);
+      g.strokeStyle = "#3a3a44"; g.lineWidth = 4; g.beginPath(); g.moveTo(46, 285); g.lineTo(466, 285); g.stroke();
+      g.font = "bold italic 58px Georgia, serif"; g.fillStyle = "#b0302a"; g.fillText("NO CABE", 120, 380);
+    });
+    props.add(quad(P(0.45, 0.935, 0.75), P(1.55, 0.935, 0.75), P(1.55, 0.935, -0.35), P(0.45, 0.935, -0.35)), lam("napkinBarron", () => ({ map: nap })));
+    props.add(new THREE.CylinderGeometry(0.012, 0.012, 0.42, 6).rotateZ(1.45).rotateY(0.5).translate(ox + 1.75, D0 + 0.95, oz + 0.5), lam("pencil", () => ({ color: "#e2b23c" })));
+  } else if (VAR === "puerta") { // lesson 8: a narrow bank door on the table, everyone trying to get through at once
+    box(props, -0.9, 0.93, -0.6, 0.9, 2.3, -0.4, lam("bankStone", () => ({ color: "#d8cdb8" })));
+    box(props, -0.12, 0.93, -0.41, 0.12, 1.5, -0.38, lam("bankDoorHole", () => ({ color: "#1a1820" })));
+    props.add(quad(P(-0.7, 2.0, -0.39), P(0.7, 2.0, -0.39), P(0.7, 2.22, -0.39), P(-0.7, 2.22, -0.39)), lam("lblBANCO", () => ({ map: ltex.label("BANCO") })));
+    const pts = [[0, 0], [0.32, 0], [0.32, 0.08], [0.22, 0.14], [0.14, 0.5], [0.22, 0.56], [0.12, 0.62], [0.16, 0.74], [0.12, 0.86], [0, 0.88]].map(([x, y]) => new THREE.Vector2(x, y));
+    const pawn = new THREE.LatheGeometry(pts, 20).scale(0.22, 0.22, 0.22), pm = lam("pawnLight", () => ({ color: "#e9e4d8" }));
+    for (let i = 0; i < 40; i++) { const r = 0.12 + Math.sqrt(i) * 0.09, a = Math.PI * (0.08 + 0.84 * ((i * 0.618) % 1));
+      props.add(pawn.clone().translate(ox + Math.cos(a) * r, D0 + 0.935, oz - 0.38 + Math.sin(a) * r), pm); }
+  } else {
   // prop 1: map Italy - US (lesson 3 / coupon), on the left half of the table
   props.add(quad(P(-2.15, 0.935, 1.1), P(-0.15, 0.935, 1.1), P(-0.15, 0.935, -1.1), P(-2.15, 0.935, -1.1)), lam("mapItalyUS", () => ({ map: ltex.map() })));
   // prop 2: balance (lesson 2), on the right half: RENTABILIDAD vs RIESGO
@@ -205,6 +236,7 @@ export const buildLessons = (root: THREE.Object3D) => {
     props.add(quad(P(lx - 0.28, by + 0.2, 0.25), P(lx + 0.28, by + 0.2, 0.25), P(lx + 0.28, by + 0.34, 0.25), P(lx - 0.28, by + 0.34, 0.25)), lam("lbl" + t, () => ({ map: ltex.label(t) })));
   }
   bills(props, [ox, oz], bx - 0.7, by + 0.53, 0, 4, 23, 0.12); // money on the RENTABILIDAD pan
+  }
   shell.build(root, false);
   props.build(root);
 };

@@ -412,7 +412,9 @@ const queue20 = (cam: CamInfo, t: number, out: Stage) => {
     const expr: Expr = (["smile", "grin", "neutral", "smile_closed", "grin"] as Expr[])[i % 5];
     const view = viewOf(cam, x, z, -1, 0);
     const blink = lidAt(t, 300 + i);
-    out.places.push(person(cam, who, x, WALK_Y, z, view, { mode: "stand", expr, blink, look: i % 4 === 2 ? -1 : 0 }, { mode: "stand", expr, blink, stride: view.fs }));
+    if (LF.variant === "movil") // today's queue: everyone faces us, eyes on a phone
+      out.places.push(person(cam, who, x, WALK_Y, z, { side: false, mirror: false }, { mode: "stand", expr: i % 3 ? "grin" : "neutral", blink, look: 0, prop: "phone" }, {}));
+    else out.places.push(person(cam, who, x, WALK_Y, z, view, { mode: "stand", expr, blink, look: i % 4 === 2 ? -1 : 0 }, { mode: "stand", expr, blink, stride: view.fs }));
     blob(out, x, WALK_Y, z);
   }
   for (let i = 0; i < 6; i++) { // far sidewalk, standing and looking at the queue
@@ -437,6 +439,7 @@ const solo = (k: string, o: Outfit, okey: string, dx: number, dz: number, fo: Pa
 const LF_CAST: Record<string, (cam: CamInfo, t: number, out: Stage) => void> = { calle: (c, t, o) => queue20(c, t, o), oficina: officeCast, none: () => {},
   puerto: solo("puerto", PONZI_YOUNG, "ponziY", -6, -6, { expr: "smile", prop: "suitcase", look: 1 }),
   cocina: solo("cocina", PONZI_COOK, "ponziC", -0.8, -0.6, { expr: "nervous", prop: "plate" }),
+  hanover: solo("oficina", BANKER, "banker", -0.4, 0.6, { expr: "stern" }),
   galeria: (cam, t, out) => { // character lineup for review (mansion lawn)
     const L: [Outfit, string, Partial<FrontOpts>][] = [[PONZI_OLD, "ponziO", { expr: "relief" }], [ZAROSSI, "zarossi", { expr: "grin" }], [BARRON, "barron", { expr: "stern" }],
       [MCMASTERS, "mcm", { prop: "notebook" }], [AGENT, "agent", { prop: "suitcase" }], [BANKER, "banker", {}], [BAKER, "baker", { expr: "smile" }], [NEIGHBOUR, "neigh", {}], [DEALER, "dealer", {}]];

@@ -1,12 +1,15 @@
 // LF01 Ponzi: test views of each set, chosen with the Remotion inputProp `set` (stills: SET=oficina node tools/lf3d-stills.mjs …).
 // Shot 16 of the timeline renders whichever preset is picked; the real LF01 timeline comes later from the storyboard.
 import { getInputProps } from "remotion";
+import type { LightPreset } from "./lights";
 
 type V3 = [number, number, number];
 const D0 = 6.0; // same ground height as story.ts (not imported: story.ts imports this file)
 
 export type Preset = { pos: V3; look: V3; fov: number; focus: V3; cInf: number; light: "day" | "golden"; cast: string; sunAz?: number; sunEl?: number;
-  fog?: { col: string; top: string; near: number; far: number } };
+  fog?: { col: string; top: string; near: number; far: number }; lightOv?: Partial<LightPreset>; variant?: string };
+/** moonlit night (street panic): cold blue lit side, deep shade, lamps glow */
+const NIGHT: Partial<LightPreset> = { lit: [0.55, 0.65, 1.0], shade: [0.1, 0.11, 0.22], lift: [0.03, 0.04, 0.1], charTint: [0.7, 0.78, 1.0], charShade: 0.8, sunCol: "#9fb4ff", sunI: 1.2 };
 
 /** set origins in the world (x, z); every set is built around its own origin, far from the bridge town */
 export const ORIGIN: Record<string, [number, number]> = {
@@ -35,6 +38,13 @@ export const PRESETS: Record<string, Preset> = {
   mansion: { pos: O("mansion", -12, 1.8, 24), look: O("mansion", 0, 5.0, -6), fov: 42, focus: O("mansion", 0, 4, -4), cInf: 10, light: "golden", cast: "none", sunAz: 130, sunEl: 14 },
   juzgado: { pos: O("juzgado", 0.4, 2.9, 6.0), look: O("juzgado", 0, 1.5, -2.5), fov: 48, focus: O("juzgado", 0, 1.8, -2.8), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55 },
   redaccion: { pos: O("redaccion", -1.0, 2.2, 7.4), look: O("redaccion", 0.4, 1.5, -1.5), fov: 52, focus: O("redaccion", 0, 1.5, -1), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55 },
+  calle_noche: { pos: [-1.5, D0 + 1.8, -198], look: [6, D0 + 2.2, -206.5], fov: 40, focus: [3.3, D0 + 1.9, -206.8], cInf: 10, light: "day", cast: "calle", sunAz: 120, sunEl: 35,
+    lightOv: NIGHT, fog: { col: "#1c2440", top: "#0b1026", near: 30, far: 160 } },
+  calle_movil: { pos: [-1.5, D0 + 1.8, -198], look: [6, D0 + 2.2, -206.5], fov: 40, focus: [3.3, D0 + 1.9, -206.8], cInf: 10, light: "day", cast: "calle", variant: "movil" },
+  hanover: { pos: O("oficina", 1.6, 2.3, 6.8), look: O("oficina", -0.2, 1.25, -1.2), fov: 42, focus: O("oficina", -0.4, 1.9, 0.6), cInf: 7, light: "day", cast: "hanover", sunAz: 150, sunEl: 50 },
+  leccion_embudo: { pos: O("leccion", 1.6, 3.9, 2.2), look: O("leccion", 0, 1.9, 0), fov: 40, focus: O("leccion", 0, 2.2, 0), cInf: 6, light: "day", cast: "none", sunAz: 160, sunEl: 60, variant: "embudo" },
+  leccion_servilleta: { pos: O("leccion", 1.3, 2.6, 1.9), look: O("leccion", 1.0, 0.93, 0.2), fov: 40, focus: O("leccion", 1.0, 0.93, 0.2), cInf: 4, light: "day", cast: "none", sunAz: 160, sunEl: 60, variant: "servilleta" },
+  leccion_puerta: { pos: O("leccion", 1.0, 1.9, 2.8), look: O("leccion", 0, 1.3, -0.4), fov: 40, focus: O("leccion", 0, 1.2, -0.3), cInf: 5, light: "day", cast: "none", sunAz: 160, sunEl: 60, variant: "puerta" },
   galeria: { pos: O("mansion", 0, 1.6, 22), look: O("mansion", 0, 1.1, 14), fov: 44, focus: O("mansion", 0, 1.1, 14), cInf: 8, light: "day", cast: "galeria", sunAz: 160, sunEl: 45 },
   escenario: { pos: O("escenario", 0, 3.2, 9.5), look: O("escenario", 0, 1.6, -5), fov: 44, focus: O("escenario", 0, 2.5, -4), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55,
     fog: { col: "#121118", top: "#121118", near: 18, far: 60 } },

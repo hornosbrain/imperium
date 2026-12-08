@@ -444,7 +444,7 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
 // ---------------- bodies ----------------
 export type Arms = [P2[], P2[]];
 /** held prop; for the hammer the number is the strike 0 (raised) .. 1 (struck) */
-export type Prop = null | "icecream" | "shako" | "cane" | "suitcase" | "plate" | "notebook" | ["hammer", number];
+export type Prop = null | "icecream" | "shako" | "cane" | "suitcase" | "plate" | "notebook" | "phone" | ["hammer", number];
 
 const BUILD: Record<Build, { a: number; torso: number; legs: number; tw: number }> = {
   adult: { a: 118, torso: 1.1, legs: 1.4, tw: 0.8 },
@@ -623,6 +623,12 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     p.band([[hx - 20 * u, hy + 20 * u], [hx + 20 * u, hy + 20 * u]], "#5a3420", 2.5 * u, 0.8 * u);
     p.arc(hx, hy + 5 * u, 6 * u, 5 * u, 180, 360, 2.5 * u);
     p.dot(hx, hy, 5.5 * u);
+  }
+  if (prop === "phone") { // móvil delante del pecho, pantalla encendida
+    const c = tcx - 0.05 * T.a;
+    p.poly([[c - 15 * u, chin + 0.12 * HH], [c + 15 * u, chin + 0.12 * HH], [c + 15 * u, chin + 0.62 * HH], [c - 15 * u, chin + 0.62 * HH]], "#1e1c26", 2.4 * u);
+    p.poly([[c - 11 * u, chin + 0.17 * HH], [c + 11 * u, chin + 0.17 * HH], [c + 11 * u, chin + 0.56 * HH], [c - 11 * u, chin + 0.56 * HH]], "#9fe0ff", 0);
+    p.poly([[c - 7 * u, chin + 0.3 * HH], [c + 7 * u, chin + 0.3 * HH], [c + 7 * u, chin + 0.38 * HH], [c - 7 * u, chin + 0.38 * HH]], "#3a8f5a", 0); // green "+%" bar
   }
   if (prop === "notebook") { // libreta de periodista delante del pecho
     p.poly([[tcx - 0.1 * T.a - 16 * u, chin + 0.5 * HH], [tcx - 0.1 * T.a + 16 * u, chin + 0.5 * HH], [tcx - 0.1 * T.a + 16 * u, chin + 0.78 * HH], [tcx - 0.1 * T.a - 16 * u, chin + 0.78 * HH]], "#f4efe2", 2.2 * u);
