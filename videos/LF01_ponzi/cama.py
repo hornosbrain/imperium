@@ -5,7 +5,9 @@ import subprocess, pathlib
 D = pathlib.Path(__file__).parent / "audio"
 INV, HOT = D / "musica/investigations.mp3", D / "musica/hot_swing.mp3"
 CUTS = [279.6, 519.6]  # block 17 and block 31 starts (bloques.json)
-END, X = 792.0, 2.0    # bed length, crossfade seconds
+import json
+P = json.load(open(D.parent / "plan.json", encoding="utf8"))
+END, X = P["frames"] / P["fps"] + 6, 2.0  # bed length (+ CierreH), crossfade seconds
 a, b = CUTS[0] + X, CUTS[1] - CUTS[0] + X
 c = END - CUTS[1] + X
 f = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{a}[A];"

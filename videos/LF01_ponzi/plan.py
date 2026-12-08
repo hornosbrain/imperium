@@ -115,7 +115,8 @@ CARDS = [
   (42, 6.0, 3.0, "big", "75 $"), (43, 5.0, 5.0, "big", "MADOFF 2008 · 65.000 M$"),
   (44, 5.0, 3.0, "big", "1 % DIARIO"), (44, 9.0, 3.0, "big", "«GESTOR» DE INSTAGRAM"), (44, 13.0, 3.0, "big", "GANA RECLUTANDO"),
   (46, 0.0, 1.6, "lesson", "TEST"), (46, 1.6, 26, "test", "¿Lo pasas a un año?|¿De dónde sale el dinero?|¿Está registrado? (CNMV)|Sacar dinero no prueba nada"),
-  (47, 4.0, 2.0, "big", "¿Y?"), (50, 0.0, 4.0, "kicker", "Si no sabes de dónde sale el dinero, el dinero eres tú."),
+  (47, 4.0, 2.0, "big", "¿Y?"), (47, 9.2, 4.0, "big", "FICHA GRATIS · EN LA DESCRIPCIÓN"), (50, 0.0, 4.0, "kicker", "Si no sabes de dónde sale el dinero, el dinero eres tú."),
+  (50, 4.4, 3.5, "big", "SUSCRÍBETE"),
 ]
 
 def sub(a, b): return [round(a[i] - b[i], 3) for i in range(3)]

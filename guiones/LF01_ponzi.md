@@ -323,6 +323,8 @@ Y cuatro, la que casi nadie entiende.
 Que te dejen sacar dinero no prueba nada.
 Ponzi también pagaba.
 De hecho, pagar a los primeros es exactamente cómo funciona.
+Estas cuatro preguntas te las he dejado en una ficha de una página, gratis, en la descripción.
+Guárdala para la próxima vez que alguien te enseñe capturas.
 
 ### [12:30] CIERRE — La regla
 (VISUAL: escenario vacío y oscuro. Una cola de peones grises; uno solo con oro en la mano.)
@@ -335,6 +337,7 @@ Ponzi pagó a todos con el dinero de todos.
 Y la próxima vez que alguien te pague primero para que confíes después, acuérdate de la cola de Boston.
 (VISUAL: rótulo grande en pantalla.)
 Si no sabes de dónde sale el dinero, el dinero eres tú.
+Si te gustan estas historias de dinero, suscríbete: aquí desmonto una cada semana.
 (VISUAL: cierre de las columnas de Imperium — `CierreH`.)
 
 ## Notas de retención

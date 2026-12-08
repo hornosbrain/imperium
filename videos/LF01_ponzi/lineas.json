@@ -1428,52 +1428,73 @@
   "dur": 4.381
  },
  {
+  "id": "S9_13",
+  "sec": 9,
+  "text": "Estas cuatro preguntas te las he dejado en una ficha de una página, gratis, en la descripción.",
+  "t0": 756.961,
+  "dur": 5.459
+ },
+ {
+  "id": "S9_14",
+  "sec": 9,
+  "text": "Guárdala para la próxima vez que alguien te enseñe capturas.",
+  "t0": 762.72,
+  "dur": 3.12
+ },
+ {
   "id": "S10_00",
   "sec": 10,
   "text": "Cien años después, el truco no ha cambiado ni una coma.",
-  "t0": 757.561,
+  "t0": 766.74,
   "dur": 4.0
  },
  {
   "id": "S10_01",
   "sec": 10,
   "text": "Un beneficio demasiado alto, demasiado rápido.",
-  "t0": 761.861,
+  "t0": 771.04,
   "dur": 3.595
  },
  {
   "id": "S10_02",
   "sec": 10,
   "text": "Un negocio que nadie sabe explicar.",
-  "t0": 765.756,
+  "t0": 774.936,
   "dur": 2.406
  },
  {
   "id": "S10_03",
   "sec": 10,
   "text": "Y los primeros que cobran, contándotelo con una sonrisa.",
-  "t0": 768.462,
+  "t0": 777.642,
   "dur": 3.356
  },
  {
   "id": "S10_04",
   "sec": 10,
   "text": "Ponzi pagó a todos con el dinero de todos.",
-  "t0": 772.118,
+  "t0": 781.297,
   "dur": 2.955
  },
  {
   "id": "S10_05",
   "sec": 10,
   "text": "Y la próxima vez que alguien te pague primero para que confíes después, acuérdate de la cola de Boston.",
-  "t0": 775.372,
+  "t0": 784.552,
   "dur": 6.407
  },
  {
   "id": "S10_06",
   "sec": 10,
   "text": "Si no sabes de dónde sale el dinero, el dinero eres tú.",
-  "t0": 782.079,
+  "t0": 791.259,
   "dur": 3.869
+ },
+ {
+  "id": "S10_07",
+  "sec": 10,
+  "text": "Si te gustan estas historias de dinero, suscríbete: aquí desmonto una cada semana.",
+  "t0": 795.428,
+  "dur": 5.835
  }
 ]

@@ -54,7 +54,7 @@ for i, s in enumerate(sfx):
     ms = int(s["inicio"] * 1000)
     fl.append(f"[{i+1}:a]aresample=48000,aformat=channel_layouts=stereo,volume={DB[s['momento']]}dB,adelay={ms}|{ms}[s{i}]")
 fl.append("".join(f"[s{i}]" for i in range(len(sfx))) + f"amix=inputs={len(sfx)}:normalize=0[sfx]")
-fl.append("[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[v][vk]")
+fl.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur={dur},asplit=2[v][vk]")
 mus = sys.argv[1] if len(sys.argv) > 1 else None
 if mus:
     inp += ["-stream_loop", "-1", "-i", mus]

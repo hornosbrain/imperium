@@ -3,7 +3,7 @@
   "n": 0,
   "sec": "### [0:00] INTRO — La cola",
   "t0": 0.0,
-  "t1": 10.9,
+  "t1": 10.947,
   "vis": "amanecer en School Street. Plano bajo deslizándose por una cola de gente con sombreros que da la vuelta a la manzana. Billetes de oro asomando de bolsillos.",
   "texto": [
    "Boston, julio de 1920.",
@@ -15,8 +15,8 @@
  {
   "n": 1,
   "sec": "### [0:00] INTRO — La cola",
-  "t0": 11.2,
-  "t1": 22.9,
+  "t0": 11.247,
+  "t1": 22.868,
   "vis": "la cámara sube hasta una ventana. Dentro, Ponzi, el del canotié, sonríe y saluda.",
   "texto": [
    "Se llama Charles Ponzi, y promete algo imposible: un cincuenta por ciento de beneficio en cuarenta y cinco días.",
@@ -27,8 +27,8 @@
  {
   "n": 2,
   "sec": "### [0:00] INTRO — La cola",
-  "t0": 23.2,
-  "t1": 37.0,
+  "t0": 23.167,
+  "t1": 36.982,
   "vis": "un cliente sale de la oficina con un fajo de oro y lo levanta. La cola aplaude.",
   "texto": [
    "Ha pagado a miles de personas. Con dinero de verdad.",
@@ -41,8 +41,8 @@
  {
   "n": 3,
   "sec": "### [0:00] INTRO — La cola",
-  "t0": 37.3,
-  "t1": 53.7,
+  "t0": 37.282,
+  "t1": 53.732,
   "vis": "zoom lento a su cara sonriente. Corte a negro con un «tic» de reloj.",
   "texto": [
    "Hoy vas a ver cómo lo hizo, por qué toda una ciudad le creyó… y la regla que te protege de que te pase lo mismo, porque este truco sigue funcionando cien años después.",
@@ -52,8 +52,8 @@
  {
   "n": 4,
   "sec": "### [1:00] 1. El lavaplatos",
-  "t0": 54.6,
-  "t1": 70.4,
+  "t0": 54.631,
+  "t1": 70.363,
   "vis": "1903, puerto de Boston, niebla. Un barco atraca. Ponzi joven baja con una maleta pequeña.",
   "texto": [
    "Noviembre de 1903.",
@@ -66,8 +66,8 @@
  {
   "n": 5,
   "sec": "### [1:00] 1. El lavaplatos",
-  "t0": 70.7,
-  "t1": 80.6,
+  "t0": 70.663,
+  "t1": 80.577,
   "vis": "flash a la cubierta del barco: cartas, monedas de oro deslizándose hacia otro jugador.",
   "texto": [
    "Años después lo contaría así: «Llegué con dos dólares y medio en efectivo y un millón en esperanzas».",
@@ -77,8 +77,8 @@
  {
   "n": 6,
   "sec": "### [1:00] 1. El lavaplatos",
-  "t0": 80.9,
-  "t1": 100.2,
+  "t0": 80.877,
+  "t1": 100.19,
   "vis": "cocina de restaurante, montaña de platos. Ponzi frota uno, mira el comedor.",
   "texto": [
    "Friega platos. Duerme encima de la cocina.",
@@ -91,8 +91,8 @@
  {
   "n": 7,
   "sec": "### [1:00] 1. El lavaplatos",
-  "t0": 100.5,
-  "t1": 128.2,
+  "t0": 100.49,
+  "t1": 128.189,
   "vis": "rótulo blanco «LECCIÓN 1». Dos mesas: en una alguien hornea pan y lo vende; en la otra, una moneda de oro pasa de mano en mano sin que nadie haga nada.",
   "texto": [
    "Y aquí va la primera lección de dinero del video.",
@@ -107,8 +107,8 @@
  {
   "n": 8,
   "sec": "### [2:30] 2. La escuela de Montreal",
-  "t0": 129.1,
-  "t1": 147.8,
+  "t0": 129.089,
+  "t1": 147.757,
   "vis": "Montreal 1907, nieve. Un banquito con cartel «BANCO ZAROSSI». Dentro, Zarossi, el banquero de Montreal, bigote y chaleco.",
   "texto": [
    "Montreal, 1907.",
@@ -121,8 +121,8 @@
  {
   "n": 9,
   "sec": "### [2:30] 2. La escuela de Montreal",
-  "t0": 148.1,
-  "t1": 153.9,
+  "t0": 148.056,
+  "t1": 153.861,
   "vis": "Ponzi abre un libro de cuentas. Las flechas de oro van de un cliente nuevo a uno viejo, no a ninguna inversión.",
   "texto": [
    "No sale de préstamos. No sale de inversiones.",
@@ -132,8 +132,8 @@
  {
   "n": 10,
   "sec": "### [2:30] 2. La escuela de Montreal",
-  "t0": 154.2,
-  "t1": 168.3,
+  "t0": 154.161,
+  "t1": 168.293,
   "vis": "rótulo blanco «LECCIÓN 2». Una balanza: en un plato «RENTABILIDAD», en el otro «RIESGO». Cuando sube uno, sube el otro.",
   "texto": [
    "Segunda lección de dinero.",
@@ -145,8 +145,8 @@
  {
   "n": 11,
   "sec": "### [2:30] 2. La escuela de Montreal",
-  "t0": 168.6,
-  "t1": 178.2,
+  "t0": 168.593,
+  "t1": 178.221,
   "vis": "el banco se vacía de oro. Zarossi sale corriendo por la puerta de atrás con una maleta, sombrero volando.",
   "texto": [
    "Cuando el dinero nuevo deja de llegar, el banco se hunde.",
@@ -157,8 +157,8 @@
  {
   "n": 12,
   "sec": "### [2:30] 2. La escuela de Montreal",
-  "t0": 178.5,
-  "t1": 196.9,
+  "t0": 178.521,
+  "t1": 196.93,
   "vis": "celda. Ponzi sentado, aburrido, mirando por la reja.",
   "texto": [
    "Tres años de cárcel en Canadá.",
@@ -172,8 +172,8 @@
  {
   "n": 13,
   "sec": "### [3:45] 3. La carta de España",
-  "t0": 197.8,
-  "t1": 220.8,
+  "t0": 197.83,
+  "t1": 220.774,
   "vis": "Boston 1919, oficina diminuta y vacía. Ponzi abre un sobre. Dentro, un papelito con un sello impreso.",
   "texto": [
    "Boston, 1919.",
@@ -187,8 +187,8 @@
  {
   "n": 14,
   "sec": "### [3:45] 3. La carta de España",
-  "t0": 221.1,
-  "t1": 234.0,
+  "t0": 221.075,
+  "t1": 234.025,
   "vis": "mapa 3D de mesa: Italia y Estados Unidos. Un cupón cruza el mar.",
   "texto": [
    "Y Ponzi ve algo.",
@@ -200,8 +200,8 @@
  {
   "n": 15,
   "sec": "### [3:45] 3. La carta de España",
-  "t0": 234.3,
-  "t1": 250.0,
+  "t0": 234.326,
+  "t1": 249.961,
   "vis": "el cupón llega a EE. UU. y se convierte en un montoncito de sellos de oro, más alto que el de salida.",
   "texto": [
    "Compras barato allí. Cambias caro aquí.",
@@ -214,8 +214,8 @@
  {
   "n": 16,
   "sec": "### [3:45] 3. La carta de España",
-  "t0": 250.3,
-  "t1": 278.7,
+  "t0": 250.26,
+  "t1": 278.713,
   "vis": "rótulo blanco «LECCIÓN 3». Un embudo enorme por arriba y un agujerito por abajo: los cupones se atascan.",
   "texto": [
    "Y esa es la tercera lección.",
@@ -231,8 +231,8 @@
  {
   "n": 17,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 279.6,
-  "t1": 290.8,
+  "t0": 279.613,
+  "t1": 290.838,
   "vis": "cartel pintado a mano en la puerta: «SECURITIES EXCHANGE COMPANY». Ponzi lo cuelga con orgullo.",
   "texto": [
    "A finales de 1919 abre su empresa.",
@@ -243,8 +243,8 @@
  {
   "n": 18,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 291.1,
-  "t1": 329.6,
+  "t0": 291.138,
+  "t1": 329.59,
   "vis": "rótulo blanco «LECCIÓN 4». Una calculadora de pared: «50 % / 45 DÍAS» se convierte, cifra a cifra, en «+2.500 % AL AÑO».",
   "texto": [
    "Cuarta lección, y es la más útil de todo el video.",
@@ -262,8 +262,8 @@
  {
   "n": 19,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 329.9,
-  "t1": 341.3,
+  "t0": 329.89,
+  "t1": 341.31,
   "vis": "un vecino abre el sobre, ve el oro, se le caen las gafas.",
   "texto": [
    "Cien dólares entran. Ciento cincuenta salen.",
@@ -274,8 +274,8 @@
  {
   "n": 20,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 341.6,
-  "t1": 363.0,
+  "t0": 341.611,
+  "t1": 362.975,
   "vis": "la cola crece en la calle: una persona, cinco, veinte, cien. La cámara retrocede cada vez más.",
   "texto": [
    "En febrero de 1920 entran unos cinco mil dólares.",
@@ -289,8 +289,8 @@
  {
   "n": 21,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 363.3,
-  "t1": 382.3,
+  "t0": 363.275,
+  "t1": 382.301,
   "vis": "el oro de un cliente nuevo cae por un tubo y sale por el otro lado en las manos de un cliente viejo. En medio, Ponzi se queda una moneda.",
   "texto": [
    "Ponzi no invierte el dinero del cliente nuevo.",
@@ -304,8 +304,8 @@
  {
   "n": 22,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 382.6,
-  "t1": 390.9,
+  "t0": 382.601,
+  "t1": 390.861,
   "vis": "rótulo blanco «LECCIÓN 5». El vecino con su sobre de oro se convierte en una valla publicitaria con su cara.",
   "texto": [
    "Quinta lección.",
@@ -316,8 +316,8 @@
  {
   "n": 23,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 391.2,
-  "t1": 408.9,
+  "t0": 391.162,
+  "t1": 408.859,
   "vis": "hombres con maletines por la ciudad, cada uno con un cartelito «AGENTE». Monedas de oro saltando de sus bolsillos.",
   "texto": [
    "Ponzi lo lleva un paso más allá.",
@@ -330,8 +330,8 @@
  {
   "n": 24,
   "sec": "### [5:00] 4. Cincuenta por ciento en cuarenta y cinco días",
-  "t0": 409.2,
-  "t1": 425.2,
+  "t0": 409.159,
+  "t1": 425.21,
   "vis": "un panadero mira la cola desde su puerta, se quita el delantal y se pone en la fila.",
   "texto": [
    "Y luego está lo que siente el que no ha entrado.",
@@ -344,8 +344,8 @@
  {
   "n": 25,
   "sec": "### [6:30] 5. El rey de Boston",
-  "t0": 426.1,
-  "t1": 438.8,
+  "t0": 426.11,
+  "t1": 438.776,
   "vis": "atardecer dorado. Ponzi baja de un coche enorme delante de una mansión con piscina.",
   "texto": [
    "En verano de 1920, Ponzi es una estrella.",
@@ -356,8 +356,8 @@
  {
   "n": 26,
   "sec": "### [6:30] 5. El rey de Boston",
-  "t0": 439.1,
-  "t1": 453.3,
+  "t0": 439.076,
+  "t1": 453.34,
   "vis": "la oficina: los cajones no cierran, billetes de oro en papeleras, en el suelo, en el sombrero.",
   "texto": [
    "El dinero llega tan rápido que lo guardan en cajones, en papeleras, en armarios.",
@@ -368,8 +368,8 @@
  {
   "n": 27,
   "sec": "### [6:30] 5. El rey de Boston",
-  "t0": 453.6,
-  "t1": 460.1,
+  "t0": 453.639,
+  "t1": 460.147,
   "vis": "el banquero del Hanover cruzado de brazos, en un flash del pasado. Vuelta al presente: Ponzi entra en el mismo banco con un maletín.",
   "texto": [
    "Ponzi entra en ese banco.",
@@ -380,8 +380,8 @@
  {
   "n": 28,
   "sec": "### [6:30] 5. El rey de Boston",
-  "t0": 460.4,
-  "t1": 478.6,
+  "t0": 460.447,
+  "t1": 478.622,
   "vis": "rótulo blanco «LECCIÓN 6». Los coches y la mansión se vuelven de cartón y se caen por detrás como un decorado de teatro.",
   "texto": [
    "Y fíjate en la sexta lección, porque hoy la verás en cualquier red social.",
@@ -394,8 +394,8 @@
  {
   "n": 29,
   "sec": "### [6:30] 5. El rey de Boston",
-  "t0": 478.9,
-  "t1": 497.3,
+  "t0": 478.921,
+  "t1": 497.291,
   "vis": "un juzgado. Un vendedor de muebles con cara de enfado señala a Ponzi. Ponzi sonríe al público.",
   "texto": [
    "En julio, un vendedor de muebles le denuncia y le reclama un millón de dólares.",
@@ -407,8 +407,8 @@
  {
   "n": 30,
   "sec": "### [6:30] 5. El rey de Boston",
-  "t0": 497.6,
-  "t1": 518.7,
+  "t0": 497.591,
+  "t1": 518.705,
   "vis": "el titular sobre la denuncia gira y se convierte en un cartel publicitario.",
   "texto": [
    "Fíjate en la jugada.",
@@ -422,8 +422,8 @@
  {
   "n": 31,
   "sec": "### [7:45] 6. La cuenta",
-  "t0": 519.6,
-  "t1": 530.1,
+  "t0": 519.605,
+  "t1": 530.086,
   "vis": "despacho con lámpara verde. Barron, el hombre de la barba, rodeado de papeles. Lápiz en la oreja.",
   "texto": [
    "Clarence Barron es el periodista financiero más respetado del país.",
@@ -435,8 +435,8 @@
  {
   "n": 32,
   "sec": "### [7:45] 6. La cuenta",
-  "t0": 530.4,
-  "t1": 539.4,
+  "t0": 530.386,
+  "t1": 539.419,
   "vis": "Barron escribe; los números flotan en 3D sobre la mesa.",
   "texto": [
    "Para mover el dinero que Ponzi dice mover, harían falta unos ciento sesenta millones de cupones.",
@@ -446,8 +446,8 @@
  {
   "n": 33,
   "sec": "### [7:45] 6. La cuenta",
-  "t0": 539.7,
-  "t1": 554.3,
+  "t0": 539.719,
+  "t1": 554.275,
   "vis": "una montaña gigante de cupones a la izquierda; un montoncito ridículo a la derecha. La cámara se queda en el montoncito.",
   "texto": [
    "Ciento sesenta millones contra veintisiete mil.",
@@ -459,8 +459,8 @@
  {
   "n": 34,
   "sec": "### [7:45] 6. La cuenta",
-  "t0": 554.6,
-  "t1": 581.8,
+  "t0": 554.575,
+  "t1": 581.79,
   "vis": "rótulo blanco «LECCIÓN 7». Una servilleta de bar con una cuenta de tres líneas a lápiz.",
   "texto": [
    "Séptima lección: haz la cuenta de la servilleta.",
@@ -476,8 +476,8 @@
  {
   "n": 35,
   "sec": "### [9:00] 7. Café y donuts",
-  "t0": 582.7,
-  "t1": 591.5,
+  "t0": 582.69,
+  "t1": 591.539,
   "vis": "la misma calle, la misma cola… pero ahora la gente grita y agita papeles. Pánico.",
   "texto": [
    "Esto debería ser el final.",
@@ -488,8 +488,8 @@
  {
   "n": 36,
   "sec": "### [9:00] 7. Café y donuts",
-  "t0": 591.8,
-  "t1": 599.1,
+  "t0": 591.84,
+  "t1": 599.135,
   "vis": "Ponzi sale a la puerta sonriendo, con bandejas. Reparte tazas de café y donuts a la cola.",
   "texto": [
    "Sale a la calle. Reparte café y donuts.",
@@ -501,8 +501,8 @@
  {
   "n": 37,
   "sec": "### [9:00] 7. Café y donuts",
-  "t0": 599.4,
-  "t1": 608.4,
+  "t0": 599.435,
+  "t1": 608.415,
   "vis": "la gente mira su oro, se mira entre sí… y algunos vuelven a la cola para invertir.",
   "texto": [
    "La cola ve que paga y se calma.",
@@ -513,8 +513,8 @@
  {
   "n": 38,
   "sec": "### [9:00] 7. Café y donuts",
-  "t0": 608.7,
-  "t1": 629.4,
+  "t0": 608.715,
+  "t1": 629.383,
   "vis": "rótulo blanco «LECCIÓN 8». Una puerta de banco estrecha y toda la cola intentando pasar a la vez.",
   "texto": [
    "Octava lección.",
@@ -527,8 +527,8 @@
  {
   "n": 39,
   "sec": "### [9:00] 7. Café y donuts",
-  "t0": 629.7,
-  "t1": 639.6,
+  "t0": 629.683,
+  "t1": 639.631,
   "vis": "McMasters, el publicista, cierra su libreta, se ajusta las gafas y entra en el Boston Post.",
   "texto": [
    "Es su propio publicista, William McMasters.",
@@ -539,8 +539,8 @@
  {
   "n": 40,
   "sec": "### [9:00] 7. Café y donuts",
-  "t0": 639.9,
-  "t1": 656.6,
+  "t0": 639.931,
+  "t1": 656.562,
   "vis": "titular de periódico gigante cayendo sobre la calle como una losa.",
   "texto": [
    "Días después, el mismo periódico descubre la ficha de la cárcel de Montreal.",
@@ -552,8 +552,8 @@
  {
   "n": 41,
   "sec": "### [10:00] 8. El final en Río",
-  "t0": 657.5,
-  "t1": 666.6,
+  "t0": 657.463,
+  "t1": 666.595,
   "vis": "celda, años pasando en un calendario. Luego, un barco alejándose.",
   "texto": [
    "Pasa casi catorce años en cárceles de Estados Unidos.",
@@ -564,8 +564,8 @@
  {
   "n": 42,
   "sec": "### [10:00] 8. El final en Río",
-  "t0": 666.9,
-  "t1": 679.3,
+  "t0": 666.895,
+  "t1": 679.338,
   "vis": "hospital de caridad, cama de hierro, ventana con luz azul. Ponzi viejo, sin canotié.",
   "texto": [
    "Muere en 1949 en un hospital para pobres.",
@@ -576,8 +576,8 @@
  {
   "n": 43,
   "sec": "### [10:00] 8. El final en Río",
-  "t0": 679.6,
-  "t1": 693.4,
+  "t0": 679.637,
+  "t1": 693.403,
   "vis": "la cámara sale por la ventana y sube sobre la ciudad. Atardecer.",
   "texto": [
    "Pero el truco no murió con él.",
@@ -589,8 +589,8 @@
  {
   "n": 44,
   "sec": "### [11:00] 9. El Ponzi de hoy",
-  "t0": 694.3,
-  "t1": 711.2,
+  "t0": 694.303,
+  "t1": 711.188,
   "vis": "la calle de Boston se transforma: los escaparates se vuelven pantallas de móvil, la cola mira el teléfono.",
   "texto": [
    "Hoy nadie te va a hablar de cupones de correos.",
@@ -602,8 +602,8 @@
  {
   "n": 45,
   "sec": "### [11:00] 9. El Ponzi de hoy",
-  "t0": 711.5,
-  "t1": 718.9,
+  "t0": 711.487,
+  "t1": 718.905,
   "vis": "cada disfraz cae y debajo aparece el mismo canotié.",
   "texto": [
    "Cambia el disfraz. La jugada es la de Ponzi.",
@@ -613,8 +613,8 @@
  {
   "n": 46,
   "sec": "### [11:00] 9. El Ponzi de hoy",
-  "t0": 719.2,
-  "t1": 747.5,
+  "t0": 719.205,
+  "t1": 747.53,
   "vis": "rótulo «TEST» con cuatro casillas que se van marcando.",
   "texto": [
    "Uno. Pásalo a un año. Si da más de lo que da la bolsa en sus mejores años, desconfía.",
@@ -626,20 +626,22 @@
  {
   "n": 47,
   "sec": "### [11:00] 9. El Ponzi de hoy",
-  "t0": 747.8,
-  "t1": 756.7,
+  "t0": 747.83,
+  "t1": 765.84,
   "vis": "un cliente saca un sobre de oro de una ventanilla y sonríe. Debajo, letras: «¿Y?».",
   "texto": [
    "Que te dejen sacar dinero no prueba nada.",
    "Ponzi también pagaba.",
-   "De hecho, pagar a los primeros es exactamente cómo funciona."
+   "De hecho, pagar a los primeros es exactamente cómo funciona.",
+   "Estas cuatro preguntas te las he dejado en una ficha de una página, gratis, en la descripción.",
+   "Guárdala para la próxima vez que alguien te enseñe capturas."
   ]
  },
  {
   "n": 48,
   "sec": "### [12:30] CIERRE — La regla",
-  "t0": 757.6,
-  "t1": 771.8,
+  "t0": 766.74,
+  "t1": 780.998,
   "vis": "escenario vacío y oscuro. Una cola de peones grises; uno solo con oro en la mano.",
   "texto": [
    "Cien años después, el truco no ha cambiado ni una coma.",
@@ -651,8 +653,8 @@
  {
   "n": 49,
   "sec": "### [12:30] CIERRE — La regla",
-  "t0": 772.1,
-  "t1": 781.8,
+  "t0": 781.297,
+  "t1": 790.959,
   "vis": "el peón con oro se gira hacia cámara; detrás, la sombra del canotié de Ponzi.",
   "texto": [
    "Ponzi pagó a todos con el dinero de todos.",
@@ -662,11 +664,12 @@
  {
   "n": 50,
   "sec": "### [12:30] CIERRE — La regla",
-  "t0": 782.1,
-  "t1": 785.9,
+  "t0": 791.259,
+  "t1": 801.263,
   "vis": "rótulo grande en pantalla.",
   "texto": [
-   "Si no sabes de dónde sale el dinero, el dinero eres tú."
+   "Si no sabes de dónde sale el dinero, el dinero eres tú.",
+   "Si te gustan estas historias de dinero, suscríbete: aquí desmonto una cada semana."
   ]
  }
 ]
