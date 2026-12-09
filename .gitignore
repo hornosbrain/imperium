@@ -17,3 +17,7 @@ referencia/drive/
 Thumbs.db
 .claude/settings.local.json
 .env
+
+# tomas 3D y carpeta pública del montaje (se rehacen con tools/lf01-segs.mjs)
+videos/*/segs/
+videos/*/pub/
