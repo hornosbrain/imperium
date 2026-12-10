@@ -6,12 +6,13 @@ import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
 import path from "node:path";
 const [range = "", scale = "1"] = process.argv.slice(2);
-const plan = JSON.parse(fs.readFileSync("videos/LF01_ponzi/plan.json", "utf8"));
+const LF = process.env.LF || "LF01_ponzi";
+const plan = JSON.parse(fs.readFileSync(`videos/${LF}/plan.json`, "utf8"));
 const [a, b] = range ? range.split("-").map(Number) : [0, 1e9];
-const outDir = path.resolve(scale === "1" ? "videos/LF01_ponzi/segs" : `videos/LF01_ponzi/segs_${scale}`);
+const outDir = path.resolve(scale === "1" ? `videos/${LF}/segs` : `videos/${LF}/segs_${scale}`);
 fs.mkdirSync(outDir, { recursive: true });
-const browserExecutable = "C:/Program Files/Google/Chrome/Application/chrome.exe";
-const chromiumOptions = { gl: "angle" };
+const browserExecutable = process.env.BROWSER ?? (process.platform === "win32" ? "C:/Program Files/Google/Chrome/Application/chrome.exe" : null);
+const chromiumOptions = { gl: process.env.GL || (process.platform === "win32" ? "angle" : "angle-egl") };
 const serveUrl = await bundle({ entryPoint: path.resolve("src/lf3d/index.tsx"), publicDir: path.resolve("public") });
 for (const c of plan.clips) {
   const n = Number(c.id), out = path.join(outDir, `${c.id}.mp4`);

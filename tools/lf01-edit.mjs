@@ -5,7 +5,7 @@ if (process.env.REMOTION_TMP) { fs.mkdirSync(process.env.REMOTION_TMP, { recursi
 import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
 import path from "node:path";
-const D = "videos/LF01_ponzi";
+const LF = process.env.LF || "LF01_ponzi", D = `videos/${LF}`, ID = LF.slice(0, 4).toUpperCase(), NAME = LF.toUpperCase().replace(/^(LF\d\d)_(.*)$/, (_, a, b) => `${a}_${b.toLowerCase()}`);
 const plan = JSON.parse(fs.readFileSync(`${D}/plan.json`, "utf8"));
 const lines = JSON.parse(fs.readFileSync(`${D}/lineas.json`, "utf8"));
 const missing = plan.clips.filter((c) => !fs.existsSync(`${D}/segs/${c.id}.mp4`)).map((c) => c.id);
@@ -17,11 +17,11 @@ if (!fs.existsSync(`${pub}/segs`)) fs.symlinkSync(path.resolve(`${D}/segs`), `${
 fs.rmSync(`${pub}/mezcla.wav`, { force: true });
 fs.linkSync(path.resolve(`${D}/audio/mezcla.wav`), `${pub}/mezcla.wav`);
 const inputProps = { clips: plan.clips, cards: plan.cards, lines, frames: plan.frames, audio: "mezcla.wav" };
-const browserExecutable = "C:/Program Files/Google/Chrome/Application/chrome.exe";
+const browserExecutable = process.env.BROWSER ?? (process.platform === "win32" ? "C:/Program Files/Google/Chrome/Application/chrome.exe" : null);
 const serveUrl = await bundle({ entryPoint: path.resolve("src/lf3d/index.tsx"), publicDir: pub });
-const composition = await selectComposition({ serveUrl, id: "LF01", inputProps, browserExecutable });
+const composition = await selectComposition({ serveUrl, id: ID, inputProps, browserExecutable });
 const test = Number(process.argv[2] || 0);
-const out = path.resolve(test ? "out/LF01_test.mp4" : "out/LF01_ponzi.mp4");
+const out = path.resolve(test ? `out/${ID}_test.mp4` : `out/${NAME}.mp4`);
 const t0 = Date.now();
 await renderMedia({ composition, serveUrl, codec: "h264", crf: 18, outputLocation: out, inputProps, browserExecutable,
   concurrency: Number(process.env.CONC || 4), timeoutInMilliseconds: 240000, ...(test ? { frameRange: [0, test - 1] } : {}),

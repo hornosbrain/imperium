@@ -20,6 +20,7 @@ export const ORIGIN: Record<string, [number, number]> = {
   montreal: [-200, -150],
   celda: [230, -130], hospital: [270, -130], juzgado: [230, -180], redaccion: [270, -180],
   mansion: [-120, -300], escenario: [310, -80],
+  calle_uk: [420, -200], carbon: [420, -320], // LF02
 };
 
 const O = (k: string, x: number, y: number, z: number): V3 => [ORIGIN[k][0] + x, D0 + y, ORIGIN[k][1] + z];
@@ -49,6 +50,17 @@ export const PRESETS: Record<string, Preset> = {
   galeria: { pos: O("mansion", 0, 1.6, 22), look: O("mansion", 0, 1.1, 14), fov: 44, focus: O("mansion", 0, 1.1, 14), cInf: 8, light: "day", cast: "galeria", sunAz: 160, sunEl: 45 },
   escenario: { pos: O("escenario", 0, 3.2, 9.5), look: O("escenario", 0, 1.6, -5), fov: 44, focus: O("escenario", 0, 2.5, -4), cInf: 8, light: "day", cast: "none", sunAz: 160, sunEl: 55,
     fog: { col: "#121118", top: "#121118", near: 18, far: 60 } },
+  // ---- LF02 Lotería ----
+  calle_uk: { pos: O("calle_uk", -2.5, 1.8, -4.2), look: O("calle_uk", 5.2, 1.4, 2.4), fov: 42, focus: O("calle_uk", 4.9, 1.2, 2.2), cInf: 8, light: "day", cast: "uk", sunAz: 140, sunEl: 35,
+    fog: { col: "#c4c8d0", top: "#a4abb6", near: 25, far: 150 } },
+  banco: { pos: O("calle_uk", 12.5, 1.7, 0.5), look: O("calle_uk", 12.5, 2.0, -8), fov: 44, focus: O("calle_uk", 12.5, 1.2, -6.4), cInf: 7, light: "day", cast: "banco", sunAz: 140, sunEl: 35,
+    fog: { col: "#c4c8d0", top: "#a4abb6", near: 25, far: 150 } },
+  carbon: { pos: O("carbon", -4.5, 2.4, 8.5), look: O("carbon", 2.5, 1.4, -2.5), fov: 44, focus: O("carbon", 0.6, 1.2, -1.2), cInf: 8, light: "day", cast: "carbon", sunAz: 120, sunEl: 20,
+    lightOv: { sunCol: "#dfe6ee", charTint: [0.9, 0.94, 1.0], lit: [1.32, 1.4, 1.55] },
+    fog: { col: "#c9d0cf", top: "#aeb8b8", near: 10, far: 90 } },
+  mansion_fiesta: { pos: O("mansion", -3, 1.8, 22), look: O("mansion", 0, 2.6, 2), fov: 44, focus: O("mansion", 0, 1.2, 10), cInf: 9, light: "golden", cast: "fiesta", sunAz: 130, sunEl: 10,
+    lightOv: NIGHT, fog: { col: "#1c2440", top: "#0b1026", near: 30, far: 160 }, variant: "fiesta" },
+  estudio: { pos: O("leccion", 1.8, 2.2, 5.6), look: O("leccion", -0.4, 1.3, -1.2), fov: 40, focus: O("leccion", -1.0, 1.4, -1.9), cInf: 6, light: "day", cast: "economista", sunAz: 160, sunEl: 60 },
 };
 
 export const SET = ((getInputProps() as { set?: string }).set ?? "calle") as string;
@@ -59,7 +71,9 @@ export const OFFICE_FULL = (getInputProps() as { full?: boolean }).full ?? true;
 /** LF01 timeline clip (inputProps.seg): one storyboard shot on the picked preset. Story frames run at 30 fps from 2025;
  *  the clip composition (LFSeg, 24 fps) maps its frames onto them. dp/dl shift the preset camera/look (metres). */
 export type Move = "static" | "push" | "pull" | "truck" | "crane" | "orbit" | "pan" | "zoom";
-export type Seg = { frames: number; dp?: V3; dl?: V3; fov?: number; move?: Move; amt?: number; ease?: "io" | "out" | "lin"; roll?: number };
+export type Seg = { frames: number; dp?: V3; dl?: V3; fov?: number; move?: Move; amt?: number; ease?: "io" | "out" | "lin"; roll?: number;
+  /** LF02: what the cast does in this clip (cast.ts LF02 section) and whether the lead moves the mouth */
+  act?: string; talk?: boolean };
 export const SEG = (getInputProps() as { seg?: Seg }).seg;
 export const SEG_STORY_FRAMES = SEG ? Math.ceil((SEG.frames * 30) / 24) + 2 : 180;
 const add = (a: V3, b?: V3): V3 => (b ? [a[0] + b[0], a[1] + b[1], a[2] + b[2]] : a);

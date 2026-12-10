@@ -9,6 +9,7 @@ import { beam, bed, rep, ctex, planksHD, beamHD, stoneHD, cobbleHD, grassHD, cha
 import { Pen, fxSign } from "./toon";
 import { buildBoston } from "./boston";
 import { buildOffice, buildLessons, buildPort, buildKitchen, buildMontreal } from "./sets";
+import { buildUK, buildCoal, buildMansionParty } from "./sets3";
 import { buildCell, buildHospital, buildMansion, buildCourt, buildNewsroom, buildStage } from "./sets2";
 import { LF } from "./lf01";
 import { LIGHTS, LOOK, LightPreset } from "./lights";
@@ -226,6 +227,7 @@ export class World {
     buildLessons(R); // LF01 set G
     buildPort(R); buildKitchen(R); buildMontreal(R); // LF01 sets C, D, E
     buildCell(R); buildHospital(R); buildMansion(R); buildCourt(R); buildNewsroom(R); buildStage(R); // LF01 sets F, H, J, K, L
+    buildUK(R); buildCoal(R); buildMansionParty(R); // LF02 sets M, N, H+
 
     // water: its own mesh so the ripples can drift
     // river: depression-angle gradient + sparse marks (textures.md 5.2 #4), sun visibility captured for the bridge shadow

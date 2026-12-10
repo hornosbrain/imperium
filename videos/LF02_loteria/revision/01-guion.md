@@ -2,7 +2,7 @@
 
 Guion: `imperium/guiones/LF02_loteria.md`
 
-- [ ] Guion aprobado por el usuario (cita su confirmación) — PENDIENTE: enviado a Gabi el 10/12/2026
+- [x] Guion aprobado por el usuario: Gabi respondió «Si» el 10/12/2026 a «¿Te sirve el guion así para pasar a la voz y los escenarios?»
 - [x] Tabla de escenas: abajo
 - [x] Lista única de LUGARES: abajo
 - [x] Lista única de OBJETOS y PERSONAJES: abajo

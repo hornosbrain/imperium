@@ -12,11 +12,11 @@ type Line = { t0: number; dur: number };
 export type LF01Props = { clips: Clip[]; cards: Card[]; lines: Line[]; frames: number; audio?: string };
 
 const FPS = 24;
-const clampI = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const clampI = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const isMoney = (t: string) => /\$/.test(t);
 
 /** jump cut: scale toggles at every voice line start inside the clip, 3-frame ease */
-const ClipView: React.FC<{ c: Clip; lines: Line[] }> = ({ c, lines }) => {
+export const ClipView: React.FC<{ c: Clip; lines: Line[] }> = ({ c, lines }) => {
   const f = useCurrentFrame();
   const starts = lines.map((l) => Math.round(l.t0 * FPS) - c.f0).filter((s) => s > 6 && s < c.seg.frames - 6);
   let k = 0, last = -99;
@@ -30,20 +30,20 @@ const ClipView: React.FC<{ c: Clip; lines: Line[] }> = ({ c, lines }) => {
   );
 };
 
-const outline = "0 0 2px #000, 0 4px 18px rgba(0,0,0,.55), 3px 3px 0 #0B0B0C, -3px 3px 0 #0B0B0C, 3px -3px 0 #0B0B0C, -3px -3px 0 #0B0B0C";
+export const outline = "0 0 2px #000, 0 4px 18px rgba(0,0,0,.55), 3px 3px 0 #0B0B0C, -3px 3px 0 #0B0B0C, 3px -3px 0 #0B0B0C, -3px -3px 0 #0B0B0C";
 const LESSON_SUB: Record<string, string> = {
   "LECCIÓN 1": "El dinero sale de crear valor", "LECCIÓN 2": "Más rentabilidad, más riesgo", "LECCIÓN 3": "¿Cabe?",
   "LECCIÓN 4": "Pásalo a un año", "LECCIÓN 5": "Que otros ganen no prueba nada", "LECCIÓN 6": "El lujo prueba que entra dinero, no que se gane",
   "LECCIÓN 7": "La cuenta de la servilleta", "LECCIÓN 8": "¿Y si todos sacan el mismo día?", TEST: "4 preguntas antes de meter dinero",
 };
 
-const Panel: React.FC<{ children: React.ReactNode; dark?: boolean }> = ({ children, dark }) => {
+export const Panel: React.FC<{ children: React.ReactNode; dark?: boolean }> = ({ children, dark }) => {
   const f = useCurrentFrame();
   const a = interpolate(f, [0, 6], [0, 1], clampI);
   return <AbsoluteFill style={{ background: dark ? `rgba(11,11,12,${0.86 * a})` : `rgba(11,11,12,${0.55 * a})`, justifyContent: "center", alignItems: "center", opacity: a }}>{children}</AbsoluteFill>;
 };
 
-const CardView: React.FC<{ c: Card }> = ({ c }) => {
+export const CardView: React.FC<{ c: Card }> = ({ c }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
   const pop = spring({ frame: f, fps, config: { damping: 12, stiffness: 180 } });
   const out = interpolate(f, [c.frames - 5, c.frames], [1, 0], clampI);

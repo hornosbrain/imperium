@@ -3,6 +3,7 @@ import React from "react";
 import { Composition, registerRoot } from "remotion";
 import { BridgeShort, BRIDGE_FRAMES, LFSeg } from "./Bridge";
 import { LF01Edit, LF01_TAIL, type LF01Props } from "./LF01Edit";
+import { LF02Edit, LF02_TAIL, type LF02Props } from "./LF02Edit";
 
 const Root: React.FC = () => (
   <>
@@ -12,6 +13,9 @@ const Root: React.FC = () => (
     <Composition id="LF01" component={LF01Edit as React.FC<any>} durationInFrames={48} fps={24} width={1920} height={1080}
       defaultProps={{ clips: [], cards: [], lines: [], frames: 48 } as LF01Props}
       calculateMetadata={({ props }) => ({ durationInFrames: (props as LF01Props).frames + LF01_TAIL })} />
+    <Composition id="LF02" component={LF02Edit as React.FC<any>} durationInFrames={48} fps={24} width={1920} height={1080}
+      defaultProps={{ clips: [], cards: [], lines: [], frames: 48 } as LF02Props}
+      calculateMetadata={({ props }) => ({ durationInFrames: (props as LF02Props).frames + LF02_TAIL })} />
     <Composition id="BridgeH" component={BridgeShort} durationInFrames={BRIDGE_FRAMES} fps={30} width={1920} height={1080} />
   </>
 );

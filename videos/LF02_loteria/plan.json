@@ -1,0 +1,1900 @@
+{
+ "fps": 24,
+ "frames": 6108,
+ "clips": [
+  {
+   "id": "000",
+   "line": "S0_00",
+   "f0": 0,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 103,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 14,
+    "act": "win",
+    "dp": [
+     4.9,
+     -0.2,
+     4.2
+    ],
+    "dl": [
+     -0.6,
+     0.1,
+     0.0
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "001",
+   "line": "S0_01",
+   "f0": 103,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 84,
+    "move": "truck",
+    "ease": "io",
+    "amt": 1.2,
+    "act": "win",
+    "dp": [
+     3.3,
+     -1.35,
+     2.4
+    ],
+    "dl": [
+     0.8,
+     0.3,
+     0.6
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "002",
+   "line": "S0_02",
+   "f0": 187,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 77,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.18,
+    "act": "hang",
+    "dp": [
+     5.1,
+     -0.3,
+     3.6
+    ],
+    "dl": [
+     -0.2,
+     0.4,
+     -0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "003",
+   "line": "S0_02",
+   "f0": 264,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 76,
+    "move": "truck",
+    "ease": "io",
+    "amt": 2.0,
+    "act": "hang",
+    "dp": [
+     -4.5,
+     0.8,
+     1.7
+    ],
+    "dl": [
+     2.8,
+     0.2,
+     0.1
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "004",
+   "line": "S0_03",
+   "f0": 340,
+   "set": "estudio",
+   "seg": {
+    "frames": 91,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 12,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "005",
+   "line": "S0_04",
+   "f0": 431,
+   "set": "estudio",
+   "seg": {
+    "frames": 73,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15
+   }
+  },
+  {
+   "id": "006",
+   "line": "S0_05",
+   "f0": 504,
+   "set": "estudio",
+   "seg": {
+    "frames": 82,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "point",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "007",
+   "line": "S0_05",
+   "f0": 586,
+   "set": "estudio",
+   "seg": {
+    "frames": 83,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10,
+    "act": "point",
+    "talk": true
+   }
+  },
+  {
+   "id": "008",
+   "line": "S0_06",
+   "f0": 669,
+   "set": "estudio",
+   "seg": {
+    "frames": 102,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.18,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "009",
+   "line": "S0_06",
+   "f0": 771,
+   "set": "estudio",
+   "seg": {
+    "frames": 102,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10
+   }
+  },
+  {
+   "id": "010",
+   "line": "S1_00",
+   "f0": 873,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 80,
+    "move": "truck",
+    "ease": "io",
+    "amt": 2.5,
+    "act": "walk",
+    "dp": [
+     0.0,
+     0.0,
+     4.0
+    ],
+    "dl": [
+     -2.0,
+     0.0,
+     3.0
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "011",
+   "line": "S1_01",
+   "f0": 953,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 75,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "stand",
+    "talk": true,
+    "dp": [
+     4.9,
+     -0.2,
+     4.2
+    ],
+    "dl": [
+     -0.6,
+     0.1,
+     0.0
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "012",
+   "line": "S1_01",
+   "f0": 1028,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 75,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10,
+    "act": "stand",
+    "dp": [
+     -4.5,
+     0.8,
+     1.7
+    ],
+    "dl": [
+     2.8,
+     0.2,
+     0.1
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "013",
+   "line": "S1_02",
+   "f0": 1103,
+   "set": "banco",
+   "seg": {
+    "frames": 57,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.2,
+    "act": "stand",
+    "dp": [
+     -0.3,
+     -0.2,
+     -3.9
+    ],
+    "dl": [
+     0.3,
+     -0.5,
+     1.4
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "014",
+   "line": "S1_03",
+   "f0": 1160,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 82,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 12,
+    "act": "win",
+    "dp": [
+     4.9,
+     -0.2,
+     4.2
+    ],
+    "dl": [
+     -0.6,
+     0.1,
+     0.0
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "015",
+   "line": "S1_03",
+   "f0": 1242,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 81,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "win",
+    "dp": [
+     3.3,
+     -1.35,
+     2.4
+    ],
+    "dl": [
+     0.8,
+     0.3,
+     0.6
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "016",
+   "line": "S1_04",
+   "f0": 1323,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 60,
+    "move": "crane",
+    "ease": "out",
+    "amt": 2.0,
+    "act": "party"
+   }
+  },
+  {
+   "id": "017",
+   "line": "S1_05",
+   "f0": 1383,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 76,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 14,
+    "act": "party",
+    "dp": [
+     3.6,
+     -0.2,
+     -7.8
+    ],
+    "dl": [
+     0,
+     -1.1,
+     7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "018",
+   "line": "S1_06",
+   "f0": 1459,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 124,
+    "move": "truck",
+    "ease": "io",
+    "amt": 2.0,
+    "act": "crowd",
+    "dp": [
+     2,
+     0.0,
+     -8
+    ],
+    "dl": [
+     0,
+     -0.4,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "019",
+   "line": "S1_07",
+   "f0": 1583,
+   "set": "estudio",
+   "seg": {
+    "frames": 75,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "020",
+   "line": "S1_07",
+   "f0": 1658,
+   "set": "estudio",
+   "seg": {
+    "frames": 76,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10
+   }
+  },
+  {
+   "id": "021",
+   "line": "S1_08",
+   "f0": 1734,
+   "set": "estudio",
+   "seg": {
+    "frames": 80,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 12,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "022",
+   "line": "S1_08",
+   "f0": 1814,
+   "set": "estudio",
+   "seg": {
+    "frames": 80,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "023",
+   "line": "S1_09",
+   "f0": 1894,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 51,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.2,
+    "act": "empty"
+   }
+  },
+  {
+   "id": "024",
+   "line": "S1_10",
+   "f0": 1945,
+   "set": "calle_uk",
+   "seg": {
+    "frames": 79,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "hang",
+    "dp": [
+     5.1,
+     -0.3,
+     3.6
+    ],
+    "dl": [
+     -0.2,
+     0.4,
+     -0.3
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "025",
+   "line": "S1_10",
+   "f0": 2024,
+   "set": "carbon",
+   "seg": {
+    "frames": 78,
+    "move": "truck",
+    "ease": "io",
+    "amt": 1.5,
+    "act": "carry",
+    "dp": [
+     3.0,
+     -0.4,
+     -4.0
+    ],
+    "dl": [
+     -2.0,
+     -0.1,
+     1.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "026",
+   "line": "S1_11",
+   "f0": 2102,
+   "set": "carbon",
+   "seg": {
+    "frames": 86,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "stand",
+    "talk": true,
+    "dp": [
+     4.1,
+     -0.9,
+     -6.7
+    ],
+    "dl": [
+     -1.9,
+     0.0,
+     1.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "027",
+   "line": "S1_12",
+   "f0": 2188,
+   "set": "carbon",
+   "seg": {
+    "frames": 87,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10,
+    "act": "stand"
+   }
+  },
+  {
+   "id": "028",
+   "line": "S2_00",
+   "f0": 2275,
+   "set": "estudio",
+   "seg": {
+    "frames": 117,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "point",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "029",
+   "line": "S2_01",
+   "f0": 2392,
+   "set": "estudio",
+   "seg": {
+    "frames": 79,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10,
+    "act": "point",
+    "talk": true
+   }
+  },
+  {
+   "id": "030",
+   "line": "S2_01",
+   "f0": 2471,
+   "set": "estudio",
+   "seg": {
+    "frames": 78,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "stand",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "031",
+   "line": "S2_02",
+   "f0": 2549,
+   "set": "estudio",
+   "seg": {
+    "frames": 54,
+    "move": "pan",
+    "ease": "io",
+    "amt": 6,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "032",
+   "line": "S2_03",
+   "f0": 2603,
+   "set": "estudio",
+   "seg": {
+    "frames": 124,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -12
+   }
+  },
+  {
+   "id": "033",
+   "line": "S2_04",
+   "f0": 2727,
+   "set": "estudio",
+   "seg": {
+    "frames": 74,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "034",
+   "line": "S2_04",
+   "f0": 2801,
+   "set": "estudio",
+   "seg": {
+    "frames": 73,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10
+   }
+  },
+  {
+   "id": "035",
+   "line": "S2_05",
+   "f0": 2874,
+   "set": "estudio",
+   "seg": {
+    "frames": 126,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "036",
+   "line": "S2_06",
+   "f0": 3000,
+   "set": "estudio",
+   "seg": {
+    "frames": 97,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "037",
+   "line": "S2_07",
+   "f0": 3097,
+   "set": "estudio",
+   "seg": {
+    "frames": 79,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "point",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "038",
+   "line": "S2_08",
+   "f0": 3176,
+   "set": "estudio",
+   "seg": {
+    "frames": 102,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 12,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "039",
+   "line": "S2_08",
+   "f0": 3278,
+   "set": "estudio",
+   "seg": {
+    "frames": 101,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "040",
+   "line": "S2_09",
+   "f0": 3379,
+   "set": "estudio",
+   "seg": {
+    "frames": 73,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -12,
+    "act": "stand",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "041",
+   "line": "S2_09",
+   "f0": 3452,
+   "set": "estudio",
+   "seg": {
+    "frames": 74,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "042",
+   "line": "S3_00",
+   "f0": 3526,
+   "set": "estudio",
+   "seg": {
+    "frames": 68,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "043",
+   "line": "S3_01",
+   "f0": 3594,
+   "set": "estudio",
+   "seg": {
+    "frames": 34,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.1
+   }
+  },
+  {
+   "id": "044",
+   "line": "S3_02",
+   "f0": 3628,
+   "set": "estudio",
+   "seg": {
+    "frames": 78,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "point",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "045",
+   "line": "S3_02",
+   "f0": 3706,
+   "set": "estudio",
+   "seg": {
+    "frames": 78,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10,
+    "act": "point",
+    "talk": true
+   }
+  },
+  {
+   "id": "046",
+   "line": "S3_03",
+   "f0": 3784,
+   "set": "estudio",
+   "seg": {
+    "frames": 87,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "047",
+   "line": "S3_04",
+   "f0": 3871,
+   "set": "estudio",
+   "seg": {
+    "frames": 96,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10
+   }
+  },
+  {
+   "id": "048",
+   "line": "S3_05",
+   "f0": 3967,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 101,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "party",
+    "dp": [
+     3.6,
+     -0.2,
+     -7.8
+    ],
+    "dl": [
+     0,
+     -1.1,
+     7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "049",
+   "line": "S3_05",
+   "f0": 4068,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 101,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10,
+    "act": "party",
+    "dp": [
+     2,
+     0.0,
+     -8
+    ],
+    "dl": [
+     0,
+     -0.4,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "050",
+   "line": "S3_06",
+   "f0": 4169,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 59,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.2,
+    "act": "party",
+    "dp": [
+     3.6,
+     -0.2,
+     -7.8
+    ],
+    "dl": [
+     0,
+     -1.1,
+     7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "051",
+   "line": "S3_07",
+   "f0": 4228,
+   "set": "estudio",
+   "seg": {
+    "frames": 119,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "052",
+   "line": "S3_08",
+   "f0": 4347,
+   "set": "estudio",
+   "seg": {
+    "frames": 87,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12
+   }
+  },
+  {
+   "id": "053",
+   "line": "S4_00",
+   "f0": 4434,
+   "set": "estudio",
+   "seg": {
+    "frames": 90,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "054",
+   "line": "S4_01",
+   "f0": 4524,
+   "set": "estudio",
+   "seg": {
+    "frames": 102,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -12
+   }
+  },
+  {
+   "id": "055",
+   "line": "S4_01",
+   "f0": 4626,
+   "set": "estudio",
+   "seg": {
+    "frames": 102,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "point",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "056",
+   "line": "S4_02",
+   "f0": 4728,
+   "set": "estudio",
+   "seg": {
+    "frames": 48,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.15,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "057",
+   "line": "S4_03",
+   "f0": 4776,
+   "set": "estudio",
+   "seg": {
+    "frames": 66,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10
+   }
+  },
+  {
+   "id": "058",
+   "line": "S4_03",
+   "f0": 4842,
+   "set": "estudio",
+   "seg": {
+    "frames": 66,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "059",
+   "line": "S4_04",
+   "f0": 4908,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 67,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 12,
+    "act": "party",
+    "dp": [
+     3.6,
+     -0.2,
+     -7.8
+    ],
+    "dl": [
+     0,
+     -1.1,
+     7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "060",
+   "line": "S4_04",
+   "f0": 4975,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 67,
+    "move": "pull",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "empty"
+   }
+  },
+  {
+   "id": "061",
+   "line": "S4_05",
+   "f0": 5042,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 93,
+    "move": "truck",
+    "ease": "io",
+    "amt": 2.0,
+    "act": "party",
+    "dp": [
+     2,
+     0.0,
+     -8
+    ],
+    "dl": [
+     0,
+     -0.4,
+     0
+    ],
+    "fov": 44
+   }
+  },
+  {
+   "id": "062",
+   "line": "S4_05",
+   "f0": 5135,
+   "set": "mansion_fiesta",
+   "seg": {
+    "frames": 93,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "party"
+   }
+  },
+  {
+   "id": "063",
+   "line": "S4_06",
+   "f0": 5228,
+   "set": "estudio",
+   "seg": {
+    "frames": 86,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "point",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "064",
+   "line": "S4_06",
+   "f0": 5314,
+   "set": "estudio",
+   "seg": {
+    "frames": 86,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10,
+    "dp": [
+     -1.3,
+     1.2,
+     -2.4
+    ],
+    "dl": [
+     0.4,
+     -0.4,
+     1.0
+    ],
+    "fov": 40
+   }
+  },
+  {
+   "id": "065",
+   "line": "S4_07",
+   "f0": 5400,
+   "set": "estudio",
+   "seg": {
+    "frames": 110,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -10
+   }
+  },
+  {
+   "id": "066",
+   "line": "S4_07",
+   "f0": 5510,
+   "set": "estudio",
+   "seg": {
+    "frames": 110,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.12,
+    "act": "stand",
+    "talk": true,
+    "dp": [
+     -2.0,
+     -0.5,
+     -4.0
+    ],
+    "dl": [
+     -0.6,
+     0.3,
+     -0.7
+    ],
+    "fov": 38
+   }
+  },
+  {
+   "id": "067",
+   "line": "S5_00",
+   "f0": 5620,
+   "set": "carbon",
+   "seg": {
+    "frames": 57,
+    "move": "truck",
+    "ease": "io",
+    "amt": 1.5,
+    "act": "carry",
+    "dp": [
+     3.0,
+     -0.4,
+     -4.0
+    ],
+    "dl": [
+     -2.0,
+     -0.1,
+     1.5
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "id": "068",
+   "line": "S5_00",
+   "f0": 5677,
+   "set": "carbon",
+   "seg": {
+    "frames": 58,
+    "move": "push",
+    "ease": "io",
+    "amt": 0.15,
+    "act": "stand",
+    "talk": true,
+    "dp": [
+     4.1,
+     -0.9,
+     -6.7
+    ],
+    "dl": [
+     -1.9,
+     0.0,
+     1.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "069",
+   "line": "S5_01",
+   "f0": 5735,
+   "set": "carbon",
+   "seg": {
+    "frames": 90,
+    "move": "orbit",
+    "ease": "io",
+    "amt": 10,
+    "act": "stand"
+   }
+  },
+  {
+   "id": "070",
+   "line": "S5_02",
+   "f0": 5825,
+   "set": "carbon",
+   "seg": {
+    "frames": 119,
+    "move": "pull",
+    "ease": "lin",
+    "amt": 0.25,
+    "act": "stand"
+   }
+  },
+  {
+   "id": "071",
+   "line": "S5_03",
+   "f0": 5944,
+   "set": "carbon",
+   "seg": {
+    "frames": 82,
+    "move": "orbit",
+    "ease": "io",
+    "amt": -12,
+    "act": "stand",
+    "dp": [
+     4.1,
+     -0.9,
+     -6.7
+    ],
+    "dl": [
+     -1.9,
+     0.0,
+     1.3
+    ],
+    "fov": 36
+   }
+  },
+  {
+   "id": "072",
+   "line": "S5_03",
+   "f0": 6026,
+   "set": "carbon",
+   "seg": {
+    "frames": 82,
+    "move": "crane",
+    "ease": "out",
+    "amt": 1.5,
+    "act": "stand"
+   }
+  }
+ ],
+ "cards": [
+  {
+   "line": "S0_00",
+   "f0": 0,
+   "frames": 96,
+   "kind": "ticket",
+   "text": ""
+  },
+  {
+   "line": "S0_00",
+   "f0": 48,
+   "frames": 53,
+   "kind": "cap",
+   "text": "*9,7 millones* a los 19 años"
+  },
+  {
+   "line": "S0_01",
+   "f0": 103,
+   "frames": 82,
+   "kind": "cheque",
+   "text": ""
+  },
+  {
+   "line": "S0_02",
+   "f0": 192,
+   "frames": 53,
+   "kind": "place",
+   "text": "8 AÑOS DESPUÉS · 2010"
+  },
+  {
+   "line": "S0_02",
+   "f0": 250,
+   "frames": 77,
+   "kind": "counter",
+   "text": ""
+  },
+  {
+   "line": "S0_02",
+   "f0": 269,
+   "frames": 58,
+   "kind": "cap",
+   "text": "de millonario a *cero*"
+  },
+  {
+   "line": "S0_03",
+   "f0": 340,
+   "frames": 158,
+   "kind": "pct70",
+   "text": ""
+  },
+  {
+   "line": "S0_05",
+   "f0": 504,
+   "frames": 58,
+   "kind": "pct70",
+   "text": "crack"
+  },
+  {
+   "line": "S0_05",
+   "f0": 566,
+   "frames": 91,
+   "kind": "cap",
+   "text": "lo de verdad es *más raro*"
+  },
+  {
+   "line": "S0_06",
+   "f0": 683,
+   "frames": 168,
+   "kind": "icons3",
+   "text": "PAGA EXTRA|HACIENDA|HERENCIA"
+  },
+  {
+   "line": "S1_00",
+   "f0": 878,
+   "frames": 62,
+   "kind": "place",
+   "text": "MICKEY · NORFOLK, INGLATERRA"
+  },
+  {
+   "line": "S1_01",
+   "f0": 953,
+   "frames": 48,
+   "kind": "place",
+   "text": "2002"
+  },
+  {
+   "line": "S1_01",
+   "f0": 1011,
+   "frames": 77,
+   "kind": "big",
+   "text": "SIN CUENTA EN EL BANCO"
+  },
+  {
+   "line": "S1_02",
+   "f0": 1124,
+   "frames": 31,
+   "kind": "stamp",
+   "text": "RECHAZADO"
+  },
+  {
+   "line": "S1_03",
+   "f0": 1175,
+   "frames": 106,
+   "kind": "gifts",
+   "text": "MADRE|TÍA|HERMANA"
+  },
+  {
+   "line": "S1_03",
+   "f0": 1223,
+   "frames": 86,
+   "kind": "cap",
+   "text": "*3 millones* regalados"
+  },
+  {
+   "line": "S1_04",
+   "f0": 1332,
+   "frames": 48,
+   "kind": "big",
+   "text": "£9,7 M → £6,7 M"
+  },
+  {
+   "line": "S1_05",
+   "f0": 1383,
+   "frames": 72,
+   "kind": "pops",
+   "text": "CASAS|COCHES|JOYAS|FIESTAS"
+  },
+  {
+   "line": "S1_06",
+   "f0": 1469,
+   "frames": 106,
+   "kind": "friends",
+   "text": ""
+  },
+  {
+   "line": "S1_07",
+   "f0": 1592,
+   "frames": 139,
+   "kind": "hucha",
+   "text": ""
+  },
+  {
+   "line": "S1_08",
+   "f0": 1734,
+   "frames": 151,
+   "kind": "hucha",
+   "text": "rota"
+  },
+  {
+   "line": "S1_09",
+   "f0": 1899,
+   "frames": 38,
+   "kind": "big",
+   "text": "TAMBIÉN SE ACABA"
+  },
+  {
+   "line": "S1_10",
+   "f0": 1945,
+   "frames": 38,
+   "kind": "place",
+   "text": "2010"
+  },
+  {
+   "line": "S1_10",
+   "f0": 2022,
+   "frames": 58,
+   "kind": "place",
+   "text": "ESCOCIA"
+  },
+  {
+   "line": "S1_11",
+   "f0": 2117,
+   "frames": 62,
+   "kind": "cap",
+   "text": "dice que es más *feliz*"
+  },
+  {
+   "line": "S1_12",
+   "f0": 2193,
+   "frames": 60,
+   "kind": "big",
+   "text": "¿ES LO NORMAL?"
+  },
+  {
+   "line": "S2_00",
+   "f0": 2275,
+   "frames": 110,
+   "kind": "news",
+   "text": ""
+  },
+  {
+   "line": "S2_01",
+   "f0": 2392,
+   "frames": 86,
+   "kind": "news",
+   "text": "stamp"
+  },
+  {
+   "line": "S2_01",
+   "f0": 2474,
+   "frames": 67,
+   "kind": "cap",
+   "text": "el 70 % *no existe*"
+  },
+  {
+   "line": "S2_02",
+   "f0": 2551,
+   "frames": 48,
+   "kind": "big",
+   "text": "DATOS DE VERDAD"
+  },
+  {
+   "line": "S2_03",
+   "f0": 2603,
+   "frames": 120,
+   "kind": "florida",
+   "text": ""
+  },
+  {
+   "line": "S2_04",
+   "f0": 2732,
+   "frames": 134,
+   "kind": "compare",
+   "text": "GANARON POCO|50.000–150.000 $"
+  },
+  {
+   "line": "S2_05",
+   "f0": 2874,
+   "frames": 216,
+   "kind": "chart",
+   "text": ""
+  },
+  {
+   "line": "S2_07",
+   "f0": 3097,
+   "frames": 72,
+   "kind": "cap",
+   "text": "no evitó la ruina: la *retrasó*"
+  },
+  {
+   "line": "S2_08",
+   "f0": 3176,
+   "frames": 197,
+   "kind": "split",
+   "text": ""
+  },
+  {
+   "line": "S2_09",
+   "f0": 3418,
+   "frames": 86,
+   "kind": "cap",
+   "text": "el problema está en la *cabeza*"
+  },
+  {
+   "line": "S3_00",
+   "f0": 3526,
+   "frames": 101,
+   "kind": "head",
+   "text": "boxes"
+  },
+  {
+   "line": "S3_02",
+   "f0": 3628,
+   "frames": 72,
+   "kind": "cap",
+   "text": "contabilidad *mental*"
+  },
+  {
+   "line": "S3_02",
+   "f0": 3700,
+   "frames": 77,
+   "kind": "place",
+   "text": "RICHARD THALER · NOBEL 2017"
+  },
+  {
+   "line": "S3_03",
+   "f0": 3784,
+   "frames": 84,
+   "kind": "head",
+   "text": "sweat"
+  },
+  {
+   "line": "S3_04",
+   "f0": 3871,
+   "frames": 94,
+   "kind": "head",
+   "text": "gift"
+  },
+  {
+   "line": "S3_05",
+   "f0": 3971,
+   "frames": 187,
+   "kind": "chips",
+   "text": ""
+  },
+  {
+   "line": "S3_06",
+   "f0": 4169,
+   "frames": 55,
+   "kind": "big",
+   "text": "CON MILLONES"
+  },
+  {
+   "line": "S3_07",
+   "f0": 4228,
+   "frames": 118,
+   "kind": "head",
+   "text": "env"
+  },
+  {
+   "line": "S3_08",
+   "f0": 4347,
+   "frames": 86,
+   "kind": "head",
+   "text": "gone"
+  },
+  {
+   "line": "S4_00",
+   "f0": 4434,
+   "frames": 43,
+   "kind": "regla",
+   "text": "REGLA 1"
+  },
+  {
+   "line": "S4_00",
+   "f0": 4478,
+   "frames": 46,
+   "kind": "safe",
+   "text": ""
+  },
+  {
+   "line": "S4_01",
+   "f0": 4524,
+   "frames": 202,
+   "kind": "safe",
+   "text": ""
+  },
+  {
+   "line": "S4_01",
+   "f0": 4538,
+   "frames": 72,
+   "kind": "cap",
+   "text": "*aparca* antes de gastar"
+  },
+  {
+   "line": "S4_02",
+   "f0": 4728,
+   "frames": 48,
+   "kind": "head",
+   "text": "convert"
+  },
+  {
+   "line": "S4_03",
+   "f0": 4776,
+   "frames": 43,
+   "kind": "regla",
+   "text": "REGLA 2"
+  },
+  {
+   "line": "S4_03",
+   "f0": 4819,
+   "frames": 86,
+   "kind": "balance",
+   "text": ""
+  },
+  {
+   "line": "S4_04",
+   "f0": 4908,
+   "frames": 62,
+   "kind": "big",
+   "text": "NO FUE UNA FIESTA"
+  },
+  {
+   "line": "S4_04",
+   "f0": 4970,
+   "frames": 67,
+   "kind": "big",
+   "text": "FUE CADA MES"
+  },
+  {
+   "line": "S4_05",
+   "f0": 5042,
+   "frames": 182,
+   "kind": "bills",
+   "text": "CASA|COCHES|GENTE"
+  },
+  {
+   "line": "S4_05",
+   "f0": 5128,
+   "frames": 91,
+   "kind": "cap",
+   "text": "*una vez* no paga *cada mes*"
+  },
+  {
+   "line": "S4_06",
+   "f0": 5228,
+   "frames": 43,
+   "kind": "regla",
+   "text": "REGLA 3"
+  },
+  {
+   "line": "S4_06",
+   "f0": 5271,
+   "frames": 120,
+   "kind": "machines",
+   "text": ""
+  },
+  {
+   "line": "S4_07",
+   "f0": 5400,
+   "frames": 202,
+   "kind": "machines",
+   "text": ""
+  },
+  {
+   "line": "S5_00",
+   "f0": 5673,
+   "frames": 58,
+   "kind": "cap",
+   "text": "más feliz cargando *carbón*"
+  },
+  {
+   "line": "S5_01",
+   "f0": 5749,
+   "frames": 67,
+   "kind": "cap",
+   "text": "no fue *mala suerte*"
+  },
+  {
+   "line": "S5_02",
+   "f0": 5825,
+   "frames": 115,
+   "kind": "kicker",
+   "text": "La lotería no cambia quién eres. Solo te da más dinero para demostrarlo."
+  },
+  {
+   "line": "S5_03",
+   "f0": 5958,
+   "frames": 130,
+   "kind": "big",
+   "text": "SUSCRÍBETE"
+  }
+ ]
+}

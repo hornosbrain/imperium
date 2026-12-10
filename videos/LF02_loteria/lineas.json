@@ -1,0 +1,359 @@
+[
+ {
+  "id": "S0_00",
+  "sec": 0,
+  "text": "Diecinueve años. Nueve coma siete millones de libras.",
+  "t0": 0.0,
+  "dur": 4.0
+ },
+ {
+  "id": "S0_01",
+  "sec": 0,
+  "text": "Le toca la lotería a un chaval que recoge basura en Inglaterra.",
+  "t0": 4.3,
+  "dur": 3.206
+ },
+ {
+  "id": "S0_02",
+  "sec": 0,
+  "text": "Ocho años después, pide que le devuelvan su trabajo. Recogiendo basura.",
+  "t0": 7.806,
+  "dur": 6.048
+ },
+ {
+  "id": "S0_03",
+  "sec": 0,
+  "text": "Dicen que a casi todos los que ganan la lotería les pasa lo mismo.",
+  "t0": 14.153,
+  "dur": 3.509
+ },
+ {
+  "id": "S0_04",
+  "sec": 0,
+  "text": "Que el setenta por ciento acaba arruinado.",
+  "t0": 17.962,
+  "dur": 2.731
+ },
+ {
+  "id": "S0_05",
+  "sec": 0,
+  "text": "Ese dato es mentira. Lo que pasa de verdad es más raro… y te afecta aunque nunca juegues.",
+  "t0": 20.993,
+  "dur": 6.582
+ },
+ {
+  "id": "S0_06",
+  "sec": 0,
+  "text": "Porque lo que le pasó a este chaval le pasa a tu paga extra, a tu devolución de Hacienda y a cualquier dinero que te llegue de golpe.",
+  "t0": 27.875,
+  "dur": 7.595
+ },
+ {
+  "id": "S1_00",
+  "sec": 1,
+  "text": "Se llama Michael Carroll. Le llaman Mickey.",
+  "t0": 36.37,
+  "dur": 3.04
+ },
+ {
+  "id": "S1_01",
+  "sec": 1,
+  "text": "Es 2002. Trabaja a media jornada en la basura y ni siquiera tiene cuenta en el banco.",
+  "t0": 39.71,
+  "dur": 5.934
+ },
+ {
+  "id": "S1_02",
+  "sec": 1,
+  "text": "Un banco de lujo se la niega.",
+  "t0": 45.944,
+  "dur": 2.109
+ },
+ {
+  "id": "S1_03",
+  "sec": 1,
+  "text": "Lo primero que hace es generoso: le regala un millón a su madre, uno a su tía y otro a su hermana.",
+  "t0": 48.353,
+  "dur": 6.457
+ },
+ {
+  "id": "S1_04",
+  "sec": 1,
+  "text": "Luego llega lo que todos imaginamos.",
+  "t0": 55.11,
+  "dur": 2.203
+ },
+ {
+  "id": "S1_05",
+  "sec": 1,
+  "text": "Casas, coches, joyas, fiestas.",
+  "t0": 57.613,
+  "dur": 2.884
+ },
+ {
+  "id": "S1_06",
+  "sec": 1,
+  "text": "Y gente. Muchísima gente nueva que de repente le quiere mucho.",
+  "t0": 60.797,
+  "dur": 4.851
+ },
+ {
+  "id": "S1_07",
+  "sec": 1,
+  "text": "Hasta hace algo sensato: mete casi cuatro millones en un bono que le paga una renta cada mes.",
+  "t0": 65.947,
+  "dur": 5.985
+ },
+ {
+  "id": "S1_08",
+  "sec": 1,
+  "text": "Pero el dinero suelto se acaba tan rápido que, según él, en menos de un año ya vive de esa renta.",
+  "t0": 72.233,
+  "dur": 6.379
+ },
+ {
+  "id": "S1_09",
+  "sec": 1,
+  "text": "Y la renta tampoco aguanta.",
+  "t0": 78.912,
+  "dur": 1.849
+ },
+ {
+  "id": "S1_10",
+  "sec": 1,
+  "text": "En 2010 vuelve a la basura. Años después, reparte sacos de carbón en Escocia.",
+  "t0": 81.061,
+  "dur": 6.227
+ },
+ {
+  "id": "S1_11",
+  "sec": 1,
+  "text": "Y lo más raro: dice que ahora es más feliz.",
+  "t0": 87.588,
+  "dur": 3.268
+ },
+ {
+  "id": "S1_12",
+  "sec": 1,
+  "text": "Vale. Un caso. ¿Pero es lo normal?",
+  "t0": 91.156,
+  "dur": 2.72
+ },
+ {
+  "id": "S2_00",
+  "sec": 2,
+  "text": "El famoso setenta por ciento sale en artículos desde hace veinte años.",
+  "t0": 94.776,
+  "dur": 4.603
+ },
+ {
+  "id": "S2_01",
+  "sec": 2,
+  "text": "La organización a la que se lo atribuyen dijo en 2018 que no es suyo y que no lo puede confirmar.",
+  "t0": 99.679,
+  "dur": 6.222
+ },
+ {
+  "id": "S2_02",
+  "sec": 2,
+  "text": "Así que vamos a los datos de verdad.",
+  "t0": 106.202,
+  "dur": 1.975
+ },
+ {
+  "id": "S2_03",
+  "sec": 2,
+  "text": "En Florida, unos economistas siguieron a unos treinta y cinco mil ganadores de lotería.",
+  "t0": 108.476,
+  "dur": 4.844
+ },
+ {
+  "id": "S2_04",
+  "sec": 2,
+  "text": "Compararon a los que ganaron poco con los que ganaron entre cincuenta mil y ciento cincuenta mil dólares.",
+  "t0": 113.621,
+  "dur": 5.848
+ },
+ {
+  "id": "S2_05",
+  "sec": 2,
+  "text": "Los primeros años, los que ganaron mucho se arruinan la mitad que los demás.",
+  "t0": 119.768,
+  "dur": 4.948
+ },
+ {
+  "id": "S2_06",
+  "sec": 2,
+  "text": "Pero a los cinco años, se han arruinado igual que los que ganaron poco.",
+  "t0": 125.017,
+  "dur": 3.715
+ },
+ {
+  "id": "S2_07",
+  "sec": 2,
+  "text": "El dinero no les salvó. Solo les compró tiempo.",
+  "t0": 129.032,
+  "dur": 2.999
+ },
+ {
+  "id": "S2_08",
+  "sec": 2,
+  "text": "Y en Suecia, otro estudio encontró lo contrario: la mayoría de los ganadores conserva buena parte del dinero años después.",
+  "t0": 132.33,
+  "dur": 8.173
+ },
+ {
+  "id": "S2_09",
+  "sec": 2,
+  "text": "Entonces el problema no es el dinero. Es lo que hay en la cabeza del que lo recibe.",
+  "t0": 140.803,
+  "dur": 5.201
+ },
+ {
+  "id": "S3_00",
+  "sec": 3,
+  "text": "Tu cerebro no trata todo el dinero igual.",
+  "t0": 146.904,
+  "dur": 2.551
+ },
+ {
+  "id": "S3_01",
+  "sec": 3,
+  "text": "Lo mete en cajas.",
+  "t0": 149.756,
+  "dur": 1.096
+ },
+ {
+  "id": "S3_02",
+  "sec": 3,
+  "text": "Los economistas lo llaman contabilidad mental. Richard Thaler ganó un Nobel en parte por estudiarlo.",
+  "t0": 151.151,
+  "dur": 6.223
+ },
+ {
+  "id": "S3_03",
+  "sec": 3,
+  "text": "El dinero que te costó sudar va a una caja con candado.",
+  "t0": 157.675,
+  "dur": 3.314
+ },
+ {
+  "id": "S3_04",
+  "sec": 3,
+  "text": "El que te llega de golpe va a otra caja. Una sin tapa.",
+  "t0": 161.289,
+  "dur": 3.69
+ },
+ {
+  "id": "S3_05",
+  "sec": 3,
+  "text": "En los casinos lo llaman «jugar con el dinero de la casa»: como no sientes que sea tuyo, arriesgas más y gastas más.",
+  "t0": 165.279,
+  "dur": 8.128
+ },
+ {
+  "id": "S3_06",
+  "sec": 3,
+  "text": "A Mickey le pasó con millones.",
+  "t0": 173.706,
+  "dur": 2.162
+ },
+ {
+  "id": "S3_07",
+  "sec": 3,
+  "text": "A ti te pasa con la paga extra, con la devolución de Hacienda o con una herencia.",
+  "t0": 176.169,
+  "dur": 4.674
+ },
+ {
+  "id": "S3_08",
+  "sec": 3,
+  "text": "Desaparece rápido y no sabes muy bien en qué.",
+  "t0": 181.143,
+  "dur": 2.72
+ },
+ {
+  "id": "S4_00",
+  "sec": 4,
+  "text": "Regla uno: aparca el dinero antes de tocarlo.",
+  "t0": 184.763,
+  "dur": 3.44
+ },
+ {
+  "id": "S4_01",
+  "sec": 4,
+  "text": "Mételo en una cuenta aparte y no decidas nada en caliente. Unas semanas con un premio pequeño, unos meses con uno grande.",
+  "t0": 188.503,
+  "dur": 8.204
+ },
+ {
+  "id": "S4_02",
+  "sec": 4,
+  "text": "Que deje de sentirse regalado.",
+  "t0": 197.007,
+  "dur": 1.69
+ },
+ {
+  "id": "S4_03",
+  "sec": 4,
+  "text": "Regla dos: el dinero que llega una vez nunca paga gastos que se repiten.",
+  "t0": 198.998,
+  "dur": 5.194
+ },
+ {
+  "id": "S4_04",
+  "sec": 4,
+  "text": "Mickey no se arruinó por una fiesta. Se arruinó por una vida que costaba cada mes.",
+  "t0": 204.492,
+  "dur": 5.274
+ },
+ {
+  "id": "S4_05",
+  "sec": 4,
+  "text": "Una casa más grande, un coche más caro, gente a la que mantener: eso no se paga una vez, se paga siempre.",
+  "t0": 210.066,
+  "dur": 7.474
+ },
+ {
+  "id": "S4_06",
+  "sec": 4,
+  "text": "Regla tres: ser rico no es cuánto entra. Es cuánto se queda trabajando para ti.",
+  "t0": 217.84,
+  "dur": 6.88
+ },
+ {
+  "id": "S4_07",
+  "sec": 4,
+  "text": "Por eso a los de Florida el premio solo les compró tiempo: entró más dinero, pero los hábitos seguían siendo los mismos.",
+  "t0": 225.02,
+  "dur": 8.252
+ },
+ {
+  "id": "S5_00",
+  "sec": 5,
+  "text": "Mickey dice que hoy es más feliz cargando carbón que cuando era millonario.",
+  "t0": 234.172,
+  "dur": 4.466
+ },
+ {
+  "id": "S5_01",
+  "sec": 5,
+  "text": "Puede ser. Pero el dinero no se le fue por mala suerte.",
+  "t0": 238.938,
+  "dur": 3.483
+ },
+ {
+  "id": "S5_02",
+  "sec": 5,
+  "text": "La lotería no cambia quién eres. Solo te da más dinero para demostrarlo.",
+  "t0": 242.721,
+  "dur": 4.647
+ },
+ {
+  "id": "S5_03",
+  "sec": 5,
+  "text": "Si te gustan estas historias de dinero, suscríbete: aquí desmonto una cada semana.",
+  "t0": 247.668,
+  "dur": 6.24
+ }
+]

@@ -221,7 +221,7 @@ export const buildLessons = (root: THREE.Object3D) => {
     const pawn = new THREE.LatheGeometry(pts, 20).scale(0.22, 0.22, 0.22), pm = lam("pawnLight", () => ({ color: "#e9e4d8" }));
     for (let i = 0; i < 40; i++) { const r = 0.12 + Math.sqrt(i) * 0.09, a = Math.PI * (0.08 + 0.84 * ((i * 0.618) % 1));
       props.add(pawn.clone().translate(ox + Math.cos(a) * r, D0 + 0.935, oz - 0.38 + Math.sin(a) * r), pm); }
-  } else {
+  } else if (SET !== "estudio") { // LF02 estudio: bare table, the 2D graphics go on top
   // prop 1: map Italy - US (lesson 3 / coupon), on the left half of the table
   props.add(quad(P(-2.15, 0.935, 1.1), P(-0.15, 0.935, 1.1), P(-0.15, 0.935, -1.1), P(-2.15, 0.935, -1.1)), lam("mapItalyUS", () => ({ map: ltex.map() })));
   // prop 2: balance (lesson 2), on the right half: RENTABILIDAD vs RIESGO
