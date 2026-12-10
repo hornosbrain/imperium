@@ -15,4 +15,4 @@ Esta historia también explica cómo funciona de verdad el dinero que llega de g
 
 Contenido educativo. No es asesoramiento financiero.
 
-Música: [según la canción que elija Gabi; si queda «Investigations» de Kevin MacLeod (incompetech.com), CC BY 4.0, poner el crédito aquí]
+Música: «Investigations» — Kevin MacLeod (incompetech.com), licencia CC BY 4.0 (creativecommons.org/licenses/by/4.0/)

@@ -1,11 +1,11 @@
 {
-  "actual": 5,
+  "actual": 6,
   "fases": {
     "1": true,
     "2": true,
     "3": true,
     "4": true,
-    "5": false,
+    "5": true,
     "6": false
   }
 }
