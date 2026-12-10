@@ -221,7 +221,18 @@ export const buildLessons = (root: THREE.Object3D) => {
     const pawn = new THREE.LatheGeometry(pts, 20).scale(0.22, 0.22, 0.22), pm = lam("pawnLight", () => ({ color: "#e9e4d8" }));
     for (let i = 0; i < 40; i++) { const r = 0.12 + Math.sqrt(i) * 0.09, a = Math.PI * (0.08 + 0.84 * ((i * 0.618) % 1));
       props.add(pawn.clone().translate(ox + Math.cos(a) * r, D0 + 0.935, oz - 0.38 + Math.sin(a) * r), pm); }
-  } else if (SET !== "estudio") { // LF02 estudio: bare table, the 2D graphics go on top
+  } else if (SET === "estudio") { // LF02 estudio: the jackpot on the table (2D graphics go on top)
+    bills(props, [ox, oz], -1.3, 0.93, 0.25, 18, 11, 0.6); bills(props, [ox, oz], 1.35, 0.93, 0.35, 12, 29, 0.5);
+    const tk = lam("ticket", () => ({ map: ltex.label("LOTERÍA") }));
+    for (let i = 0; i < 14; i++) { const a = i * 2.1, r = 0.35 + (i % 5) * 0.22; // loose tickets
+      props.add(new THREE.PlaneGeometry(0.34, 0.14).rotateX(-Math.PI / 2).rotateY(a).translate(ox + Math.cos(a) * r * 1.6, D0 + 0.935 + i * 0.0006, oz + 0.2 + Math.sin(a) * r * 0.7), tk); }
+    box(props, 0.15, 0.93, -0.75, 1.25, 0.97, -0.55, M.wood()); // easel foot, right of the economist
+    props.add(new THREE.BoxGeometry(1.2, 0.5, 0.03).rotateX(-0.25).translate(ox + 0.7, D0 + 1.2, oz - 0.62), tk); // giant ticket on its stand
+    const piggy = lam("piggy", () => ({ color: "#f2a0b4" }));
+    props.add(new THREE.SphereGeometry(0.2, 20, 14).scale(1.25, 1, 1).translate(ox + 0.75, D0 + 1.13, oz + 0.75), piggy);
+    props.add(new THREE.CylinderGeometry(0.07, 0.07, 0.08, 12).rotateZ(Math.PI / 2).translate(ox + 1.0, D0 + 1.13, oz + 0.75), piggy);
+    for (const dx of [-0.12, 0.12]) for (const dz of [-0.09, 0.09]) props.add(new THREE.CylinderGeometry(0.035, 0.035, 0.1, 8).translate(ox + 0.75 + dx, D0 + 0.98, oz + 0.75 + dz), piggy);
+  } else {
   // prop 1: map Italy - US (lesson 3 / coupon), on the left half of the table
   props.add(quad(P(-2.15, 0.935, 1.1), P(-0.15, 0.935, 1.1), P(-0.15, 0.935, -1.1), P(-2.15, 0.935, -1.1)), lam("mapItalyUS", () => ({ map: ltex.map() })));
   // prop 2: balance (lesson 2), on the right half: RENTABILIDAD vs RIESGO

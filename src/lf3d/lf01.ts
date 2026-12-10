@@ -60,7 +60,7 @@ export const PRESETS: Record<string, Preset> = {
     fog: { col: "#c9d0cf", top: "#aeb8b8", near: 10, far: 90 } },
   mansion_fiesta: { pos: O("mansion", -3, 1.8, 22), look: O("mansion", 0, 2.6, 2), fov: 44, focus: O("mansion", 0, 1.2, 10), cInf: 9, light: "golden", cast: "fiesta", sunAz: 130, sunEl: 10,
     lightOv: NIGHT, fog: { col: "#1c2440", top: "#0b1026", near: 30, far: 160 }, variant: "fiesta" },
-  estudio: { pos: O("leccion", 1.8, 2.2, 5.6), look: O("leccion", -0.4, 1.3, -1.2), fov: 40, focus: O("leccion", -1.0, 1.4, -1.9), cInf: 6, light: "day", cast: "economista", sunAz: 160, sunEl: 60 },
+  estudio: { pos: O("leccion", 1.4, 2.0, 4.3), look: O("leccion", -0.4, 1.3, -1.2), fov: 40, focus: O("leccion", -1.0, 1.4, -1.9), cInf: 6, light: "day", cast: "economista", sunAz: 160, sunEl: 60 },
 };
 
 export const SET = ((getInputProps() as { set?: string }).set ?? "calle") as string;

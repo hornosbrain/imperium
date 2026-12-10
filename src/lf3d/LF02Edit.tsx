@@ -49,7 +49,7 @@ const Caption: React.FC<{ text: string; frames: number }> = ({ text, frames }) =
   return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 120, opacity: out }}>
     <div style={{ maxWidth: 1500, textAlign: "center", ...txt(76, C.hueso, 700, cinzel), textShadow: outline }}>
       {words.map((w, i) => { const key = w.includes("*"), a = interpolate(f, [i * 2, i * 2 + 5], [0, 1], clampI);
-        return <span key={i} style={{ opacity: a, display: "inline-block", transform: `translateY(${(1 - a) * 18}px) scale(${key ? 1 + 0.12 * a : 1})`, color: key ? C.oro : C.hueso, marginRight: 22 }}>{w.replace(/\*/g, "")}</span>; })}
+        return <span key={i} style={{ opacity: a, display: "inline-block", transform: `translateY(${(1 - a) * 18}px)`, color: key ? C.oro : C.hueso, fontSize: key ? 86 : undefined, marginRight: 24 }}>{w.replace(/\*/g, "")}</span>; })}
     </div></AbsoluteFill>;
 };
 const REGLA_SUB: Record<string, string> = { "REGLA 1": "Aparca el dinero antes de tocarlo", "REGLA 2": "Lo que entra una vez no paga gastos de cada mes", "REGLA 3": "Rico es lo que se queda trabajando para ti" };
@@ -59,12 +59,13 @@ const Card2: React.FC<{ c: Card }> = ({ c }) => {
   const pop = sp(f, fps), out = interpolate(f, [c.frames - 5, c.frames], [1, 0], clampI), parts = c.text.split("|");
   switch (c.kind) {
     case "cap": return <Caption text={c.text} frames={c.frames} />;
-    case "big": return <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: out }}>
+    case "big": return <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 110, opacity: out }}> {/* upper third: faces sit mid-frame */}
       <div style={{ transform: `scale(${pop})`, ...txt(c.text.length > 16 ? 96 : 140, isMoney(c.text) ? C.oro : C.hueso, 700, cinzel), textShadow: outline, textAlign: "center", maxWidth: 1600 }}>{c.text}</div></AbsoluteFill>;
     case "ticket": { // the winning ticket: six balls light up one by one, then the prize in gold; the card zooms out from the balls
-      const nums = ["07", "12", "19", "23", "38", "41"], z = interpolate(f, [0, 22], [2.2, 1], { ...clampI, easing: Easing.out(Easing.exp) });
-      return <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: out }}>
-        <div style={{ transform: `scale(${z}) rotate(${-3 + 2 * Math.sin(f / 9)}deg)`, width: 1180, padding: "46px 50px", background: C.hueso, border: `10px solid ${INKC}`, borderRadius: 22, boxShadow: "0 30px 60px rgba(0,0,0,.45)" }}>
+      const nums = ["07", "12", "19", "23", "38", "41"], z = 0.62 * interpolate(f, [0, 22], [1.3, 1], { ...clampI, easing: Easing.out(Easing.exp) });
+      // on the left third: Mickey (centre of the shot) stays visible from frame 0
+      return <AbsoluteFill style={{ justifyContent: "center", alignItems: "flex-start", paddingLeft: 70, opacity: out }}>
+        <div style={{ transformOrigin: "left center", transform: `scale(${z}) rotate(${-3 + 2 * Math.sin(f / 9)}deg)`, width: 1180, padding: "46px 50px", background: C.hueso, border: `10px solid ${INKC}`, borderRadius: 22, boxShadow: "0 30px 60px rgba(0,0,0,.45)" }}>
           <div style={{ ...txt(44, C.grisOsc, 700), letterSpacing: "0.3em", textAlign: "center" }}>LOTERÍA · BOLETO GANADOR</div>
           <div style={{ display: "flex", justifyContent: "center", gap: 26, margin: "34px 0" }}>
             {nums.map((n, i) => { const on = f > 4 + i * 4; return <div key={i} style={{ width: 130, height: 130, borderRadius: 70, border: `7px solid ${INKC}`, background: on ? C.hueso : "#d9d4c8",
