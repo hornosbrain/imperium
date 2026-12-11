@@ -1,0 +1,604 @@
+[
+ {
+  "id": "S0_00",
+  "sec": 0,
+  "text": "En el año 2007, el hombre que iba a ser el más rico del planeta pagó cero dólares de impuesto sobre la renta.",
+  "t0": 0.0,
+  "dur": 6.99
+ },
+ {
+  "id": "S0_01",
+  "sec": 0,
+  "text": "Y en 2011, otra vez cero.",
+  "t0": 7.29,
+  "dur": 2.243
+ },
+ {
+  "id": "S0_02",
+  "sec": 0,
+  "text": "Mientras tanto, Carlos, camarero en Madrid, paga impuestos todos los meses. Antes incluso de ver su sueldo.",
+  "t0": 9.833,
+  "dur": 7.181
+ },
+ {
+  "id": "S0_03",
+  "sec": 0,
+  "text": "Ese año, Carlos le pagó a Hacienda más que el dueño de Amazon.",
+  "t0": 17.314,
+  "dur": 4.244
+ },
+ {
+  "id": "S0_04",
+  "sec": 0,
+  "text": "Y lo más raro no es eso.",
+  "t0": 21.858,
+  "dur": 1.728
+ },
+ {
+  "id": "S0_05",
+  "sec": 0,
+  "text": "Lo más raro es que es legal.",
+  "t0": 23.886,
+  "dur": 1.992
+ },
+ {
+  "id": "S0_06",
+  "sec": 0,
+  "text": "Hay un truco de tres pasos que usan casi todos los multimillonarios. Tiene nombre, está estudiado, y hoy lo vas a entender entero.",
+  "t0": 26.178,
+  "dur": 8.853
+ },
+ {
+  "id": "S0_07",
+  "sec": 0,
+  "text": "También vas a ver dónde está la trampa, porque a uno le costó casi toda su fortuna en una semana.",
+  "t0": 35.331,
+  "dur": 6.864
+ },
+ {
+  "id": "S0_08",
+  "sec": 0,
+  "text": "Y al final, lo que sí puedes copiar tú, aunque cobres mil quinientos euros.",
+  "t0": 42.495,
+  "dur": 5.051
+ },
+ {
+  "id": "S1_00",
+  "sec": 1,
+  "text": "Para entenderlo, vamos a seguir a Víctor. No existe, pero hace exactamente lo que hacen ellos.",
+  "t0": 48.446,
+  "dur": 6.624
+ },
+ {
+  "id": "S1_01",
+  "sec": 1,
+  "text": "Lo primero: Víctor casi no cobra sueldo.",
+  "t0": 55.369,
+  "dur": 3.341
+ },
+ {
+  "id": "S1_02",
+  "sec": 1,
+  "text": "Y no es un chiste. Durante años, Bezos cobró de sueldo en Amazon unos ochenta y un mil dólares al año. Lo que cobra un buen ingeniero.",
+  "t0": 59.01,
+  "dur": 9.684
+ },
+ {
+  "id": "S1_03",
+  "sec": 1,
+  "text": "¿Por qué? Porque el sueldo es lo que más paga. En España, la nómina puede llegar a pagar cerca de la mitad en impuestos en los tramos altos.",
+  "t0": 68.994,
+  "dur": 8.72
+ },
+ {
+  "id": "S1_04",
+  "sec": 1,
+  "text": "Y se cobra en el momento. No hay forma de esconderlo.",
+  "t0": 78.014,
+  "dur": 3.417
+ },
+ {
+  "id": "S1_05",
+  "sec": 1,
+  "text": "Carlos cobra por su tiempo. Cada hora que trabaja pasa por la tijera.",
+  "t0": 81.731,
+  "dur": 4.475
+ },
+ {
+  "id": "S1_06",
+  "sec": 1,
+  "text": "Víctor, en cambio, no cobra por su tiempo. Víctor es dueño de cosas.",
+  "t0": 86.506,
+  "dur": 5.773
+ },
+ {
+  "id": "S1_07",
+  "sec": 1,
+  "text": "Acciones de su empresa, edificios, participaciones.",
+  "t0": 92.579,
+  "dur": 3.701
+ },
+ {
+  "id": "S1_08",
+  "sec": 1,
+  "text": "Una investigación de ProPublica, en 2021, sacó a la luz las declaraciones de los veinticinco más ricos de Estados Unidos.",
+  "t0": 96.58,
+  "dur": 7.776
+ },
+ {
+  "id": "S1_09",
+  "sec": 1,
+  "text": "Entre 2014 y 2018, su riqueza creció cuatrocientos un mil millones de dólares.",
+  "t0": 104.656,
+  "dur": 6.105
+ },
+ {
+  "id": "S1_10",
+  "sec": 1,
+  "text": "Pagaron en impuestos el equivalente al tres coma cuatro por ciento de lo que ganaron.",
+  "t0": 111.061,
+  "dur": 4.985
+ },
+ {
+  "id": "S1_11",
+  "sec": 1,
+  "text": "Una familia normal, allí, paga alrededor del catorce.",
+  "t0": 116.345,
+  "dur": 3.88
+ },
+ {
+  "id": "S1_12",
+  "sec": 1,
+  "text": "Entonces, ¿cómo se hace más rico alguien que casi no declara nada?",
+  "t0": 120.525,
+  "dur": 4.124
+ },
+ {
+  "id": "S1_13",
+  "sec": 1,
+  "text": "Paso uno.",
+  "t0": 124.949,
+  "dur": 0.914
+ },
+ {
+  "id": "S2_00",
+  "sec": 2,
+  "text": "Víctor compra. O mejor dicho: se queda con lo que tiene y no lo vende nunca.",
+  "t0": 126.763,
+  "dur": 5.6
+ },
+ {
+  "id": "S2_01",
+  "sec": 2,
+  "text": "Imagina que Víctor tiene acciones de su empresa que valían un millón. Diez años después, valen cien.",
+  "t0": 132.663,
+  "dur": 6.945
+ },
+ {
+  "id": "S2_02",
+  "sec": 2,
+  "text": "¿Cuánto paga a Hacienda por esos noventa y nueve millones? Nada.",
+  "t0": 139.908,
+  "dur": 4.535
+ },
+ {
+  "id": "S2_03",
+  "sec": 2,
+  "text": "Porque la ganancia está en el papel. Mientras no vende, para Hacienda no ha ganado nada.",
+  "t0": 144.743,
+  "dur": 5.456
+ },
+ {
+  "id": "S2_04",
+  "sec": 2,
+  "text": "Solo paga el día que vende y cobra.",
+  "t0": 150.499,
+  "dur": 2.269
+ },
+ {
+  "id": "S2_05",
+  "sec": 2,
+  "text": "Esa es la primera diferencia con Carlos. Carlos paga cuando gana. Víctor paga cuando quiere. Y Víctor nunca quiere.",
+  "t0": 153.068,
+  "dur": 8.41
+ },
+ {
+  "id": "S2_06",
+  "sec": 2,
+  "text": "Y como no paga, todo lo que no le quita Hacienda sigue creciendo. El interés compuesto trabaja sobre el cien por cien, no sobre lo que queda después del mordisco.",
+  "t0": 161.777,
+  "dur": 10.253
+ },
+ {
+  "id": "S2_07",
+  "sec": 2,
+  "text": "Con los años, esa diferencia es enorme.",
+  "t0": 172.33,
+  "dur": 2.6
+ },
+ {
+  "id": "S2_08",
+  "sec": 2,
+  "text": "Pero claro, hay un problema.",
+  "t0": 175.23,
+  "dur": 1.593
+ },
+ {
+  "id": "S2_09",
+  "sec": 2,
+  "text": "Si Víctor no vende nada y casi no cobra sueldo… ¿de qué come?",
+  "t0": 177.123,
+  "dur": 4.227
+ },
+ {
+  "id": "S2_10",
+  "sec": 2,
+  "text": "¿Cómo se paga el yate, la casa y el avión?",
+  "t0": 181.651,
+  "dur": 3.108
+ },
+ {
+  "id": "S2_11",
+  "sec": 2,
+  "text": "Ahí entra el paso dos.",
+  "t0": 185.058,
+  "dur": 1.516
+ },
+ {
+  "id": "S3_00",
+  "sec": 3,
+  "text": "Víctor va al banco. Pero no a pedir una hipoteca como tú.",
+  "t0": 187.474,
+  "dur": 3.92
+ },
+ {
+  "id": "S3_01",
+  "sec": 3,
+  "text": "Pone sus acciones como garantía. «Tengo cien millones en acciones. Préstame dos.»",
+  "t0": 191.694,
+  "dur": 5.77
+ },
+ {
+  "id": "S3_02",
+  "sec": 3,
+  "text": "Y el banco se lo presta encantado, a un interés bajo, porque si Víctor no paga, se queda con las acciones.",
+  "t0": 197.764,
+  "dur": 6.314
+ },
+ {
+  "id": "S3_03",
+  "sec": 3,
+  "text": "Y aquí está la clave de todo: un préstamo no es un ingreso. Es una deuda.",
+  "t0": 204.378,
+  "dur": 6.178
+ },
+ {
+  "id": "S3_04",
+  "sec": 3,
+  "text": "Y por las deudas no se paga impuesto sobre la renta.",
+  "t0": 210.856,
+  "dur": 3.21
+ },
+ {
+  "id": "S3_05",
+  "sec": 3,
+  "text": "Víctor acaba de recibir dos millones para vivir, y Hacienda no puede tocar ni un euro.",
+  "t0": 214.366,
+  "dur": 6.298
+ },
+ {
+  "id": "S3_06",
+  "sec": 3,
+  "text": "Hagamos las cuentas.",
+  "t0": 220.964,
+  "dur": 1.225
+ },
+ {
+  "id": "S3_07",
+  "sec": 3,
+  "text": "Víctor tiene cien millones en acciones que suben, de media, un siete por ciento al año.",
+  "t0": 222.489,
+  "dur": 5.311
+ },
+ {
+  "id": "S3_08",
+  "sec": 3,
+  "text": "Pide dos millones al tres por ciento. Le cuesta sesenta mil euros de intereses.",
+  "t0": 228.1,
+  "dur": 5.148
+ },
+ {
+  "id": "S3_09",
+  "sec": 3,
+  "text": "Mientras tanto, sus acciones han ganado siete millones. Sin vender, sin pagar.",
+  "t0": 233.548,
+  "dur": 6.686
+ },
+ {
+  "id": "S3_10",
+  "sec": 3,
+  "text": "Bezos, el año que no pagó nada, llegó a pedir la deducción por hijos: cuatro mil dólares de ayuda pública. Porque, en el papel, ganaba poco.",
+  "t0": 240.534,
+  "dur": 9.84
+ },
+ {
+  "id": "S3_11",
+  "sec": 3,
+  "text": "Y cuando toca devolver, ¿qué hace? Pide otro préstamo para pagar el primero.",
+  "t0": 250.674,
+  "dur": 5.295
+ },
+ {
+  "id": "S3_12",
+  "sec": 3,
+  "text": "Así año tras año. Una vida entera sin vender casi nada.",
+  "t0": 256.269,
+  "dur": 4.091
+ },
+ {
+  "id": "S3_13",
+  "sec": 3,
+  "text": "Llega un momento en el que la deuda de Víctor es enorme.",
+  "t0": 260.66,
+  "dur": 3.352
+ },
+ {
+  "id": "S3_14",
+  "sec": 3,
+  "text": "Y tú dirás: algún día tendrá que devolverla.",
+  "t0": 264.313,
+  "dur": 2.816
+ },
+ {
+  "id": "S3_15",
+  "sec": 3,
+  "text": "Ahí está el paso tres. El más frío.",
+  "t0": 267.428,
+  "dur": 2.454
+ },
+ {
+  "id": "S4_00",
+  "sec": 4,
+  "text": "Víctor se muere.",
+  "t0": 270.782,
+  "dur": 0.96
+ },
+ {
+  "id": "S4_01",
+  "sec": 4,
+  "text": "Sus hijos heredan las acciones.",
+  "t0": 272.042,
+  "dur": 2.061
+ },
+ {
+  "id": "S4_02",
+  "sec": 4,
+  "text": "Y aquí pasa algo que parece magia: los noventa y nueve millones de ganancia que nunca pagaron impuestos… desaparecen.",
+  "t0": 274.403,
+  "dur": 8.053
+ },
+ {
+  "id": "S4_03",
+  "sec": 4,
+  "text": "En Estados Unidos, para los hijos, es como si hubieran comprado esas acciones el día de la muerte, a cien millones. La ganancia de su padre ya no cuenta para nadie.",
+  "t0": 282.756,
+  "dur": 11.088
+ },
+ {
+  "id": "S4_04",
+  "sec": 4,
+  "text": "Venden lo justo para pagar las deudas, casi sin ganancia, y el resto sigue creciendo para la siguiente generación.",
+  "t0": 294.144,
+  "dur": 6.812
+ },
+ {
+  "id": "S4_05",
+  "sec": 4,
+  "text": "En España funciona parecido con la ganancia: el que muere no paga impuesto sobre la renta por ella. Pero los herederos pagan el Impuesto de Sucesiones, que según la comunidad puede ser casi nada o un buen mordisco.",
+  "t0": 301.256,
+  "dur": 12.976
+ },
+ {
+  "id": "S4_06",
+  "sec": 4,
+  "text": "Compra, pide prestado, muere. En inglés le llaman «Buy, Borrow, Die».",
+  "t0": 314.532,
+  "dur": 7.126
+ },
+ {
+  "id": "S4_07",
+  "sec": 4,
+  "text": "Y si te parece perfecto, espera.",
+  "t0": 321.959,
+  "dur": 2.342
+ },
+ {
+  "id": "S4_08",
+  "sec": 4,
+  "text": "Porque este truco tiene una trampa, y ha arruinado a más de uno.",
+  "t0": 324.601,
+  "dur": 3.937
+ },
+ {
+  "id": "S5_00",
+  "sec": 5,
+  "text": "Todo el plan depende de una cosa: que las acciones no bajen.",
+  "t0": 329.437,
+  "dur": 4.097
+ },
+ {
+  "id": "S5_01",
+  "sec": 5,
+  "text": "Si caen mucho, el banco mira la garantía y ve que ya no cubre la deuda.",
+  "t0": 333.834,
+  "dur": 4.475
+ },
+ {
+  "id": "S5_02",
+  "sec": 5,
+  "text": "Y te llama. Es lo que se llama una llamada de margen: o pones más dinero ya, o el banco vende tus acciones. Al precio que sea. Ese mismo día.",
+  "t0": 338.609,
+  "dur": 11.476
+ },
+ {
+  "id": "S5_03",
+  "sec": 5,
+  "text": "Le pasó a Aubrey McClendon, fundador de una de las mayores empresas de gas de Estados Unidos.",
+  "t0": 350.385,
+  "dur": 5.664
+ },
+ {
+  "id": "S5_04",
+  "sec": 5,
+  "text": "Había pedido prestado con sus acciones como garantía. En la crisis de 2008, la bolsa se hundió.",
+  "t0": 356.348,
+  "dur": 6.72
+ },
+ {
+  "id": "S5_05",
+  "sec": 5,
+  "text": "En tres días le obligaron a vender alrededor del noventa y cuatro por ciento de sus acciones. Más de quinientos millones, vendidos en el peor momento posible.",
+  "t0": 363.368,
+  "dur": 10.167
+ },
+ {
+  "id": "S5_06",
+  "sec": 5,
+  "text": "Lo que había tardado años en construir, se fue en una semana.",
+  "t0": 373.835,
+  "dur": 3.628
+ },
+ {
+  "id": "S5_07",
+  "sec": 5,
+  "text": "Esa es la lección que nadie cuenta del truco de los ricos: la deuda no perdona.",
+  "t0": 377.763,
+  "dur": 6.095
+ },
+ {
+  "id": "S5_08",
+  "sec": 5,
+  "text": "Funciona si tienes tanto que una caída no te toca. Si vas justo, te destroza.",
+  "t0": 384.158,
+  "dur": 5.832
+ },
+ {
+  "id": "S5_09",
+  "sec": 5,
+  "text": "Entonces, ¿Carlos no puede copiar nada? Sí puede. Pero no la parte que crees.",
+  "t0": 390.29,
+  "dur": 6.065
+ },
+ {
+  "id": "S6_00",
+  "sec": 6,
+  "text": "No vas a pedir préstamos con acciones que no tienes. Pero el truco tiene tres ideas que sí funcionan con un sueldo normal.",
+  "t0": 397.255,
+  "dur": 8.025
+ },
+ {
+  "id": "S6_01",
+  "sec": 6,
+  "text": "Regla uno: no vivas solo de tu tiempo.",
+  "t0": 405.581,
+  "dur": 3.2
+ },
+ {
+  "id": "S6_02",
+  "sec": 6,
+  "text": "Tu sueldo paga impuestos cada mes y se acaba cuando dejas de trabajar. Una parte, aunque sea pequeña, tiene que ir a algo que crezca sin ti: un fondo indexado, una cartera, un negocio.",
+  "t0": 409.081,
+  "dur": 12.781
+ },
+ {
+  "id": "S6_03",
+  "sec": 6,
+  "text": "Un ejemplo. Cien euros al mes durante veinticinco años, creciendo a un siete por ciento de media. Tú pones treinta mil euros. Al final tienes unos ochenta mil.",
+  "t0": 422.162,
+  "dur": 12.365
+ },
+ {
+  "id": "S6_04",
+  "sec": 6,
+  "text": "Los otros cincuenta mil no los ha trabajado Carlos. Los ha trabajado su dinero.",
+  "t0": 434.827,
+  "dur": 5.698
+ },
+ {
+  "id": "S6_05",
+  "sec": 6,
+  "text": "Víctor no es rico por su sueldo. Es rico por lo que tiene.",
+  "t0": 440.825,
+  "dur": 4.122
+ },
+ {
+  "id": "S6_06",
+  "sec": 6,
+  "text": "Regla dos: no regales impuestos por vender antes de tiempo.",
+  "t0": 445.248,
+  "dur": 4.4
+ },
+ {
+  "id": "S6_07",
+  "sec": 6,
+  "text": "En España, si tienes fondos de inversión, puedes pasar tu dinero de un fondo a otro sin pagar nada en ese momento. Se llama traspaso.",
+  "t0": 449.948,
+  "dur": 9.191
+ },
+ {
+  "id": "S6_08",
+  "sec": 6,
+  "text": "Es la versión pequeña del paso uno: pagas cuando por fin sacas el dinero, no cada vez que lo mueves. Y mientras tanto, todo sigue creciendo junto.",
+  "t0": 459.439,
+  "dur": 10.812
+ },
+ {
+  "id": "S6_09",
+  "sec": 6,
+  "text": "Regla tres: si pides prestado, que sea para algo que vale más con el tiempo. Nunca para algo que vale menos.",
+  "t0": 470.551,
+  "dur": 7.68
+ },
+ {
+  "id": "S6_10",
+  "sec": 6,
+  "text": "Víctor pide al tres por ciento contra cosas que suben al siete. Tú, con una tarjeta al veinte por ciento para un móvil, haces justo lo contrario.",
+  "t0": 478.531,
+  "dur": 9.343
+ },
+ {
+  "id": "S6_11",
+  "sec": 6,
+  "text": "Y aunque sea para algo bueno: nunca al límite. Que una mala racha no te obligue a vender.",
+  "t0": 488.173,
+  "dur": 6.104
+ },
+ {
+  "id": "S7_00",
+  "sec": 7,
+  "text": "La diferencia entre Carlos y Víctor no es solo cuánto ganan.",
+  "t0": 495.177,
+  "dur": 3.625
+ },
+ {
+  "id": "S7_01",
+  "sec": 7,
+  "text": "Es que uno cobra por su tiempo, y el otro tiene cosas que trabajan mientras duerme.",
+  "t0": 499.102,
+  "dur": 4.515
+ },
+ {
+  "id": "S7_02",
+  "sec": 7,
+  "text": "Hacienda siempre va a pasar por tu nómina.",
+  "t0": 503.917,
+  "dur": 2.483
+ },
+ {
+  "id": "S7_03",
+  "sec": 7,
+  "text": "La pregunta es si va a ser lo único que tienes.",
+  "t0": 506.699,
+  "dur": 3.223
+ }
+]

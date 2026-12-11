@@ -5,7 +5,7 @@
 // Cards, effects and blobs live on the NOINK layer so the world ink pass never outlines their quads.
 import * as THREE from "three";
 import {
-  Pen, bodyFront, bodySide, swingKid, soldier, townsfolk, OFFICER, PONZI, PONZI_YOUNG, PONZI_COOK, PONZI_OLD, ZAROSSI, BARRON, MCMASTERS, AGENT, BANKER, BAKER, NEIGHBOUR, DEALER, KID, PARENT, MICKEY, MICKEY_RICH, MICKEY_COAL, ECONOMIST, FRIENDS, fxNote, fxBurst, fxSplash, fxStars, fxCreak, fxRing, fxBlob, fxShadow, fxContact, fxPlank, fxDrum,
+  Pen, bodyFront, bodySide, swingKid, soldier, townsfolk, OFFICER, PONZI, PONZI_YOUNG, PONZI_COOK, PONZI_OLD, ZAROSSI, BARRON, MCMASTERS, AGENT, BANKER, BAKER, NEIGHBOUR, DEALER, KID, PARENT, MICKEY, MICKEY_RICH, MICKEY_COAL, ECONOMIST, FRIENDS, CARLOS, VICTOR, BANQUERO, HEIRS, INSPECTOR, fxNote, fxBurst, fxSplash, fxStars, fxCreak, fxRing, fxBlob, fxShadow, fxContact, fxPlank, fxDrum,
   Outfit, Expr, FrontOpts, SideOpts, SKINS, mix,
 } from "./toon";
 import {
@@ -498,7 +498,49 @@ const ECON_CAST = (cam: CamInfo, t: number, out: Stage) => {
   lf02(ECONOMIST, "econ", 74, ox - 1.0, D0, oz - 1.9, // behind the table (table z -1.3..1.3)
     { expr: talkE(t, "neutral_open", "neutral"), wave: SEG?.act === "point" ? 0.85 : undefined, look: SEG?.act === "point" ? 1 : 0 }, cam, t, out);
 };
-const LF_CAST: Record<string, (cam: CamInfo, t: number, out: Stage) => void> = { uk: UK_CAST, banco: BANK_CAST, fiesta: PARTY_CAST, carbon: COAL_CAST, economista: ECON_CAST, calle: (c, t, o) => queue20(c, t, o), oficina: officeCast, none: () => {},
+// ---------------- LF03 Impuestos cast: Carlos (bar), Víctor (tower, bank, studio), the banker, the heirs ----------------
+// acts: see each set. Everyone keeps one expression per clip (talk only flaps the mouth), blinks every 3-5 s.
+const BAR_CAST = (cam: CamInfo, t: number, out: Stage) => {
+  const [ox, oz] = ORIGIN.bar, act = SEG?.act ?? "stand";
+  if (act === "table") // sitting-height at the little table with his notebook (stands behind it)
+    lf02(CARLOS, "carlos", 80, ox - 3.9, D0, oz + 1.55, { expr: talkE(t, "neutral_open", "neutral"), prop: "notebook" }, cam, t, out);
+  else if (act === "look") // looks at the lens with the tray, a beat of "¿y yo?"
+    lf02(CARLOS, "carlos", 80, ox - 0.5, D0 + 0.25, oz - 2.1, { expr: "nervous", prop: "plate" }, cam, t, out);
+  else if (act === "split") { // closing split: Carlos serving
+    lf02(CARLOS, "carlos", 80, ox - 1.2, D0 + 0.25, oz - 2.1, { expr: "smile", prop: "plate" }, cam, t, out);
+  } else lf02(CARLOS, "carlos", 80, ox - 0.5, D0 + 0.25, oz - 2.1, { expr: act === "serve" ? "smile" : talkE(t, "neutral_open", "neutral"), prop: act === "serve" ? "plate" : null }, cam, t, out);
+};
+const TOWER_CAST = (cam: CamInfo, t: number, out: Stage) => {
+  const [ox, oz] = ORIGIN.torre, act = SEG?.act ?? "stand", k = prog(t);
+  if (act === "walk") { // enters from the left toward the desk
+    const x = ox - 4.5 + 4.3 * k, z = oz - 0.2;
+    out.places.push(person(cam, { i: 81, o: VICTOR, okey: "victor" }, x, D0, z, viewOf(cam, x, z, 1, 0), { mode: "stroll", expr: "smile", phase: q((t * 1.4) % 1, 24), blink: lidAt(t, 81) },
+      { mode: "march", expr: "smile", phase: q((t * 1.4) % 1, 24), blink: lidAt(t, 81), stride: 1 }));
+    blob(out, x, D0, z);
+  } else if (act === "fridge") lf02(VICTOR, "victor", 81, ox + 4.25, D0, oz - 3.0, { expr: "shock" }, cam, t, out);
+  else lf02(VICTOR, "victor", 81, ox, D0, oz - 2.25, { expr: act === "laugh" ? "laugh" : act === "smug" ? "grin" : talkE(t, "neutral_open", "neutral"),
+    wave: act === "laugh" ? q(0.5 + 0.5 * Math.sin(t * 6), 30) : undefined, prop: act === "phone" ? "phone" : null }, cam, t, out);
+};
+const BANKIN_CAST = (cam: CamInfo, t: number, out: Stage) => {
+  const [ox, oz] = ORIGIN.bancoin, act = SEG?.act ?? "greet";
+  const serious = act === "serious" || act === "call";
+  lf02(BANQUERO, "banquero", 82, ox - 2.0, D0, oz - 2.2, { expr: serious ? "stern" : "grin", wave: act === "greet" ? q(0.5 + 0.5 * Math.sin(t * 5), 30) : undefined }, cam, t, out);
+  if (act !== "alone") lf02(VICTOR, "victor", 81, ox - 3.4, D0, oz - 0.2, { expr: serious ? "nervous" : "smile", look: 1 }, cam, t, out);
+};
+const NOTARY_CAST = (cam: CamInfo, t: number, out: Stage) => {
+  const [ox, oz] = ORIGIN.notaria, act = SEG?.act ?? "empty";
+  if (act === "empty") return; // the empty chair alone
+  [[-2.0, -0.9], [2.0, -0.9], [-2.6, 0.3]].forEach(([dx, dz], i) =>
+    lf02(HEIRS[i], "heir" + i, 83 + i, ox + dx, D0, oz + dz, { expr: act === "debt" ? "neutral" : "smile_closed" }, cam, t, out));
+  if (act === "debt") lf02(BANQUERO, "banquero", 82, ox + 2.8, D0, oz + 0.4, { expr: "grin" }, cam, t, out);
+};
+const STUDIO3_CAST = (cam: CamInfo, t: number, out: Stage) => {
+  const [ox, oz] = ORIGIN.leccion, act = SEG?.act ?? "none";
+  if (act === "victor") lf02(VICTOR, "victor", 81, ox - 1.0, D0, oz - 1.9, { expr: talkE(t, "neutral_open", "neutral") }, cam, t, out);
+  if (act === "banquero") lf02(BANQUERO, "banquero", 82, ox - 1.0, D0, oz - 1.9, { expr: "stern" }, cam, t, out);
+  if (act === "inspector") lf02(INSPECTOR, "inspector", 85, ox - 1.0, D0, oz - 1.9, { expr: "neutral" }, cam, t, out);
+};
+const LF_CAST: Record<string, (cam: CamInfo, t: number, out: Stage) => void> = { bar: BAR_CAST, torre: TOWER_CAST, bancoin: BANKIN_CAST, notaria: NOTARY_CAST, estudio3: STUDIO3_CAST, uk: UK_CAST, banco: BANK_CAST, fiesta: PARTY_CAST, carbon: COAL_CAST, economista: ECON_CAST, calle: (c, t, o) => queue20(c, t, o), oficina: officeCast, none: () => {},
   puerto: solo("puerto", PONZI_YOUNG, "ponziY", -6, -6, { expr: "smile", prop: "suitcase", look: 1 }),
   cocina: solo("cocina", PONZI_COOK, "ponziC", -0.8, -0.6, { expr: "nervous", prop: "plate" }),
   hanover: solo("oficina", BANKER, "banker", -0.4, 0.6, { expr: "stern" }),

@@ -21,6 +21,7 @@ export const ORIGIN: Record<string, [number, number]> = {
   celda: [230, -130], hospital: [270, -130], juzgado: [230, -180], redaccion: [270, -180],
   mansion: [-120, -300], escenario: [310, -80],
   calle_uk: [420, -200], carbon: [420, -320], // LF02
+  bar: [470, -80], torre: [520, -80], bancoin: [470, -140], notaria: [520, -140], // LF03
 };
 
 const O = (k: string, x: number, y: number, z: number): V3 => [ORIGIN[k][0] + x, D0 + y, ORIGIN[k][1] + z];
@@ -61,6 +62,12 @@ export const PRESETS: Record<string, Preset> = {
   mansion_fiesta: { pos: O("mansion", -3, 1.8, 22), look: O("mansion", 0, 2.6, 2), fov: 44, focus: O("mansion", 0, 1.2, 10), cInf: 9, light: "golden", cast: "fiesta", sunAz: 130, sunEl: 10,
     lightOv: NIGHT, fog: { col: "#1c2440", top: "#0b1026", near: 30, far: 160 }, variant: "fiesta" },
   estudio: { pos: O("leccion", 1.4, 2.0, 4.3), look: O("leccion", -0.4, 1.3, -1.2), fov: 40, focus: O("leccion", -1.0, 1.4, -1.9), cInf: 6, light: "day", cast: "economista", sunAz: 160, sunEl: 60 },
+  // ---- LF03 Impuestos ----
+  estudio3: { pos: O("leccion", 1.4, 2.0, 4.3), look: O("leccion", -0.4, 1.3, -1.2), fov: 40, focus: O("leccion", -0.6, 1.3, -1.0), cInf: 6, light: "day", cast: "estudio3", sunAz: 160, sunEl: 60 },
+  bar: { pos: O("bar", 1.2, 1.9, 5.6), look: O("bar", -0.4, 1.3, -1.6), fov: 44, focus: O("bar", -0.5, 1.4, -1.6), cInf: 7, light: "day", cast: "bar", sunAz: 150, sunEl: 50 },
+  torre: { pos: O("torre", 1.4, 2.0, 6.2), look: O("torre", -0.2, 1.4, -2.0), fov: 44, focus: O("torre", 0, 1.3, -2.4), cInf: 7, light: "day", cast: "torre", sunAz: 160, sunEl: 45 },
+  bancoin: { pos: O("bancoin", 1.0, 1.9, 6.2), look: O("bancoin", -1.4, 1.6, -1.6), fov: 46, focus: O("bancoin", -2.0, 1.4, -1.8), cInf: 7, light: "day", cast: "bancoin", sunAz: 155, sunEl: 50 },
+  notaria: { pos: O("notaria", 0.8, 1.9, 5.4), look: O("notaria", 0, 1.4, -1.8), fov: 44, focus: O("notaria", 0, 1.2, -2.2), cInf: 7, light: "day", cast: "notaria", sunAz: 150, sunEl: 45 },
 };
 
 export const SET = ((getInputProps() as { set?: string }).set ?? "calle") as string;

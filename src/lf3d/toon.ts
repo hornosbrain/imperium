@@ -20,6 +20,8 @@ export type Outfit = {
   build?: Build; flower?: string; beard?: string; glasses?: boolean;
   /** LF02: gold neck chain colour / hi-vis reflective stripes colour */
   chain?: string; stripes?: string;
+  /** LF03: waiter apron colour / necktie colour (white shirt V behind it) / roll-neck collar */
+  apron?: string; tie?: string; turtle?: boolean;
 };
 type P2 = [number, number];
 
@@ -73,6 +75,12 @@ export const MICKEY_RICH: Outfit = { jacket: "#f2f0ea", pants: "#f2f0ea", boots:
 export const MICKEY_COAL: Outfit = { jacket: "#4a5566", pants: "#2a2a30", boots: "#1e1a18", hat: "cap", cap: "#26242a", buttons: "#3a3a40" };
 export const ECONOMIST: Outfit = { jacket: "#f1efe6", pants: "#3b3f52", boots: "#2a1e1a", hat: "hair", hair: "#7a6a58", glasses: true, buttons: "#c9c2b0" };
 export const FRIENDS: Outfit[] = ["#c0353a", "#2f5a8a", "#7b5ac9", "#3f7a3a", "#e9e6df", "#1f1f26"].map((c, i) => ({ jacket: c, pants: ["#2f3540", "#3b5b9a"][i % 2], boots: "#26242a", hat: i % 3 === 1 ? "cap" : "hair", cap: "#2a2f3a", hair: ["#2a1c14", "#8a5a34", "#d8b888"][i % 3], dress: i % 3 === 2 ? c : undefined }));
+// LF03 Impuestos: Carlos the waiter (white shirt, black apron), Víctor (black roll-neck, glasses), the banker (suit + tie), heirs
+export const CARLOS: Outfit = { jacket: "#f4f1ea", pants: "#26242a", boots: "#1e1a18", hat: "hair", hair: "#2a1c14", buttons: "#d9d6cf", apron: "#2b2a30" };
+export const VICTOR: Outfit = { jacket: "#1c1c22", pants: "#2a2a30", boots: "#141210", hat: "hair", hair: "#5a5a60", glasses: true, buttons: "#1c1c22", turtle: true };
+export const BANQUERO: Outfit = { jacket: "#3a3e48", pants: "#3a3e48", boots: "#141210", hat: "hair", hair: "#2a201a", buttons: "#3a3e48", tie: "#7a2630", build: "stout" };
+export const HEIRS: Outfit[] = ["#22252e", "#3a3a42", "#2e3440"].map((c, i) => ({ jacket: c, pants: "#26242a", boots: "#141210", hat: "hair", hair: ["#2a1c14", "#8a5a34", "#5a3b2a"][i], dress: i === 1 ? c : undefined, tie: i === 0 ? "#26242a" : undefined }));
+export const INSPECTOR: Outfit = { jacket: "#5a5f68", pants: "#3a3e48", boots: "#1e1a18", hat: "hair", hair: "#3a3a40", glasses: true, buttons: "#3a3e48", tie: "#26242a" };
 export const PARENT: Outfit = { jacket: "#7b5ac9", pants: "#3b3f52", boots: "#5a3b2a", hat: "hair", hair: "#5a3b2a" };
 export const SKINS = [SKIN, "#f5c9a0", "#ecd0b6", "#c99067"];
 
@@ -602,6 +610,17 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
       p.ell(fx, fy, 3.6 * u, 3.6 * u, mul(o.flower, [0.78, 0.7, 0.72]), 1.4 * u);
     }
     if (o.stripes) for (const k of [0.38, 0.66]) { const y = chin + k * (torsoBot - chin); p.stroke([[tcx - 0.62 * T.a, y], [tcx + 0.62 * T.a, y]], 4.5 * u, o.stripes); }
+    if (o.turtle) p.band([[tcx - 0.42 * T.a, chin + 0.02 * HH], [tcx + 0.42 * T.a, chin + 0.02 * HH]], shade(o.jacket, 1.35), 0.1 * HH, 1.6 * u, "round"); // roll neck
+    if (o.tie) {
+      p.poly([[tcx - 0.3 * T.a, chin], [tcx + 0.3 * T.a, chin], [tcx, chin + 0.42 * HH]], "#f4f1ea", 1.6 * u); // shirt V
+      p.poly([[tcx - 5 * u, chin + 0.03 * HH], [tcx + 5 * u, chin + 0.03 * HH], [tcx + 7 * u, chin + 0.36 * HH], [tcx, chin + 0.44 * HH], [tcx - 7 * u, chin + 0.36 * HH]], o.tie, 1.4 * u);
+    }
+    if (o.apron) { // waiter's apron: bib from mid-chest to below the hips, neck strap
+      const y0 = chin + 0.3 * HH, y1 = torsoBot + 0.32 * HH, w = 0.5 * T.a;
+      for (const s of [-1, 1]) p.stroke([[tcx + s * w * 0.8, y0], [tcx + s * 0.25 * T.a, chin + 0.02 * HH]], 2.6 * u, shade(o.apron, 0.8));
+      p.poly([[tcx - w, y0], [tcx + w, y0], [tcx + w * 1.25, y1], [tcx - w * 1.25, y1]], o.apron, 1.8 * u);
+      p.band([[tcx - w * 0.6, y0 + 0.42 * (y1 - y0)], [tcx + w * 0.6, y0 + 0.42 * (y1 - y0)]], shade(o.apron, 0.85), 1.4 * u, 0); // pocket seam
+    }
     if (o.chain) p.stroke(curve([tcx - 0.3 * T.a, chin + 0.03 * HH], [tcx, chin + 0.26 * HH], [tcx + 0.3 * T.a, chin + 0.03 * HH]), 3.4 * u, o.chain);
     if (o.sash) { const s = facing || 1; p.poly([[tcx + s * 0.55 * T.a, torsoBot - 0.3 * HH], [tcx + s * 0.75 * T.a, torsoBot + 0.05 * HH], [tcx + s * 0.45 * T.a, torsoBot + 0.02 * HH]], o.sash, 1.6 * u); }
     p.inkRing(tp, ow, thick);

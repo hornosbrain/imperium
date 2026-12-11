@@ -79,7 +79,7 @@ const M = {
 };
 
 /** a pile of banknote bundles: up to 3 neat columns, each bundle sitting exactly on the one below (no overlaps) */
-const bills = (b: Batch, o: [number, number], x: number, y: number, z: number, n: number, seed: number, spread = 0.5) => {
+export const bills = (b: Batch, o: [number, number], x: number, y: number, z: number, n: number, seed: number, spread = 0.5) => {
   let s = seed;
   x += o[0]; y += D0; z += o[1];
   const r = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
@@ -169,6 +169,12 @@ const ltex = {
     land([[790, 150], [860, 130], [900, 230], [960, 320], [1010, 360], [1000, 420], [960, 400], [940, 470], [900, 470], [910, 400], [860, 320], [810, 240]], "#9fc77a"); // Italy (boot)
     g.fillStyle = INK; g.font = "bold 44px Georgia, serif"; g.fillText("EE. UU.", 40, 330); g.fillText("ITALIA", 760, 540);
   }),
+  keys: () => ctex("calcKeysTex", 256, 256, (g) => { // 4 x 4 calculator keys
+    g.fillStyle = "#2b2a30"; g.fillRect(0, 0, 256, 256);
+    const L = ["7", "8", "9", "÷", "4", "5", "6", "×", "1", "2", "3", "−", "0", ".", "=", "+"];
+    L.forEach((t, i) => { const x = (i % 4) * 64 + 6, y = Math.floor(i / 4) * 64 + 6; g.fillStyle = i % 4 === 3 ? "#7a2630" : "#d9d6cf"; g.fillRect(x, y, 52, 52);
+      g.fillStyle = i % 4 === 3 ? "#f4f1ea" : "#26242a"; g.font = "bold 34px Arial"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(t, x + 26, y + 28); });
+  }),
   label: (t: string) => ctex("lbl" + t, 512, 128, (g) => {
     g.fillStyle = "#f4efe2"; g.fillRect(0, 0, 512, 128); g.strokeStyle = INK; g.lineWidth = 10; g.strokeRect(5, 5, 502, 118);
     g.fillStyle = INK; g.font = `bold ${t.length > 8 ? 46 : 60}px Georgia, serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(t, 256, 68);
@@ -180,23 +186,24 @@ export const buildLessons = (root: THREE.Object3D) => {
   const [ox, oz] = ORIGIN.leccion, shell = new Batch(), props = new Batch();
   const P = (x: number, y: number, z: number) => V(ox + x, D0 + y, oz + z);
   const box = (b: Batch, x0: number, y0: number, z0: number, x1: number, y1: number, z1: number, m: THREE.Material) => b.add(boxGeo(P(x0, y0, z0), P(x1, y1, z1)), m);
-  shell.add(quad(P(-6, 0.01, 5), P(6, 0.01, 5), P(6, 0.01, -5), P(-6, 0.01, -5), 6, 5), M.floor());
-  const dark = lam("studyWall", () => ({ color: "#3d4a3f" }));
+  const L3 = SET === "estudio3"; // LF03: no green or honey-yellow anywhere but the money (brand grade keeps those hues)
+  shell.add(quad(P(-6, 0.01, 5), P(6, 0.01, 5), P(6, 0.01, -5), P(-6, 0.01, -5), 6, 5), L3 ? lam("studyFloor3", () => ({ color: "#6e6a64" })) : M.floor());
+  const dark = L3 ? lam("studyWall3", () => ({ color: "#3a3a40" })) : lam("studyWall", () => ({ color: "#3d4a3f" }));
   shell.add(quad(P(-6, 0, -5), P(6, 0, -5), P(6, 4.6, -5), P(-6, 4.6, -5)), dark);
   shell.add(quad(P(-6, 0, 5), P(-6, 0, -5), P(-6, 4.6, -5), P(-6, 4.6, 5)), dark);
   shell.add(quad(P(6, 0, -5), P(6, 0, 5), P(6, 4.6, 5), P(6, 4.6, -5)), dark);
-  shell.add(quad(P(-6.1, 4.55, -5.1), P(6.1, 4.55, -5.1), P(6.1, 4.55, 5.1), P(-6.1, 4.55, 5.1)), lam("studyCeil", () => ({ color: "#2e3830" })));
+  shell.add(quad(P(-6.1, 4.55, -5.1), P(6.1, 4.55, -5.1), P(6.1, 4.55, 5.1), P(-6.1, 4.55, 5.1)), (L3 ? lam("studyCeil3", () => ({ color: "#2c2c32" })) : lam("studyCeil", () => ({ color: "#2e3830" }))));
   const sh = lam("bookshelf", () => ({ map: ltex.shelves() }));
   for (const [x0, x1] of [[-5.8, -3.2], [3.2, 5.8]]) { box(props, x0, 0, -4.98, x1, 3.6, -4.5, M.trim()); props.add(quad(P(x0 + 0.1, 0.1, -4.49), P(x1 - 0.1, 0.1, -4.49), P(x1 - 0.1, 3.5, -4.49), P(x0 + 0.1, 3.5, -4.49), 1, 2), sh); }
-  props.add(quad(P(-2.8, 1.2, -4.97), P(2.8, 1.2, -4.97), P(2.8, 3.9, -4.97), P(-2.8, 3.9, -4.97)), lam("chalkboard", () => ({ map: ltex.board() })));
+  props.add(quad(P(-2.8, 1.2, -4.97), P(2.8, 1.2, -4.97), P(2.8, 3.9, -4.97), P(-2.8, 3.9, -4.97)), (L3 ? lam("chalkboard3", () => ({ color: "#26252b" })) : lam("chalkboard", () => ({ map: ltex.board() }))));
   // table: wooden frame, felt top
   box(props, -2.4, 0.82, -1.4, 2.4, 0.92, 1.4, M.wood());
-  props.add(quad(P(-2.3, 0.925, 1.3), P(2.3, 0.925, 1.3), P(2.3, 0.925, -1.3), P(-2.3, 0.925, -1.3), 3, 2), lam("felt", () => ({ map: ltex.felt() })));
+  props.add(quad(P(-2.3, 0.925, 1.3), P(2.3, 0.925, 1.3), P(2.3, 0.925, -1.3), P(-2.3, 0.925, -1.3), 3, 2), (L3 ? lam("felt3", () => ({ color: "#4a4a52" })) : lam("felt", () => ({ map: ltex.felt() }))));
   for (const [x, z] of [[-2.2, -1.2], [2.2, -1.2], [-2.2, 1.2], [2.2, 1.2]]) box(props, x - 0.09, 0, z - 0.09, x + 0.09, 0.82, z + 0.09, M.wood());
   // lamp over the table (emissive shade underside)
   if (!(SET === "leccion_embudo")) { // the funnel shot looks down from above: no lamp in the way
   props.add(new THREE.CylinderGeometry(0.02, 0.02, 1.4, 6).translate(ox, D0 + 3.85, oz), M.iron());
-  props.add(new THREE.ConeGeometry(0.55, 0.4, 20, 1, true).translate(ox, D0 + 2.95, oz), lam("lampShade", () => ({ color: "#2f6a43", side: THREE.DoubleSide }))); }
+  props.add(new THREE.ConeGeometry(0.55, 0.4, 20, 1, true).translate(ox, D0 + 2.95, oz), (L3 ? lam("lampShade3", () => ({ color: "#2b2a30", side: THREE.DoubleSide })) : lam("lampShade", () => ({ color: "#2f6a43", side: THREE.DoubleSide })))); }
   const VAR = SET.startsWith("leccion") ? LF.variant ?? "mapa" : "mapa";
   if (VAR === "embudo") { // lesson 3: huge funnel, tiny spout, coupons jammed in the neck
     props.add(new THREE.CylinderGeometry(0.95, 0.06, 1.3, 32, 1, true).translate(ox, D0 + 1.85, oz), lam("funnel", () => ({ color: "#9aa3ad", side: THREE.DoubleSide })));
@@ -224,6 +231,17 @@ export const buildLessons = (root: THREE.Object3D) => {
     const pawn = new THREE.LatheGeometry(pts, 20).scale(0.22, 0.22, 0.22), pm = lam("pawnLight", () => ({ color: "#e9e4d8" }));
     for (let i = 0; i < 40; i++) { const r = 0.12 + Math.sqrt(i) * 0.09, a = Math.PI * (0.08 + 0.84 * ((i * 0.618) % 1));
       props.add(pawn.clone().translate(ox + Math.cos(a) * r, D0 + 0.935, oz - 0.38 + Math.sin(a) * r), pm); }
+  } else if (SET === "estudio3") { // LF03 estudio: share blocks rising like a bar chart, cash, a giant calculator
+    const blk = lam("lblACCIONES", () => ({ map: ltex.label("ACCIONES") })), side = lam("blkSide", () => ({ color: "#d9d6cf" }));
+    [1, 2, 4, 7].forEach((n, c) => { for (let k = 0; k < n; k++) { const x = -2.0 + c * 0.42, y = 0.93 + k * 0.2, z = 0.2;
+      props.add(boxGeo(P(x - 0.18, y, z - 0.12), P(x + 0.18, y + 0.19, z + 0.12)), side);
+      props.add(quad(P(x - 0.18, y + 0.02, z + 0.121), P(x + 0.18, y + 0.02, z + 0.121), P(x + 0.18, y + 0.17, z + 0.121), P(x - 0.18, y + 0.17, z + 0.121)), blk); } });
+    bills(props, [ox, oz], 1.45, 0.93, 0.45, 12, 29, 0.5);
+    const calc = lam("calcBody", () => ({ color: "#2b2a30" })), keys = lam("calcKeys", () => ({ map: ltex.keys() })), scr = lam("calcScreen", () => ({ map: ltex.label("3 %") }));
+    props.add(new THREE.BoxGeometry(0.7, 0.95, 0.12).rotateX(-0.3).translate(ox + 0.55, D0 + 1.38, oz - 0.55), calc);
+    props.add(new THREE.PlaneGeometry(0.56, 0.5).rotateX(-0.3).translate(ox + 0.55, D0 + 1.26, oz - 0.44), keys);
+    props.add(new THREE.PlaneGeometry(0.56, 0.16).rotateX(-0.3).translate(ox + 0.55, D0 + 1.7, oz - 0.33), scr);
+    box(props, 0.3, 0.93, -0.78, 0.8, 0.98, -0.4, M.wood()); // stand
   } else if (SET === "estudio") { // LF02 estudio: the jackpot on the table (2D graphics go on top)
     bills(props, [ox, oz], -1.3, 0.93, 0.25, 18, 11, 0.6); bills(props, [ox, oz], 1.35, 0.93, 0.35, 12, 29, 0.5);
     const tk = lam("ticket", () => ({ map: ltex.label("LOTERÍA") }));

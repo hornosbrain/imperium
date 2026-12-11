@@ -16,7 +16,7 @@ const sign = (key: string, text: string, bg: string, fg: string, w = 1024, h = 1
 const flat = (key: string, color: string) => lam(key, () => ({ color }));
 
 /** open room around ORIGIN[k]: floor, back + side walls, downward ceiling; returns helpers in local coords */
-const room = (k: string, w: number, d: number, h: number, floor: THREE.Material, wall: THREE.Material, ceil: string) => {
+export const room = (k: string, w: number, d: number, h: number, floor: THREE.Material, wall: THREE.Material, ceil: string) => {
   const [ox, oz] = ORIGIN[k], shell = new Batch(), props = new Batch();
   const P = (x: number, y: number, z: number) => V(ox + x, D0 + y, oz + z);
   const box = (x0: number, y0: number, z0: number, x1: number, y1: number, z1: number, m: THREE.Material, b = props) => b.add(boxGeo(P(x0, y0, z0), P(x1, y1, z1)), m);

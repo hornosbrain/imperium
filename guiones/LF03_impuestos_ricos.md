@@ -76,7 +76,7 @@ Lo primero: Víctor casi no cobra sueldo.
 Y no es un chiste. Durante años, Bezos cobró de sueldo en Amazon unos ochenta y un mil dólares al año. Lo que cobra un buen ingeniero.
 (VISUAL: esquema: «Sueldo → IRPF hasta el 47 %». Flecha roja hacia una tijera.)
 (CAPTION: el sueldo es lo que *más* paga)
-¿Por qué? Porque el sueldo es lo que más paga. En España, la nómina puede llegar a pagar cerca de la mitad en IRPF en los tramos altos.
+¿Por qué? Porque el sueldo es lo que más paga. En España, la nómina puede llegar a pagar cerca de la mitad en impuestos en los tramos altos.
 Y se cobra en el momento. No hay forma de esconderlo.
 (VISUAL: Carlos en la barra: cada vez que cobra, un brazo 2D de Hacienda se lleva su trozo. Tic, tic, tic, cada mes.)
 Carlos cobra por su tiempo. Cada hora que trabaja pasa por la tijera.
@@ -166,7 +166,7 @@ En Estados Unidos, para los hijos, es como si hubieran comprado esas acciones el
 (VISUAL: los hijos venden un poco de acciones y devuelven la deuda al banquero. El banquero tacha «40 M€» de su libreta.)
 Venden lo justo para pagar las deudas, casi sin ganancia, y el resto sigue creciendo para la siguiente generación.
 (VISUAL: ficha: «En España: la ganancia del fallecido tampoco paga IRPF, pero los herederos pagan el Impuesto de Sucesiones (muy distinto según la comunidad)».)
-En España funciona parecido con la ganancia: el que muere no paga IRPF por ella. Pero los herederos pagan el Impuesto de Sucesiones, que según la comunidad puede ser casi nada o un buen mordisco.
+En España funciona parecido con la ganancia: el que muere no paga impuesto sobre la renta por ella. Pero los herederos pagan el Impuesto de Sucesiones, que según la comunidad puede ser casi nada o un buen mordisco.
 (VISUAL: las tres cartas juntas otra vez: COMPRA · PIDE PRESTADO · MUERE.)
 Compra, pide prestado, muere. En inglés le llaman «Buy, Borrow, Die».
 (VISUAL: Víctor (en una foto enmarcada en la notaría) sonríe.)
@@ -182,12 +182,12 @@ Si caen mucho, el banco mira la garantía y ve que ya no cubre la deuda.
 (VISUAL: teléfono 3D que suena sobre la mesa de Víctor. Rótulo: «LLAMADA DE MARGEN».)
 Y te llama. Es lo que se llama una llamada de margen: o pones más dinero ya, o el banco vende tus acciones. Al precio que sea. Ese mismo día.
 (VISUAL: ficha 2D: «AUBREY McCLENDON · fundador de Chesapeake Energy · octubre de 2008».)
-Le pasó a Aubrey McClendon, fundador de una de las mayores petroleras de gas de Estados Unidos.
+Le pasó a Aubrey McClendon, fundador de una de las mayores empresas de gas de Estados Unidos.
 (VISUAL: gráfico de 2008: caída de la bolsa. Las acciones de su empresa se desploman.)
 Había pedido prestado con sus acciones como garantía. En la crisis de 2008, la bolsa se hundió.
 (VISUAL: contador: «94 %» en rojo, sello «VENDIDO».)
 (CAPTION: tuvo que vender el *94 %*)
-En pocos días le obligaron a vender alrededor del noventa y cuatro por ciento de sus acciones. Más de quinientos millones, vendidos en el peor momento posible.
+En tres días le obligaron a vender alrededor del noventa y cuatro por ciento de sus acciones. Más de quinientos millones, vendidos en el peor momento posible.
 (VISUAL: el bloque de acciones de Víctor se rompe en trozos y se los lleva el banquero con una carretilla.)
 Lo que había tardado años en construir, se fue en una semana.
 (VISUAL: esquema: «Deuda + algo que cae = te obligan a vender en el peor momento».)
@@ -239,6 +239,6 @@ La pregunta es si va a ser lo único que tienes.
 ## Notas
 
 - **Duración:** ~1.310 palabras de voz → ~8:45 a tempo normal de Gabo (LF02: ~150 palabras/min). Si sale corto, alargar con guion, nunca frenando la voz.
-- **Datos a verificar antes de la voz** [VERIFICAR]: Bezos 0 $ en 2007 y 2011 y la deducción de 4.000 $ (ProPublica, 8/6/2021); sueldo de 81.840 $; 401.000 M$ y 13.600 M$ → 3,4 % de los 25 más ricos (ProPublica); ~14 % de una familia media en EE. UU.; McClendon octubre 2008, ~94 % de sus acciones, >500 M$; traspasos entre fondos sin tributar en España (art. 94 LIRPF); exención de la «plusvalía del muerto» en IRPF (art. 33.3.b LIRPF); IRPF máximo ~47 % (varía por comunidad).
+- **Datos verificados (11/12/2026, ProPublica 2021, proxy de Amazon, Reuters/NPR 2008):** Bezos 0 $ en 2007 y 2011 y la deducción de 4.000 $ (ProPublica, 8/6/2021); sueldo de 81.840 $; 401.000 M$ y 13.600 M$ → 3,4 % de los 25 más ricos (ProPublica); ~14 % de una familia media en EE. UU.; McClendon octubre 2008, ~94 % de sus acciones, >500 M$; traspasos entre fondos sin tributar en España (art. 94 LIRPF); exención de la «plusvalía del muerto» en IRPF (art. 33.3.b LIRPF); IRPF máximo ~47 % (varía por comunidad).
 - **Música:** las dos pistas de jazz dan 6:08 y el video ~8:40: falta una tercera pista o repetir Covert Affair en el cierre. Decidir en la fase 5.
 - **Re-enganches:** cada carta (COMPRA, PIDE PRESTADO, MUERE) abre la siguiente; la trampa se promete en la intro y se paga en el 5:50; las reglas se prometen en la intro («lo que sí puedes copiar») y cierran el bucle.
