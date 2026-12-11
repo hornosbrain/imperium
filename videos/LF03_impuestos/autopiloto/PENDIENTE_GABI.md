@@ -1,0 +1,3 @@
+- Escuchar `audio/LF03_mezcla.mp3` (8:35) y dar OK o pedir cambios antes de lanzar la nube.
+- Zip `videos/LF03_impuestos_nube.zip` (158 MB): ¿lo subo a Drive?
+- Para la nube no hace falta ninguna clave.

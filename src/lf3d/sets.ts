@@ -237,7 +237,7 @@ export const buildLessons = (root: THREE.Object3D) => {
       props.add(boxGeo(P(x - 0.18, y, z - 0.12), P(x + 0.18, y + 0.19, z + 0.12)), side);
       props.add(quad(P(x - 0.18, y + 0.02, z + 0.121), P(x + 0.18, y + 0.02, z + 0.121), P(x + 0.18, y + 0.17, z + 0.121), P(x - 0.18, y + 0.17, z + 0.121)), blk); } });
     bills(props, [ox, oz], 1.45, 0.93, 0.45, 12, 29, 0.5);
-    const calc = lam("calcBody", () => ({ color: "#2b2a30" })), keys = lam("calcKeys", () => ({ map: ltex.keys() })), scr = lam("calcScreen", () => ({ map: ltex.label("3 %") }));
+    const calc = lam("calcBody", () => ({ color: "#2b2a30" })), keys = lam("calcKeys", () => ({ map: ltex.keys() })), scr = lam("calcScreen", () => ({ map: ltex.label("") }));
     props.add(new THREE.BoxGeometry(0.7, 0.95, 0.12).rotateX(-0.3).translate(ox + 0.55, D0 + 1.38, oz - 0.55), calc);
     props.add(new THREE.PlaneGeometry(0.56, 0.5).rotateX(-0.3).translate(ox + 0.55, D0 + 1.26, oz - 0.44), keys);
     props.add(new THREE.PlaneGeometry(0.56, 0.16).rotateX(-0.3).translate(ox + 0.55, D0 + 1.7, oz - 0.33), scr);

@@ -657,8 +657,8 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   if (prop === "phone") { // móvil delante del pecho, pantalla encendida
     const c = tcx - 0.05 * T.a;
     p.poly([[c - 15 * u, chin + 0.12 * HH], [c + 15 * u, chin + 0.12 * HH], [c + 15 * u, chin + 0.62 * HH], [c - 15 * u, chin + 0.62 * HH]], "#1e1c26", 2.4 * u);
-    p.poly([[c - 11 * u, chin + 0.17 * HH], [c + 11 * u, chin + 0.17 * HH], [c + 11 * u, chin + 0.56 * HH], [c - 11 * u, chin + 0.56 * HH]], "#9fe0ff", 0);
-    p.poly([[c - 7 * u, chin + 0.3 * HH], [c + 7 * u, chin + 0.3 * HH], [c + 7 * u, chin + 0.38 * HH], [c - 7 * u, chin + 0.38 * HH]], "#3a8f5a", 0); // green "+%" bar
+    p.poly([[c - 11 * u, chin + 0.17 * HH], [c + 11 * u, chin + 0.17 * HH], [c + 11 * u, chin + 0.56 * HH], [c - 11 * u, chin + 0.56 * HH]], "#e8e6e0", 0);
+    p.poly([[c - 7 * u, chin + 0.3 * HH], [c + 7 * u, chin + 0.3 * HH], [c + 7 * u, chin + 0.38 * HH], [c - 7 * u, chin + 0.38 * HH]], "#c0353a", 0); // red alert bar (Imperium: no green except money)
   }
   if (prop === "notebook") { // libreta de periodista delante del pecho
     p.poly([[tcx - 0.1 * T.a - 16 * u, chin + 0.5 * HH], [tcx - 0.1 * T.a + 16 * u, chin + 0.5 * HH], [tcx - 0.1 * T.a + 16 * u, chin + 0.78 * HH], [tcx - 0.1 * T.a - 16 * u, chin + 0.78 * HH]], "#f4efe2", 2.2 * u);

@@ -19,6 +19,7 @@ Mezcla: `sonido.py` → `audio/mezcla.wav` (y `audio/LF03_mezcla.mp3` para escuc
 - [x] La música va por debajo de la voz: jazz a −26,3 LUFS frente a la voz a −16,0 LUFS (10 LU menos) y además baja con sidechain mientras habla Gabo; se apaga en 5 s al final.
   - «Covert Affair» 0:00–3:09, empalme cruzado (2 s) con «Covert Affair» desde 0:28 en «paso dos» (3:07); «Night on the Docks - Sax» entra con cruce de 2 s en 5:41, justo en la llamada de margen (cambio de tono a la ruina y la lección) y cubre hasta el final (8:35). Ambas Kevin MacLeod, CC BY 4.0: crédito en `youtube.md`.
 - [x] Master −13,9 LUFS integrado, pico −1,5 dBFS. Sin clipping.
+- [x] `earshot timeline audio/mezcla.wav`: narración reconocida en todas las secciones, música jazz de fondo, −13,9 LUFS, LRA 3,1; los huecos son pausas de voz de 0,3-0,4 s (la pista de jazz tiene silencios cortos); cola final de 5 s que se apaga.
 - [x] Duración de la mezcla = vídeo + cierre (515 s).
 
 Pendiente (no bloquea el zip, orden de Gabi 11/12): Gabi escucha `audio/LF03_mezcla.mp3` antes de lanzar la nube. Si pide cambios, se rehace solo la mezcla con `sonido.py`.

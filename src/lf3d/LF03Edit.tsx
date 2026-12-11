@@ -23,7 +23,7 @@ const ease = (f: number, a: number, b: number, e = Easing.out(Easing.cubic)) => 
 const Caption: React.FC<{ text: string; frames: number }> = ({ text, frames }) => {
   const f = useCurrentFrame(), words = text.split(" ");
   const out = interpolate(f, [frames - 5, frames], [1, 0], clampI);
-  return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 120, opacity: out }}>
+  return <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 120, opacity: out, background: "linear-gradient(to top, rgba(11,11,12,.75) 0%, rgba(11,11,12,.45) 22%, rgba(11,11,12,0) 38%)" }}>
     <div style={{ maxWidth: 1500, textAlign: "center", ...txt(76, C.hueso, 700, cinzel), textShadow: outline }}>
       {words.map((w, i) => { const key = w.includes("*"), a = interpolate(f, [i * 2, i * 2 + 5], [0, 1], clampI);
         return <span key={i} style={{ opacity: a, display: "inline-block", transform: `translateY(${(1 - a) * 18}px)`, color: key ? C.oro : C.hueso, fontSize: key ? 86 : undefined, marginRight: 24 }}>{w.replace(/\*/g, "")}</span>; })}
@@ -40,7 +40,7 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
   switch (c.kind) {
     case "cap": return <Caption text={c.text} frames={c.frames} />;
     case "big": return <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 110, opacity: out }}>
-      <div style={{ transform: `scale(${pop})`, ...txt(c.text.length > 16 ? 96 : 140, money(c.text), 700, cinzel), textShadow: outline, textAlign: "center", maxWidth: 1600 }}>{c.text}</div></AbsoluteFill>;
+      <div style={{ transform: `scale(${pop})`, ...txt(c.text.length > 16 ? 96 : 140, money(c.text), 700, cinzel), textShadow: outline, textAlign: "center", maxWidth: 1600, padding: "14px 50px", background: "rgba(11,11,12,.72)", borderRadius: 20 }}>{c.text}</div></AbsoluteFill>;
     case "stamp": {
       const s = interpolate(f, [0, 5], [2.4, 1], { ...clampI, easing: Easing.in(Easing.cubic) }), sh = f > 4 && f < 10 ? 6 * Math.sin(f * 3) : 0;
       return <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: out }}>
@@ -49,7 +49,7 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
     case "zero": { // the tax-return box with a giant 0 $: the card zooms out from the box (hook, frame 0 already moving)
       const z = interpolate(f, [0, 16], [2.6, 1], { ...clampI, easing: Easing.out(Easing.exp) });
       return <Panel><div style={{ transform: `scale(${z})`, opacity: out, textAlign: "center" }}>
-        <div style={{ ...txt(40, C.gris, 600), letterSpacing: "0.3em", marginBottom: 18 }}>IMPUESTO SOBRE LA RENTA · {parts[1]}</div>
+        <div style={{ ...txt(52, C.hueso, 700), letterSpacing: "0.2em", marginBottom: 18, textShadow: outline }}>IMPUESTO SOBRE LA RENTA · {parts[1]}</div>
         <div style={{ display: "inline-block", padding: "10px 90px", border: `8px solid ${C.hueso}`, borderRadius: 18, background: "#141416" }}>
           <div style={{ ...txt(300, C.oro, 700, cinzel), textShadow: outline }}>{parts[0]}</div></div></div></Panel>;
     }
@@ -57,7 +57,7 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
       const x = interpolate(pop, [0, 1], [-700, 0]);
       return <AbsoluteFill style={{ opacity: out }}><div style={{ position: "absolute", left: 90, top: 120, transform: `translateX(${x}px)`, padding: "26px 40px", background: "rgba(11,11,12,.84)", borderLeft: `10px solid ${C.hueso}`, borderRadius: 8, maxWidth: 900 }}>
         <div style={{ ...txt(64, C.hueso, 700, cinzel) }}>{parts[0]}</div>
-        {parts[1] ? <div style={{ ...txt(40, C.gris, 600), letterSpacing: "0.08em", marginTop: 10 }}>{parts[1]}</div> : null}
+        {parts[1] ? <div style={{ ...txt(50, "#cfccc4", 600), marginTop: 10 }}>{parts[1]}</div> : null}
         {parts[2] ? <div style={{ ...txt(96, money(parts[2]), 700), marginTop: 12, transform: `scale(${sp(f - 8, fps, 10)})`, transformOrigin: "0 50%" }}>{parts[2]}</div> : null}
       </div></AbsoluteFill>;
     }
@@ -75,12 +75,17 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
           <circle cx="26" cy="26" r="18" fill="none" stroke={C.hueso} strokeWidth="9" /><circle cx="26" cy="84" r="18" fill="none" stroke={C.hueso} strokeWidth="9" /></svg>
       </div></AbsoluteFill>;
     }
-    case "cols": { // two columns: "label A|value A|label B|value B", A grows tick by tick, B stays empty
-      const g = ease(f, 6, Math.max(20, c.frames - 16), Easing.inOut(Easing.cubic));
-      return <Panel><div style={{ display: "flex", gap: 220, alignItems: "flex-end", height: 680, opacity: out }}>
-        {[[parts[0], parts[1], g], [parts[2], parts[3], 0.015]].map(([lab, val, h], i) => <div key={i} style={{ textAlign: "center", width: 420 }}>
-          <div style={{ ...txt(56, money(String(val)), 700), marginBottom: 18 }}>{val}</div>
-          <div style={{ height: 440 * Number(h) + 6, background: i ? C.grisOsc : C.hueso, border: `6px solid ${INKC}`, borderRadius: 10 }} />
+    case "cols": { // "label A|value A|label B|value B": numbers -> bars to scale; text -> two boxes side by side
+      const num = (v: string) => /^~?[\d.,]+\s*[%$€]?$/.test(v.trim()) ? parseFloat(v.replace(/[^\d,.]/g, "").replace(",", ".")) : NaN;
+      const nA = num(parts[1]), nB = num(parts[3]), g = ease(f, 6, Math.max(20, c.frames - 16), Easing.inOut(Easing.cubic));
+      if (isNaN(nA) || isNaN(nB)) return <Panel dark><div style={{ display: "flex", gap: 90, opacity: out }}>
+        {[[parts[0], parts[1]], [parts[2], parts[3]]].map(([lab, val], i) => <div key={i} style={{ textAlign: "center", transform: `scale(${sp(f - i * 8, fps, 11)})` }}>
+          <div style={{ ...txt(76, C.hueso, 700, cinzel), marginBottom: 20 }}>{lab}</div><Box w={620} col={money(val) === C.oro ? C.oro : C.hueso}>{val}</Box></div>)}</div></Panel>;
+      const mx = Math.max(nA, nB);
+      return <Panel dark><div style={{ display: "flex", gap: 220, alignItems: "flex-end", height: 700, opacity: out }}>
+        {[[parts[0], parts[1], nA], [parts[2], parts[3], nB]].map(([lab, val, n], i) => <div key={i} style={{ textAlign: "center", width: 440 }}>
+          <div style={{ ...txt(80, money(String(val)), 700), marginBottom: 18 }}>{val}</div>
+          <div style={{ height: Math.max(10, 440 * (Number(n) / mx) * g), background: i ? C.gris : C.hueso, border: `6px solid ${INKC}`, borderRadius: 10 }} />
           <div style={{ ...txt(60, C.hueso, 700, cinzel), marginTop: 20 }}>{lab}</div></div>)}
       </div></Panel>;
     }
@@ -109,7 +114,7 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
     case "growth": { // gold bars rise one after another: "1 M€|10 M€|50 M€|100 M€"; text ending "|erase": the gain above the first bar glows then wipes away
       const erase = parts[parts.length - 1] === "erase", vals = parts.filter((p) => p !== "erase"), nums = vals.map((v) => parseFloat(v.replace(",", "."))), mx = Math.max(...nums);
       const wipe = erase ? ease(f, c.frames * 0.45, c.frames * 0.75, Easing.inOut(Easing.cubic)) : 0, glow = erase ? 0.5 + 0.5 * Math.sin(f * 0.6) : 0;
-      return <Panel><div style={{ display: "flex", gap: 70, alignItems: "flex-end", height: 700, opacity: out }}>
+      return <Panel dark><div style={{ display: "flex", gap: 70, alignItems: "flex-end", height: 700, opacity: out }}>
         {vals.map((v, i) => { const h = (nums[i] / mx) * 520 * ease(f, 4 + i * 8, 16 + i * 8), base = (nums[0] / mx) * 520;
           return <div key={i} style={{ textAlign: "center", width: 250 }}>
             <div style={{ ...txt(54, C.oro, 700), marginBottom: 12, opacity: i && wipe > 0.9 ? 0.3 : 1 }}>{v}</div>
@@ -124,8 +129,8 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
       return <Panel><div style={{ display: "flex", alignItems: "center", gap: 30, opacity: out }}>
         {B.map((b, i) => { const cross = b.startsWith("~"), t = b.replace("~", ""), s = sp(f - i * 10, fps, 11);
           return <React.Fragment key={i}>
-            {i ? <div style={{ textAlign: "center", width: 220, opacity: ease(f, i * 10 - 4, i * 10 + 4) }}><div style={{ ...txt(120, C.hueso) }}>→</div>
-              {label ? <div style={{ ...txt(34, money(label), 600) }}>{label}</div> : null}</div> : null}
+            {i ? <div style={{ textAlign: "center", minWidth: 220, opacity: ease(f, i * 10 - 4, i * 10 + 4) }}><div style={{ ...txt(120, C.hueso) }}>→</div>
+              {label ? <div style={{ ...txt(46, money(label), 700), whiteSpace: "nowrap" }}>{label}</div> : null}</div> : null}
             <div style={{ position: "relative", transform: `scale(${s})` }}><Box w={B.length > 2 ? 440 : 560} col={money(t) === C.oro ? C.oro : C.hueso}>{t}</Box>
               {cross ? <div style={{ position: "absolute", left: -20, right: -20, top: "46%", height: 16, background: RED, transform: `rotate(-12deg) scaleX(${ease(f, i * 10 + 8, i * 10 + 16)})` }} /> : null}</div>
           </React.Fragment>; })}
@@ -133,13 +138,14 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
     }
     case "curves": { // two growth curves: taxed every year (low) vs left alone (high); the gap fills in gold
       const k = ease(f, 4, c.frames - 18, Easing.inOut(Easing.cubic)), W = 1300, H = 560, N = 40;
-      const pt = (r: number, i: number) => [80 + (i / N) * (W - 120), H - 40 - ((Math.pow(1 + r, i / 2) - 1) / (Math.pow(1.1, N / 2) - 1)) * (H - 100)];
+      const pt = (r: number, i: number) => [80 + (i / N) * (W - 120), H - 40 - ((Math.pow(1 + r, i / 2) - 1) / (Math.pow(1.1, N / 2) - 1)) * (H - 180)];
       const path = (r: number) => Array.from({ length: Math.round(N * k) + 1 }, (_, i) => pt(r, i)).map(([x, y], i) => `${i ? "L" : "M"}${x},${y}`).join(" ");
       const hi = Array.from({ length: Math.round(N * k) + 1 }, (_, i) => pt(0.1, i)), lo = Array.from({ length: Math.round(N * k) + 1 }, (_, i) => pt(0.07, i)).reverse();
-      return <Panel><svg width={W} height={H + 60} style={{ opacity: out }}>
+      return <Panel dark><svg width={W} height={H + 60} style={{ opacity: out }}>
         <path d={[...hi, ...lo].map(([x, y], i) => `${i ? "L" : "M"}${x},${y}`).join(" ") + "Z"} fill={C.oro} opacity={0.55} />
         <path d={path(0.07)} fill="none" stroke={C.gris} strokeWidth={10} /><path d={path(0.1)} fill="none" stroke={C.hueso} strokeWidth={12} />
-        <text x={W - 40} y={80} textAnchor="end" style={txt(44, C.hueso)}>SIN TOCAR</text><text x={W - 40} y={H - 120} textAnchor="end" style={txt(44, C.gris)}>CON IMPUESTOS CADA AÑO</text>
+        <rect x={80} y={14} width={50} height={14} fill={C.hueso} /><text x={146} y={34} fill={C.hueso} style={txt(52, C.hueso)}>SIN TOCAR</text>
+        <rect x={80} y={74} width={50} height={14} fill={C.gris} /><text x={146} y={94} fill={C.gris} style={txt(52, C.gris)}>CON IMPUESTOS CADA AÑO</text>
       </svg></Panel>;
     }
     case "icon": { // small drawn gags: inspector (magnifier + ?), snowball, phone (margin call), plant (money tree)
@@ -168,8 +174,8 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
                 display: "flex", justifyContent: "center", alignItems: "center", ...txt(36, C.oro) }}>€</div>; })}</div>; }
         return null;
       };
-      return <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: out, background: "rgba(11,11,12,.45)" }}>
-        <div style={{ transform: `scale(${pop})`, textAlign: "center" }}>{draw()}{label ? <div style={{ ...txt(60, money(label), 700, cinzel), marginTop: 10, textShadow: outline }}>{label}</div> : null}</div></AbsoluteFill>;
+      return <AbsoluteFill style={{ justifyContent: "center", alignItems: t === "bola" ? "center" : "flex-end", paddingRight: t === "bola" ? 0 : 160, opacity: out, background: "rgba(11,11,12,.45)" }}>
+        <div style={{ transform: `scale(${pop})`, textAlign: "center" }}>{draw()}{label ? <div style={{ ...txt(84, money(label), 700, cinzel), marginTop: 10, textShadow: outline }}>{label}</div> : null}</div></AbsoluteFill>;
     }
     case "calc": { // lines of a sum appear one by one: "+7 M€ al año|−60.000 € de intereses|= +6,94 M€"
       return <Panel><div style={{ padding: "40px 80px", background: "#141416", border: `6px solid ${C.hueso}`, borderRadius: 24, opacity: out, minWidth: 1000 }}>
@@ -179,7 +185,7 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
     }
     case "cycle": { // four labels round a circle, an arrow runs round: SUBEN → PRESTAMO → VIVE → OTRO PRÉSTAMO
       const R = 280, a = (f / FPS) * 120;
-      return <Panel><div style={{ position: "relative", width: 900, height: 820, opacity: out }}>
+      return <Panel dark><div style={{ position: "relative", width: 900, height: 820, opacity: out }}>
         <div style={{ position: "absolute", left: 450 - R, top: 410 - R, width: 2 * R, height: 2 * R, borderRadius: "50%", border: `8px dashed ${C.gris}` }} />
         <svg width="60" height="60" viewBox="0 0 60 60" style={{ position: "absolute", left: 450 - 30, top: 410 - R - 30, transformOrigin: `30px ${R + 30}px`, transform: `rotate(${a}deg)` }}><path d="M8 8 L56 30 L8 52 Z" fill={C.hueso} /></svg>
         {parts.map((p, i) => { const an = (i / parts.length) * Math.PI * 2 - Math.PI / 2, s = sp(f - i * 6, fps, 11);
@@ -198,9 +204,9 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
       const k = ease(f, 2, c.frames * 0.7, Easing.linear), W = 1300, H = 560, N = 30;
       const y = (i: number) => (i < 20 ? 420 - i * 15 : 120 + (i - 20) * 40), pts = Array.from({ length: Math.round(N * k) + 1 }, (_, i) => [80 + i * ((W - 160) / N), y(i)]);
       const drop = k > 0.67;
-      return <Panel><svg width={W} height={H + 80} style={{ opacity: out, transform: drop ? `translate(${4 * Math.sin(f * 3)}px,0)` : undefined }}>
-        <path d={pts.map(([x, yy], i) => `${i ? "L" : "M"}${x},${yy}`).join(" ")} fill="none" stroke={drop ? RED : C.hueso} strokeWidth={14} strokeLinejoin="round" />
-        {parts[0] ? <text x={W / 2} y={H + 60} textAnchor="middle" style={txt(56, C.hueso, 700, cinzel)}>{parts[0]}</text> : null}</svg></Panel>;
+      return <Panel dark><svg width={W} height={H + 80} style={{ opacity: out, transform: drop ? `translate(${4 * Math.sin(f * 3)}px,0)` : undefined }}>
+        <path d={pts.map(([x, yy], i) => `${i ? "L" : "M"}${x},${yy}`).join(" ")} fill="none" stroke={drop ? RED : C.hueso} strokeWidth={22} strokeLinejoin="round" />
+        {parts[0] ? <text x={W / 2} y={H + 60} textAnchor="middle" fill={C.hueso} style={txt(56, C.hueso, 700, cinzel)}>{parts[0]}</text> : null}</svg></Panel>;
     }
     case "versus": { // left ✗ / right ✓: "TARJETA AL 20 % → UN MÓVIL|PISO · FORMACIÓN · FONDO"
       return <Panel><div style={{ display: "flex", gap: 120, opacity: out }}>
@@ -212,11 +218,12 @@ const Card3: React.FC<{ c: Card }> = ({ c }) => {
     case "lines67": { // nómina-only line stops at 67; the other (nómina + inversión) keeps going
       const k = ease(f, 4, c.frames - 14, Easing.inOut(Easing.cubic)), W = 1300;
       const X = 80 + (W - 160) * k, stop = 80 + (W - 160) * 0.66;
-      return <Panel><svg width={W} height={620} style={{ opacity: out }}>
-        <line x1={80} y1={420} x2={Math.min(X, stop)} y2={420} stroke={C.gris} strokeWidth={14} />
-        {X > stop ? <text x={stop} y={380} textAnchor="middle" style={txt(46, C.gris)}>67 AÑOS: SE ACABA</text> : null}
-        <path d={`M80,300 Q${80 + (X - 80) * 0.6},300 ${X},${300 - 220 * k * k}`} fill="none" stroke={C.oro} strokeWidth={14} />
-        <text x={90} y={500} style={txt(44, C.gris)}>SOLO NÓMINA</text><text x={90} y={260} style={txt(44, C.oro)}>NÓMINA + LO QUE CRECE €</text></svg></Panel>;
+      return <Panel dark><svg width={W} height={620} style={{ opacity: out }}>
+        <line x1={80} y1={520} x2={Math.min(X, stop)} y2={520} stroke={C.gris} strokeWidth={14} />
+        {X > stop ? <text x={stop} y={590} textAnchor="middle" fill={C.hueso} style={txt(52, C.hueso)}>67 AÑOS: SE ACABA</text> : null}
+        <path d={`M80,380 Q${80 + (X - 80) * 0.6},380 ${X},${380 - 240 * k * k}`} fill="none" stroke={C.oro} strokeWidth={14} />
+        <rect x={80} y={14} width={50} height={14} fill={C.oro} /><text x={146} y={34} fill={C.oro} style={txt(52, C.oro)}>NÓMINA + LO QUE CRECE</text>
+        <rect x={80} y={74} width={50} height={14} fill={C.gris} /><text x={146} y={94} fill={C.gris} style={txt(52, C.gris)}>SOLO NÓMINA</text></svg></Panel>;
     }
     case "regla": {
       const y = interpolate(pop, [0, 1], [-1100, 0]), up = interpolate(f, [c.frames - 7, c.frames], [0, -1100], { ...clampI, easing: Easing.in(Easing.cubic) });

@@ -13,6 +13,7 @@ const browserExecutable = "C:/Program Files/Google/Chrome/Application/chrome.exe
 const serveUrl = await bundle({ entryPoint: path.resolve("src/lf3d/index.tsx"), publicDir: path.resolve("public") });
 for (const c of plan.clips) {
   if (only && !only.has(c.id)) continue;
+  if (process.env.SKIP && fs.existsSync(`${OUT}/${c.id}_b.jpg`)) continue;
   const inputProps = { set: c.set, seg: c.seg, ...(c.full === false ? { full: false } : {}) };
   const composition = await selectComposition({ serveUrl, id: "LFSeg", inputProps, browserExecutable, chromiumOptions });
   for (const [k, f] of [["a", 0], ["b", c.seg.frames - 1]])

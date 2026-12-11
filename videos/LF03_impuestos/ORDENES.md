@@ -14,8 +14,8 @@ Lee esto entero antes de tocar nada. **No rehagas lo aprobado** (guion, voz, esc
 | 1 | Guion | APROBADA (Gabi, 11/12) |
 | 2 | Escenarios | APROBADA (revisor independiente) |
 | 3 | Objetos y personajes | APROBADA (revisor independiente) |
-| 4 | Animación y cámara | APROBADA: `plan.json` (126 tomas, 113 tarjetas), fotos en `revision/img/` |
-| 5 | Sonido | APROBADA cuando Gabi dio el OK a `audio/mezcla.wav` |
+| 4 | Animación y cámara | APROBADA (juez independiente, ronda 2): `plan.json` (126 tomas, 113 tarjetas), fotos en `revision/img/` |
+| 5 | Sonido | Revisada por el autopiloto (mezcla −13,9 LUFS). **Falta el OK de Gabi al audio**: si al lanzarte no te confirmó que la escuchó, pregúntale antes del render. |
 | 6 | Render final | **LO HACES TÚ** |
 
 ## 3. Montar el proyecto
