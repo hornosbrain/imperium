@@ -257,7 +257,7 @@ const Card2: React.FC<{ c: Card }> = ({ c }) => {
     }
     case "bills": { // price tags fall on the mansion every month
       return <AbsoluteFill style={{ opacity: out }}>{parts.map((p, i) => { const k = ((f / FPS) * 0.8 + i * 0.33) % 1;
-        return <div key={i} style={{ position: "absolute", left: 360 + i * 480, top: -120 + k * 1100, padding: "14px 30px", background: C.hueso, border: `6px solid ${INKC}`, borderRadius: 10, transform: `rotate(${(i - 1) * 9}deg)`, ...txt(46, INKC) }}>
+        return <div key={i} style={{ position: "absolute", left: 360 + i * 480, top: -120 + k * 480, opacity: interpolate(k, [0, 0.1, 0.85, 1], [0, 1, 1, 0]), padding: "14px 30px", background: C.hueso, border: `6px solid ${INKC}`, borderRadius: 10, transform: `rotate(${(i - 1) * 9}deg)`, ...txt(46, INKC) }}>
           {p} · <span style={{ color: C.oro, WebkitTextStroke: `1px ${INKC}` }}>£/mes</span></div>; })}</AbsoluteFill>;
     }
     case "machines": { // left: coins go in and straight out; right: gears turn coins into more coins
@@ -281,9 +281,23 @@ const Card2: React.FC<{ c: Card }> = ({ c }) => {
   }
 };
 
+/** 2D camera over a calm 3D clip (/edicion-dinamica): slow push-in or pull-out alternating per clip, and a spring
+ *  punch-in (+14 %) while a "big"/"stamp" card is up. Lets the 3D camera stay nearly still (cheaper, no flicker). */
+const PUNCH = new Set(["big", "stamp", "counter", "regla"]);
+const Cam2D: React.FC<{ i: number; frames: number; hits: [number, number][]; children: React.ReactNode }> = ({ i, frames, hits, children }) => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig();
+  const k = interpolate(f, [0, frames], [0, 1], { ...clampI, easing: Easing.inOut(Easing.cubic) });
+  const kb = i % 2 ? 1.1 - 0.08 * k : 1.02 + 0.08 * k;
+  const punch = hits.reduce((a, [h0, h1]) => Math.max(a, sp(f - h0, fps, 14) * interpolate(f, [h1 - 6, h1], [1, 0], clampI)), 0);
+  const ox = 50 + (i % 3 - 1) * 8; // anchor off-centre, rotates left / centre / right
+  return <AbsoluteFill style={{ overflow: "hidden" }}><AbsoluteFill style={{ transformOrigin: `${ox}% 45%`, transform: `scale(${kb * (1 + 0.14 * punch)})` }}>{children}</AbsoluteFill></AbsoluteFill>;
+};
+
 export const LF02Edit: React.FC<LF02Props> = ({ clips, cards, lines, frames, audio, preview }) => (
   <AbsoluteFill style={{ background: C.negro }}>
-    {clips.map((c) => <Sequence key={c.id} from={c.f0} durationInFrames={c.seg.frames}>{preview ? <Img src={staticFile(`${c.id}_a.jpg`)} style={{ width: "100%", height: "100%" }} /> : <ClipView c={c} lines={lines} />}</Sequence>)}
+    {clips.map((c, i) => { const hits = cards.filter((k) => PUNCH.has(k.kind) && k.f0 >= c.f0 && k.f0 < c.f0 + c.seg.frames).map((k) => [k.f0 - c.f0, k.f0 - c.f0 + k.frames] as [number, number]);
+      return <Sequence key={c.id} from={c.f0} durationInFrames={c.seg.frames}><Cam2D i={i} frames={c.seg.frames} hits={hits}>
+        {preview ? <Img src={staticFile(`${c.id}_a.jpg`)} style={{ width: "100%", height: "100%" }} /> : <ClipView c={c} lines={lines} />}</Cam2D></Sequence>; })}
     {cards.map((c, i) => <Sequence key={"c" + i} from={c.f0} durationInFrames={c.frames}><Card2 c={c} /></Sequence>)}
     <Sequence from={frames}><Cierre idioma="es" /></Sequence>
     {audio ? <Audio src={staticFile(audio)} /> : null}

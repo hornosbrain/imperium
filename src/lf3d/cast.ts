@@ -180,7 +180,7 @@ const lidAt = (t: number, i: number, swaps: number[] = []) => {
   for (let n = 0; s <= f && n < 400; n++) {
     const k = f - s;
     if (k >= 0 && k < 4) return LID[k];
-    s += Math.round(15 + 54 * hh(i * 31 + n, 13)); // next blink 0.5-2.3 s later
+    s += Math.round(72 + 48 * hh(i * 31 + n, 13)); // next blink 3-5 s later (faster read as flicker)
   }
   return 0;
 };
@@ -446,6 +446,7 @@ const group = (k: string, L: [Outfit, string, number, number, Partial<FrontOpts>
 // SEG.act picks what they do in the clip, SEG.talk flaps the lead's mouth. t is story time (s); clips start at frame 2025.
 const T0 = 2025 / 30;
 const prog = (t: number) => clamp01((t - T0) / Math.max(0.1, (SEG?.frames ?? 48) / 24));
+// talk pairs must share eyes and brows (only the mouth flaps), or the whole face looks like it changes
 const talkE = (t: number, open: Expr, shut: Expr): Expr => (SEG?.talk && Math.floor(t * 9) % 3 !== 2 ? open : shut);
 const idle = (t: number, i: number) => q(2.5 * Math.sin(t * 1.4 + i), 30);
 const lf02 = (o: Outfit, okey: string, i: number, x: number, y: number, z: number, fo: Partial<FrontOpts>, cam: CamInfo, t: number, out: Stage) => {
@@ -455,26 +456,26 @@ const lf02 = (o: Outfit, okey: string, i: number, x: number, y: number, z: numbe
 const UK_CAST = (cam: CamInfo, t: number, out: Stage) => {
   const [ox, oz] = ORIGIN.calle_uk, act = SEG?.act ?? "stand", k = prog(t);
   if (act === "hang") { // on the back step of the lorry, one arm up holding the rail, waving with the other
-    lf02(MICKEY, "mickey", 70, ox + 5.0, D0 + 0.75, oz + 2.1, { expr: talkE(t, "laugh", "grin"), wave: q(0.5 + 0.5 * Math.sin(t * 5), 30) }, cam, t, out);
+    lf02(MICKEY, "mickey", 70, ox + 5.0, D0 + 0.75, oz + 2.1, { expr: talkE(t, "relief_open", "relief"), wave: q(0.5 + 0.5 * Math.sin(t * 5), 30) }, cam, t, out);
   } else if (act === "walk") { // strolls along the pavement toward the lorry
     const x = ox - 4 + 8 * k, z = oz + 6.3; // far pavement, in front of the houses
-    out.places.push(person(cam, { i: 70, o: MICKEY, okey: "mickey" }, x, D0 + 0.14, z, viewOf(cam, x, z, 1, 0), { mode: "stroll", expr: talkE(t, "grin", "smile"), phase: q((t * 1.6) % 1, 24), blink: lidAt(t, 70) },
+    out.places.push(person(cam, { i: 70, o: MICKEY, okey: "mickey" }, x, D0 + 0.14, z, viewOf(cam, x, z, 1, 0), { mode: "stroll", expr: talkE(t, "relief_open", "relief"), phase: q((t * 1.6) % 1, 24), blink: lidAt(t, 70) },
       { mode: "march", expr: "smile", phase: q((t * 1.6) % 1, 24), blink: lidAt(t, 70), stride: 1 }));
     blob(out, x, D0 + 0.14, z);
   } else { // standing by the lorry; act "win": both hands up, shouting
     const win = act === "win";
-    lf02(MICKEY, "mickey", 70, ox + 4.6, D0, oz + 2.4, { expr: win ? (Math.floor(t * 6) % 2 ? "laugh" : "relief_open") : talkE(t, "grin", "smile"), wave: win ? q(0.5 + 0.5 * Math.sin(t * 9), 30) : undefined, lift: win ? 90 : 60 }, cam, t, out);
+    lf02(MICKEY, "mickey", 70, ox + 4.6, D0, oz + 2.4, { expr: win ? "laugh" : talkE(t, "relief_open", "relief"), wave: win ? q(0.5 + 0.5 * Math.sin(t * 9), 30) : undefined, lift: win ? 90 : 60 }, cam, t, out);
   }
 };
 const BANK_CAST = (cam: CamInfo, t: number, out: Stage) => {
   const [ox, oz] = ORIGIN.calle_uk, shut = prog(t) > 0.45;
-  lf02(MICKEY, "mickey", 70, ox + 12.5, D0 + 0.14, oz - 6.2, { expr: shut ? "shock" : talkE(t, "grin", "smile"), look: shut ? 0 : -1 }, cam, t, out);
+  lf02(MICKEY, "mickey", 70, ox + 12.5, D0 + 0.14, oz - 6.2, { expr: shut ? "shock" : talkE(t, "relief_open", "relief"), look: shut ? 0 : -1 }, cam, t, out);
   if (!shut) lf02(FRIENDS[5], "doorman", 71, ox + 13.6, D0 + 0.14, oz - 7.3, { expr: "stern" }, cam, t, out);
 };
 const PARTY_CAST = (cam: CamInfo, t: number, out: Stage) => {
   const [ox, oz] = ORIGIN.mansion, act = SEG?.act ?? "party", k = prog(t);
   const n = act === "crowd" ? Math.round(4 + 30 * k) : act === "empty" ? Math.round(24 * (1 - k)) : 16;
-  lf02(MICKEY_RICH, "mickeyR", 72, ox, D0, oz + 9, { expr: act === "empty" ? (k > 0.6 ? "nervous" : "smile") : Math.floor(t * 5) % 2 ? "laugh" : "grin",
+  lf02(MICKEY_RICH, "mickeyR", 72, ox, D0, oz + 9, { expr: act === "empty" ? (k > 0.6 ? "nervous" : "smile") : "laugh",
     wave: act === "empty" ? undefined : q(0.5 + 0.5 * Math.sin(t * 7), 30), lift: 90 }, cam, t, out);
   for (let i = 0; i < n; i++) { // friends ring around him, jumping to the beat
     const a = (i / Math.max(n, 1)) * Math.PI * 2 + 0.4, r = 1.6 + (i % 3) * 0.9, x = ox + Math.cos(a) * r * 1.4, z = oz + 9 + Math.sin(a) * r * 0.6 - 0.6;
@@ -495,7 +496,7 @@ const COAL_CAST = (cam: CamInfo, t: number, out: Stage) => {
 const ECON_CAST = (cam: CamInfo, t: number, out: Stage) => {
   const [ox, oz] = ORIGIN.leccion;
   lf02(ECONOMIST, "econ", 74, ox - 1.0, D0, oz - 1.9, // behind the table (table z -1.3..1.3)
-    { expr: talkE(t, "relief_open", "neutral"), wave: SEG?.act === "point" ? 0.85 : undefined, look: SEG?.act === "point" ? 1 : 0 }, cam, t, out);
+    { expr: talkE(t, "neutral_open", "neutral"), wave: SEG?.act === "point" ? 0.85 : undefined, look: SEG?.act === "point" ? 1 : 0 }, cam, t, out);
 };
 const LF_CAST: Record<string, (cam: CamInfo, t: number, out: Stage) => void> = { uk: UK_CAST, banco: BANK_CAST, fiesta: PARTY_CAST, carbon: COAL_CAST, economista: ECON_CAST, calle: (c, t, o) => queue20(c, t, o), oficina: officeCast, none: () => {},
   puerto: solo("puerto", PONZI_YOUNG, "ponziY", -6, -6, { expr: "smile", prop: "suitcase", look: 1 }),

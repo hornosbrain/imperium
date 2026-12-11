@@ -25,7 +25,7 @@ const tex = {
     g.font = "bold 84px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#efe3c8"; g.fillText("PRIVATE BANK", 512, 100);
   }),
   lorry: () => ctex("binLorrySide", 1024, 384, (g) => {
-    g.fillStyle = "#3f7a3a"; g.fillRect(0, 0, 1024, 384); g.fillStyle = "#f2c230"; g.fillRect(0, 300, 1024, 26);
+    g.fillStyle = "#3f7a3a"; g.fillRect(0, 0, 1024, 384); g.fillStyle = "#e4e1da"; g.fillRect(0, 300, 1024, 26);
     g.fillStyle = "#2f5a2c"; for (let x = 40; x < 1000; x += 120) g.fillRect(x, 30, 60, 250);
     g.font = "bold 70px Arial, sans-serif"; g.fillStyle = "#f4f1ea"; g.textAlign = "center"; g.fillText("REFUSE", 512, 180);
     g.strokeStyle = INK; g.lineWidth = 12; g.strokeRect(6, 6, 1012, 372);
@@ -69,7 +69,7 @@ export const buildUK = (root: THREE.Object3D) => {
   const line = flat("ukLine", "#f2efe6");
   for (let x = -66; x < 66; x += 6) b.add(quad(P(x, 0.03, 0.08), P(x + 3, 0.03, 0.08), P(x + 3, 0.03, -0.08), P(x, 0.03, -0.08)), line);
   // terraced houses: 5 m wide, 2 storeys, brick, on both sides; fronts at z = -8 (facing +z) and z = +8 (facing -z)
-  const walls = ["#b5543c", "#a84a36", "#c46a48", "#9a4634"], doors = ["#2f5a8a", "#8a2f3a", "#2f6a4a", "#1f1f26", "#d8b04a"];
+  const walls = ["#b5543c", "#a84a36", "#c46a48", "#9a4634"], doors = ["#2f5a8a", "#8a2f3a", "#2f6a4a", "#1f1f26", "#d9d6cf"];
   for (const side of [-1, 1]) {
     for (let i = 0, x = -60; x < 60; x += 5, i++) {
       const w = 5, h = 7, zf = side * 8, zb = side * 16, n = -side;
@@ -100,7 +100,7 @@ export const buildUK = (root: THREE.Object3D) => {
   b.add(boxGeo(P(5.4, 0.8, 1.5), P(6.0, 3.2, 3.9)), hopper); // rear hopper
   for (const y of [1.4, 2.0, 2.6]) b.add(boxGeo(P(5.36, y, 1.55), P(5.4, y + 0.08, 3.85)), dark); // hopper ribs
   for (const x of [7.5, 11.5, 15]) for (const z of [1.45, 3.95]) b.add(new THREE.CylinderGeometry(0.55, 0.55, 0.4, 18).rotateX(Math.PI / 2).translate(ox + x, D0 + 0.55, oz + z), dark);
-  b.add(boxGeo(P(5.3, 0.6, 1.6), P(5.5, 0.75, 3.8)), flat("lorryStep", "#f2c230")); // the step at the back where Mickey hangs on
+  b.add(boxGeo(P(5.3, 0.6, 1.6), P(5.5, 0.75, 3.8)), flat("lorryStep", "#e4e1da")); // the step at the back where Mickey hangs on
   car(b, ox, oz, -12, 3.2, "#8a2f3a"); car(b, ox, oz, -26, -3.2, "#2f5a8a", Math.PI); car(b, ox, oz, 30, -3.2, "#c9c4b6", Math.PI);
   shell.build(root, false); b.build(root);
 };
@@ -146,8 +146,8 @@ export const buildCoal = (root: THREE.Object3D) => {
 export const buildMansionParty = (root: THREE.Object3D) => {
   if (LF.variant !== "fiesta") return;
   const [ox, oz] = ORIGIN.mansion, b = new Batch();
-  car(b, ox, oz, -6, 6, "#d8344a", 0.4); car(b, ox, oz, 6.5, 8, "#f2c230", -0.5); car(b, ox, oz, -4, 14, "#1f1f26", 1.2);
-  const bulb = flat("partyBulb", "#fff0b0", { emissive: new THREE.Color("#ffd27a"), emissiveIntensity: 1.6 }), wire = flat("partyWire", "#2a2a30");
+  car(b, ox, oz, -6, 6, "#d8344a", 0.4); car(b, ox, oz, 6.5, 8, "#e4e1da", -0.5); car(b, ox, oz, -4, 14, "#1f1f26", 1.2);
+  const bulb = flat("partyBulb", "#fff0b0", { emissive: new THREE.Color("#ffe9c4"), emissiveIntensity: 1.6 }), wire = flat("partyWire", "#2a2a30");
   for (const [x0, x1, z] of [[-9, 9, 0], [-12, 12, 10]] as const) for (let x = x0; x <= x1; x += 0.6) {
     const t = (x - x0) / (x1 - x0), y = 4.2 - Math.sin(t * Math.PI) * 0.9;
     b.add(new THREE.SphereGeometry(0.09, 8, 6).translate(ox + x, D0 + y, oz + z), bulb);

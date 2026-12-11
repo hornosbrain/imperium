@@ -26,9 +26,11 @@ Skills de cada video: `/storytelling-largos` (guion y hook) · `/edicion-dinamic
   Si hace falta, se fuerza una animación.
 
 ## 5. Cámara: que se note 2D sobre 3D
-- Movimiento siempre: zoom in, zoom out, desplazamientos.
-- Si un plano se queda en el mismo sujeto más de ~5 s, la cámara **orbita** o se desplaza en horizontal alrededor del personaje
-  hacia otro ángulo. Así el fondo 3D se mueve con parallax y desenfoque, y se nota el contraste con el personaje 2D.
+- Desde LF03 (orden del 11/12): **la cámara 3D casi quieta** (push lento, amt pequeño; órbita solo 1-2 veces por video, en los
+  picos). El movimiento lo da la capa 2D del montaje (`Cam2D` en LF02Edit): push-in / pull-out alternado por toma y
+  punch-in con resorte en cada cartel fuerte (big, stamp, counter, regla). Más cortes y zooms (/edicion-dinamica), menos
+  vuelo de cámara: los barridos 3D cansan y hacen parpadear a los personajes.
+- Antes (LF01-LF02) la cámara 3D orbitaba si un plano pasaba de ~5 s; ya no es la regla.
 - El fondo también se mueve: objetos, gente, tranvía, luces.
 
 ## 6. Captions
@@ -48,3 +50,16 @@ Skills de cada video: `/storytelling-largos` (guion y hook) · `/edicion-dinamic
 ## 9. Flujo
 - Ningún render sin el OK de Gabi; él a veces usa la PC para otros renders.
 - Siempre: guion → audio mezclado → OK de Gabi → render.
+
+## 9. Estética de marca (desde 11/12/2026)
+- **B/N + oro + verde, icónico y con mucho contraste.** El mundo en negro y hueso; solo el dinero tiene color:
+  oro (monedas, premio) y verde (billetes). Lo hace el etalonaje de marca (`gradeBrand` en grade.ts, encendido por defecto;
+  `brand:false` lo apaga). No pintar nada más de dorado o verde saturado, o se cuela como si fuera dinero.
+- Billetes: fajos verdes con faja dorada, en columnas ordenadas, nunca amarillos (parecían lingotes y chocaban).
+
+## 10. Caras (errores del LF02)
+- Al hablar solo se mueve la boca: los pares de `talkE` comparten ojos y cejas (relief_open/relief, neutral_open/neutral).
+- Una expresión fija por toma; nada de cambiar de cara varias veces por segundo.
+- Parpadeo cada 3-5 s (antes 0,5-2 s: en grupos se veía como un temblor).
+- Objetos planos encima de la mesa separados ≥ 4 mm y nunca debajo de otro objeto (si no, parpadean).
+

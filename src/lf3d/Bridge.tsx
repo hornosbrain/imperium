@@ -23,6 +23,8 @@ export const BRIDGE_FRAMES = TOTAL;
 
 /** A/B switches for test stills only (Remotion inputProps `{ post: { ink: false, ... } }`); everything is on by default. */
 type PostToggles = { ink: boolean; lens: boolean; pre: boolean; bloom: boolean; grade: boolean; grain: boolean };
+/** Imperium brand look (B/N + oro + verde) on by default; inputProps brand:false gives the old colour render */
+const BRAND = (getInputProps() as { brand?: boolean }).brand ?? true;
 const toggles = (): PostToggles => ({ ink: true, lens: true, pre: true, bloom: true, grade: true, grain: false, ...((getInputProps() as { post?: Partial<PostToggles> }).post ?? {}) });
 
 /** Bloom for emissive sources only (depth.md 6.4). Its MIP chain always starts at 540x960 (half of 1080x1920),
@@ -81,6 +83,7 @@ const Inner: React.FC<{ id: number; kit: Kit; fo?: number }> = ({ id, kit, fo })
   fx.lens.focus = Math.max(0.3, fpt.sub(cam.position).dot(fwd));
   fx.lens.cInf = d.cInf;
   gradeFor(fx.grade, SHOTS[id - 1].light);
+  fx.grade.uniforms.get("gradeBrand")!.value = BRAND ? 1 : 0;
   fx.grain.seed = f; // deterministic per frame
   useLayoutEffect(() => { comp.setSize(size.width, size.height); comp.render(0); });
   return (

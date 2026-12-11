@@ -72,7 +72,7 @@ export const MICKEY: Outfit = { jacket: "#f07a1e", pants: "#2f3540", boots: "#26
 export const MICKEY_RICH: Outfit = { jacket: "#f2f0ea", pants: "#f2f0ea", boots: "#f4f1ea", hat: "cap", cap: "#1f1f26", buttons: "#d9a93a", chain: "#d9a93a" };
 export const MICKEY_COAL: Outfit = { jacket: "#4a5566", pants: "#2a2a30", boots: "#1e1a18", hat: "cap", cap: "#26242a", buttons: "#3a3a40" };
 export const ECONOMIST: Outfit = { jacket: "#f1efe6", pants: "#3b3f52", boots: "#2a1e1a", hat: "hair", hair: "#7a6a58", glasses: true, buttons: "#c9c2b0" };
-export const FRIENDS: Outfit[] = ["#c0353a", "#2f5a8a", "#7b5ac9", "#3f7a3a", "#d8b04a", "#1f1f26"].map((c, i) => ({ jacket: c, pants: ["#2f3540", "#3b5b9a"][i % 2], boots: "#26242a", hat: i % 3 === 1 ? "cap" : "hair", cap: "#2a2f3a", hair: ["#2a1c14", "#8a5a34", "#d8b888"][i % 3], dress: i % 3 === 2 ? c : undefined }));
+export const FRIENDS: Outfit[] = ["#c0353a", "#2f5a8a", "#7b5ac9", "#3f7a3a", "#e9e6df", "#1f1f26"].map((c, i) => ({ jacket: c, pants: ["#2f3540", "#3b5b9a"][i % 2], boots: "#26242a", hat: i % 3 === 1 ? "cap" : "hair", cap: "#2a2f3a", hair: ["#2a1c14", "#8a5a34", "#d8b888"][i % 3], dress: i % 3 === 2 ? c : undefined }));
 export const PARENT: Outfit = { jacket: "#7b5ac9", pants: "#3b3f52", boots: "#5a3b2a", hat: "hair", hair: "#5a3b2a" };
 export const SKINS = [SKIN, "#f5c9a0", "#ecd0b6", "#c99067"];
 
@@ -247,12 +247,13 @@ const DEF_LIGHT = rad(-120);
 
 // ---------------- faces ----------------
 export type Expr = "neutral" | "stern" | "grin" | "laugh" | "whistle" | "nervous" | "shock" | "relief" | "relief_open" | "dazed"
-  | "pained" | "smile" | "smile_closed" | "lick";
+  | "pained" | "smile" | "smile_closed" | "lick" | "neutral_open";
 type EyeK = "dot" | "small" | "lid" | "slit" | "happy" | "dash" | "squeeze" | "shock" | "shockHalf" | "spiral";
 type MouthK = "dash" | "frown" | "smirk" | "smile" | "smileWide" | "grin" | "laugh" | "o" | "O" | "wave" | "teeth" | "lick";
 /** eyes [back, front], brows [inner, outer] offsets in u (+ = down), mouth kind */
 const FACE: Record<Expr, { eye: [EyeK, EyeK]; brow: [number, number]; mouth: MouthK }> = {
   neutral: { eye: ["lid", "lid"], brow: [0, -1], mouth: "dash" },
+  neutral_open: { eye: ["lid", "lid"], brow: [0, -1], mouth: "o" }, // talk partner of neutral: same eyes, only the mouth moves
   stern: { eye: ["lid", "lid"], brow: [3, -2], mouth: "frown" },
   grin: { eye: ["happy", "happy"], brow: [-3, -3], mouth: "grin" },
   laugh: { eye: ["squeeze", "squeeze"], brow: [-4, -4], mouth: "laugh" },

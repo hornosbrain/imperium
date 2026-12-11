@@ -24,6 +24,7 @@ uniform vec3 gradeTintM;
 uniform vec3 gradeTintH;
 uniform vec2 gradeVig;      // x = strength k, y = start radius r0
 uniform float gradeAmount;
+uniform float gradeBrand;   // 1 = Imperium look: black/white world, only money gold + money green keep colour
 
 vec3 gradeEncode(vec3 c) {   // linear -> sRGB
   c = clamp(c, 0.0, 1.0);
@@ -61,6 +62,19 @@ void mainImage(const in vec4 inputColor, const in vec2 uv, out vec4 outputColor)
   float r = length(p) * 0.70710678;
   c *= 1.0 - gradeVig.x * smoothstep(gradeVig.y, 1.0, r);
   c = clamp(c, 0.0, 1.0);
+  if (gradeBrand > 0.0) {
+    float l = dot(c, W), mx = max(c.r, max(c.g, c.b)), mn = min(c.r, min(c.g, c.b)), dd = mx - mn + 1e-5;
+    float sat = dd / (mx + 1e-5);
+    float h = mx == c.r ? mod((c.g - c.b) / dd, 6.0) : mx == c.g ? (c.b - c.r) / dd + 2.0 : (c.r - c.g) / dd + 4.0;
+    h *= 60.0;
+    float gold = smoothstep(35.0, 38.0, h) * (1.0 - smoothstep(45.0, 48.0, h)) * smoothstep(0.5, 0.6, sat); // brand oro #D9A93A = 41 deg; plain yellows (~50+) and wood (~30) go grey
+    float green = smoothstep(122.0, 132.0, h) * (1.0 - smoothstep(165.0, 175.0, h));
+    float keep = max(gold, green) * smoothstep(0.3, 0.45, sat) * smoothstep(0.12, 0.25, mx);
+    float lc = mix(l, l * l * (3.0 - 2.0 * l), 0.85);      // hard S-curve: inky blacks, paper whites
+    vec3 bw = vec3(lc) * vec3(1.0, 0.985, 0.945);           // hueso, not blue-white
+    vec3 acc = mix(vec3(l), c, 1.25);                       // accents a bit richer than the source
+    c = clamp(mix(c, mix(bw, acc, keep), gradeBrand), 0.0, 1.0);
+  }
   outputColor = vec4(gradeDecode(mix(src, c, gradeAmount)), inputColor.a);
 }`;
 
@@ -124,6 +138,7 @@ export class GradeEffect extends Effect {
         ["gradeTintH", new Uniform(tintRGB(...p.tintH))],
         ["gradeVig", new Uniform(new Vector2(...p.vig))],
         ["gradeAmount", new Uniform(amount)],
+        ["gradeBrand", new Uniform(0)],
       ]),
     });
   }

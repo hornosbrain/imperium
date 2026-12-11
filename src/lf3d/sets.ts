@@ -9,6 +9,7 @@ const HAN = SET === "hanover" || SET === "zarossi"; // set I: the same room dres
 const D0 = 6.0;
 const INK = "#221f2e";
 const GOLD = "#D9A93A", GOLD_D = "#a87a22"; // money only (brand rule)
+const CASH = "#2f8a55", CASH_D = "#1d5a37"; // banknotes: money green (survives the B/N brand grade with the gold)
 
 const tex = {
   wallpaper: () => ctex("wallpaperOffice", 512, 512, (g) => {
@@ -56,10 +57,11 @@ const tex = {
     g.font = "bold 64px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle";
     g.lineWidth = 8; g.strokeText(T, 512, 82); g.fillStyle = "#efe3c8"; g.fillText(T, 512, 82);
   }),
-  bill: () => ctex("goldBill", 256, 128, (g) => {
-    g.fillStyle = GOLD; g.fillRect(0, 0, 256, 128);
-    g.strokeStyle = GOLD_D; g.lineWidth = 10; g.strokeRect(10, 10, 236, 108);
-    g.fillStyle = GOLD_D; g.beginPath(); g.ellipse(128, 64, 30, 34, 0, 0, 7); g.fill();
+  bill: () => ctex("cashBill", 256, 128, (g) => {
+    g.fillStyle = CASH; g.fillRect(0, 0, 256, 128);
+    g.strokeStyle = CASH_D; g.lineWidth = 10; g.strokeRect(10, 10, 236, 108);
+    g.fillStyle = GOLD; g.fillRect(112, 0, 32, 128); // gold paper band round the bundle
+    g.fillStyle = CASH_D; g.beginPath(); g.ellipse(128, 64, 30, 34, 0, 0, 7); g.fill();
     g.fillStyle = GOLD; g.font = "bold 40px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("$", 128, 66);
   }),
 };
@@ -72,18 +74,19 @@ const M = {
   trim: () => lam("officeTrim", () => ({ color: "#4a2c1a" })),
   brass: () => lam("officeBrass", () => ({ color: "#c9a65a" })), // the grille: brass, not money gold
   iron: () => lam("officeIron", () => ({ color: "#3a3e48" })),
-  bill: () => lam("goldBill", () => ({ map: tex.bill() })),
-  billEdge: () => lam("goldBillEdge", () => ({ color: GOLD })),
+  bill: () => lam("cashBill", () => ({ map: tex.bill() })),
+  billEdge: () => lam("cashBillEdge", () => ({ color: CASH })), // green all round, so bundles never read as gold bars
 };
 
-/** a pile of banknote bricks: n bundles stacked with a little jitter */
+/** a pile of banknote bundles: up to 3 neat columns, each bundle sitting exactly on the one below (no overlaps) */
 const bills = (b: Batch, o: [number, number], x: number, y: number, z: number, n: number, seed: number, spread = 0.5) => {
   let s = seed;
   x += o[0]; y += D0; z += o[1];
   const r = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
   for (let i = 0; i < n; i++) {
-    const w = 0.3, d = 0.14, h = 0.05, px = x + (r() - 0.5) * spread, pz = z + (r() - 0.5) * spread * 0.6, py = y + Math.floor(i / 3) * h;
-    const m = new THREE.Matrix4().makeRotationY((r() - 0.5) * 0.8).setPosition(px, py + h / 2, pz);
+    const w = 0.3, d = 0.14, h = 0.05, cols = Math.min(3, n), c = i % cols, gap = 0.32; // 0.3 m bricks, tiny jitter: columns never touch
+    const px = x + (c - (cols - 1) / 2) * gap, pz = z + (r() - 0.5) * 0.02, py = y + Math.floor(i / cols) * h;
+    const m = new THREE.Matrix4().makeRotationY((r() - 0.5) * 0.03).setPosition(px, py + h / 2, pz);
     b.add(new THREE.BoxGeometry(w, h, d), M.billEdge(), m);
     b.add(quad(V(-w / 2, h / 2 + 0.002, d / 2), V(w / 2, h / 2 + 0.002, d / 2), V(w / 2, h / 2 + 0.002, -d / 2), V(-w / 2, h / 2 + 0.002, -d / 2)), M.bill(), m);
   }
@@ -224,8 +227,9 @@ export const buildLessons = (root: THREE.Object3D) => {
   } else if (SET === "estudio") { // LF02 estudio: the jackpot on the table (2D graphics go on top)
     bills(props, [ox, oz], -1.3, 0.93, 0.25, 18, 11, 0.6); bills(props, [ox, oz], 1.35, 0.93, 0.35, 12, 29, 0.5);
     const tk = lam("ticket", () => ({ map: ltex.label("LOTERÍA") }));
-    for (let i = 0; i < 14; i++) { const a = i * 2.1, r = 0.35 + (i % 5) * 0.22; // loose tickets
-      props.add(new THREE.PlaneGeometry(0.34, 0.14).rotateX(-Math.PI / 2).rotateY(a).translate(ox + Math.cos(a) * r * 1.6, D0 + 0.935 + i * 0.0006, oz + 0.2 + Math.sin(a) * r * 0.7), tk); }
+    for (let i = 0; i < 14; i++) { const a = i * 2.1, r = 0.35 + (i % 5) * 0.22, tx = Math.cos(a) * r * 1.6, tz = 0.2 + Math.sin(a) * r * 0.7; // loose tickets
+      if (Math.hypot(tx + 1.3, tz - 0.25) < 0.7 || Math.hypot(tx - 1.35, tz - 0.35) < 0.6 || Math.hypot(tx - 0.75, tz - 0.75) < 0.4) continue; // not under the cash or the piggy
+      props.add(new THREE.PlaneGeometry(0.34, 0.14).rotateX(-Math.PI / 2).rotateY(a).translate(ox + tx, D0 + 0.937 + i * 0.004, oz + tz), tk); } // 4 mm apart: no z-fighting
     box(props, 0.15, 0.93, -0.75, 1.25, 0.97, -0.55, M.wood()); // easel foot, right of the economist
     props.add(new THREE.BoxGeometry(1.2, 0.5, 0.03).rotateX(-0.25).translate(ox + 0.7, D0 + 1.2, oz - 0.62), tk); // giant ticket on its stand
     const piggy = lam("piggy", () => ({ color: "#f2a0b4" }));
