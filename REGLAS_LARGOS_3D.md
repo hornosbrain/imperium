@@ -40,7 +40,9 @@ Skills de cada video: `/storytelling-largos` (guion y hook) · `/edicion-dinamic
 
 ## 7. Sonido y música
 - Mejores efectos: más específicos de cada escena (earshot), no solo whoosh y pop.
-- Música: Gabi va a buscar una canción mejor. Mientras tanto, evitar camas cortas que se repiten en bucle.
+- Música (11/12): **jazz oscuro**. Base: «Covert Affair» — Kevin MacLeod (incompetech.com), CC BY 4.0, en
+  `sonidos/musica_jazz/` (3:14; earshot: jazz noir z +5,8). Crédito obligatorio en la descripción de YT. Si el largo
+  pasa de 3:14, empalmar en un final de frase, nunca un bucle corto. «Hidden Agenda» descartada: es orquestal, no jazz.
 
 ## 8. Errores a evitar
 - **Nada de cortes en negro.** El «parpadeo negro» de LF01 era el corte negro de 6 fotogramas en el 0:42 (cartel `black`).
