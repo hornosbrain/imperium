@@ -5,8 +5,7 @@ Skills de cada video: `/storytelling-largos` (guion y hook) · `/edicion-dinamic
 `/sonido` + earshot (sfx) · `/copy-youtube` (copy).
 
 ## 1. Duración
-- **4–5 min** por video mientras probamos el nicho: menos render, más videos, se mejora en cada uno.
-- Volver a ≥8 min solo cuando el canal monetice y Gabi lo diga.
+- **Más de 8 min** por video desde LF03 (orden de Gabi, 11/12/2026). LF01-LF02 fueron de 4–5 min para probar el nicho.
 
 ## 2. Hook: reafirmar el clic
 - Quien toca el video tiene que sentir enseguida que **entró al video correcto**. Los primeros segundos confirman la promesa
