@@ -1,0 +1,721 @@
+{
+"dur": 54.492,
+"lines": [
+{
+"id": "S0_01",
+"text": "Hay una cola que da la vuelta a la manzana.",
+"t0": 0.0,
+"dur": 2.047,
+"words": [
+[
+"Hay",
+0.0
+],
+[
+"una",
+0.16
+],
+[
+"cola",
+0.34
+],
+[
+"que",
+0.56
+],
+[
+"da",
+0.78
+],
+[
+"la",
+0.9
+],
+[
+"vuelta",
+1.0
+],
+[
+"a",
+1.3
+],
+[
+"la",
+1.46
+],
+[
+"manzana,",
+1.5
+]
+]
+},
+{
+"id": "S0_03",
+"text": "Es para darle dinero a un hombre.",
+"t0": 2.197,
+"dur": 1.84,
+"words": [
+[
+"es",
+2.16
+],
+[
+"para",
+2.46
+],
+[
+"darle",
+2.62
+],
+[
+"dinero",
+2.92
+],
+[
+"a",
+3.24
+],
+[
+"un",
+3.48
+],
+[
+"hombre.",
+3.64
+]
+]
+},
+{
+"id": "S0_04",
+"text": "Se llama Charles Ponzi, y promete algo imposible: un cincuenta por ciento de beneficio en cuarenta y cinco días.",
+"t0": 4.337,
+"dur": 7.52,
+"words": [
+[
+"Se",
+4.36
+],
+[
+"llama",
+4.46
+],
+[
+"Charles",
+4.72
+],
+[
+"Ponzi",
+5.14
+],
+[
+"y",
+5.58
+],
+[
+"promete",
+6.14
+],
+[
+"algo",
+6.54
+],
+[
+"imposible,",
+6.78
+],
+[
+"un",
+8.24
+],
+[
+"50",
+8.46
+],
+[
+"%",
+8.82
+],
+[
+"de",
+9.26
+],
+[
+"beneficio",
+9.64
+],
+[
+"en",
+10.28
+],
+[
+"45",
+10.66
+],
+[
+"días.",
+11.24
+]
+]
+},
+{
+"id": "S0_05",
+"text": "Lo raro no es la promesa.",
+"t0": 12.157,
+"dur": 1.831,
+"words": [
+[
+"Lo",
+12.18
+],
+[
+"raro",
+12.3
+],
+[
+"no",
+12.58
+],
+[
+"es",
+13.1
+],
+[
+"la",
+13.3
+],
+[
+"promesa,",
+13.44
+]
+]
+},
+{
+"id": "S0_06",
+"text": "Lo raro es que cumple.",
+"t0": 14.187,
+"dur": 1.67,
+"words": [
+[
+"lo",
+14.28
+],
+[
+"raro",
+14.38
+],
+[
+"es",
+14.78
+],
+[
+"que",
+15.28
+],
+[
+"cumple.",
+15.4
+]
+]
+},
+{
+"id": "S0_07",
+"text": "Ha pagado a miles de personas. Con dinero de verdad.",
+"t0": 16.307,
+"dur": 3.301,
+"words": [
+[
+"Ha",
+16.34
+],
+[
+"pagado",
+16.42
+],
+[
+"a",
+16.74
+],
+[
+"miles",
+16.84
+],
+[
+"de",
+17.12
+],
+[
+"personas",
+17.34
+],
+[
+"con",
+17.8
+],
+[
+"dinero",
+18.6
+],
+[
+"de",
+19.04
+],
+[
+"verdad",
+19.22
+]
+]
+},
+{
+"id": "S0_09",
+"text": "Y él no vende nada.",
+"t0": 19.909,
+"dur": 1.84,
+"words": [
+[
+"y",
+19.52
+],
+[
+"él",
+20.12
+],
+[
+"no",
+20.34
+],
+[
+"vende",
+20.96
+],
+[
+"nada.",
+21.24
+]
+]
+},
+{
+"id": "S4_22",
+"text": "Ponzi no invierte el dinero del cliente nuevo.",
+"t0": 22.249,
+"dur": 2.969,
+"words": [
+[
+"Ponzi",
+22.24
+],
+[
+"no",
+22.64
+],
+[
+"invierte",
+23.06
+],
+[
+"el",
+23.52
+],
+[
+"dinero",
+23.7
+],
+[
+"del",
+24.0
+],
+[
+"cliente",
+24.2
+],
+[
+"nuevo,",
+24.8
+]
+]
+},
+{
+"id": "S4_23",
+"text": "Se lo da al cliente viejo.",
+"t0": 25.417,
+"dur": 2.0,
+"words": [
+[
+"se",
+25.38
+],
+[
+"lo",
+25.58
+],
+[
+"da",
+25.74
+],
+[
+"al",
+25.92
+],
+[
+"cliente",
+26.36
+],
+[
+"viejo.",
+26.94
+]
+]
+},
+{
+"id": "S4_24",
+"text": "Y el cliente viejo, feliz, se convierte en su mejor vendedor.",
+"t0": 27.717,
+"dur": 3.989,
+"words": [
+[
+"Y",
+27.72
+],
+[
+"el",
+27.8
+],
+[
+"cliente",
+27.9
+],
+[
+"viejo,",
+28.34
+],
+[
+"feliz,",
+29.04
+],
+[
+"se",
+29.92
+],
+[
+"convierte",
+30.02
+],
+[
+"en",
+30.46
+],
+[
+"su",
+30.64
+],
+[
+"mejor",
+30.78
+],
+[
+"vendedor.",
+31.1
+]
+]
+},
+{
+"id": "S4_25",
+"text": "Esa es la parte oscura del truco: no te convence él.",
+"t0": 32.057,
+"dur": 3.617,
+"words": [
+[
+"Esa",
+32.04
+],
+[
+"es",
+32.28
+],
+[
+"la",
+32.38
+],
+[
+"parte",
+32.46
+],
+[
+"oscura",
+32.68
+],
+[
+"del",
+33.1
+],
+[
+"truco.",
+33.26
+],
+[
+"No",
+34.24
+],
+[
+"te",
+34.48
+],
+[
+"convence",
+34.62
+],
+[
+"él,",
+35.24
+]
+]
+},
+{
+"id": "S4_26",
+"text": "Te convence tu vecino, que ha cobrado de verdad.",
+"t0": 35.874,
+"dur": 2.804,
+"words": [
+[
+"te",
+35.88
+],
+[
+"convence",
+35.96
+],
+[
+"tu",
+36.48
+],
+[
+"vecino",
+36.66
+],
+[
+"que",
+37.08
+],
+[
+"ha",
+37.6
+],
+[
+"cobrado",
+37.74
+],
+[
+"de",
+38.12
+],
+[
+"verdad",
+38.3
+],
+[
+"y",
+38.54
+]
+]
+},
+{
+"id": "S4_27",
+"text": "Y de tu vecino no desconfías.",
+"t0": 38.877,
+"dur": 2.147,
+"words": [
+[
+"de",
+38.94
+],
+[
+"tu",
+39.06
+],
+[
+"vecino",
+39.18
+],
+[
+"no",
+39.62
+],
+[
+"desconfías.",
+40.08
+]
+]
+},
+{
+"id": "S4_29",
+"text": "Que otros hayan ganado no es una prueba de que el negocio funcione.",
+"t0": 41.474,
+"dur": 3.715,
+"words": [
+[
+"Que",
+41.42
+],
+[
+"otros",
+41.58
+],
+[
+"hayan",
+41.78
+],
+[
+"ganado",
+42.2
+],
+[
+"no",
+42.58
+],
+[
+"es",
+43.02
+],
+[
+"una",
+43.18
+],
+[
+"prueba",
+43.34
+],
+[
+"de",
+43.62
+],
+[
+"que",
+43.86
+],
+[
+"el",
+43.96
+],
+[
+"negocio",
+44.12
+],
+[
+"funcione.",
+44.48
+]
+]
+},
+{
+"id": "S4_30",
+"text": "Es una prueba de que el dinero entró antes que el tuyo.",
+"t0": 45.44,
+"dur": 2.983,
+"words": [
+[
+"Es",
+45.4
+],
+[
+"una",
+45.56
+],
+[
+"prueba",
+45.72
+],
+[
+"de",
+45.96
+],
+[
+"que",
+46.16
+],
+[
+"el",
+46.28
+],
+[
+"dinero",
+46.4
+],
+[
+"entró",
+46.72
+],
+[
+"antes",
+47.44
+],
+[
+"que",
+47.72
+],
+[
+"el",
+47.94
+],
+[
+"tuyo.",
+48.06
+]
+]
+},
+{
+"id": "S10_06",
+"text": "Si no sabes de dónde sale el dinero, el dinero eres tú.",
+"t0": 49.023,
+"dur": 3.869,
+"words": [
+[
+"Si",
+48.98
+],
+[
+"no",
+49.2
+],
+[
+"sabes",
+49.36
+],
+[
+"de",
+49.68
+],
+[
+"dónde",
+49.88
+],
+[
+"sale",
+50.04
+],
+[
+"el",
+50.38
+],
+[
+"dinero,",
+50.52
+],
+[
+"el",
+51.48
+],
+[
+"dinero",
+51.6
+],
+[
+"eres",
+51.98
+],
+[
+"tú.",
+52.5
+]
+]
+}
+]
+}
