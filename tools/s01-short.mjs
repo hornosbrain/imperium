@@ -1,9 +1,9 @@
-// Short S01 (Ponzi). Fotos: node tools/s01-short.mjs fotos 0,1.5,8.6 -> out/s01/*.jpg   Render: node tools/s01-short.mjs render <salida.mp4>
+// Short S01 (Ponzi). Un tramo: render <salida.mp4> <f0-f1>. Fotos: node tools/s01-short.mjs fotos 0,1.5,8.6 -> out/s01/*.jpg   Render: node tools/s01-short.mjs render <salida.mp4>
 import fs from "node:fs";
 import path from "node:path";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
-const [modo, arg] = process.argv.slice(2);
+const [modo, arg, rango] = process.argv.slice(2);
 if (!["fotos", "render"].includes(modo) || !arg) throw new Error("uso: fotos <segundos,...> | render <salida.mp4>");
 const D = "videos/S01_ponzi_short", pub = path.resolve(`${D}/pub`);
 const plan = JSON.parse(fs.readFileSync(`${D}/plan.json`, "utf8"));
@@ -19,5 +19,5 @@ if (modo === "fotos") {
   fs.mkdirSync("out/s01", { recursive: true });
   for (const [i, t] of arg.split(",").entries())
     await renderStill({ composition, serveUrl, frame: Math.min(composition.durationInFrames - 1, Math.round(+t * 24)), output: `out/s01/${String(i).padStart(2, "0")}.jpg`, imageFormat: "jpeg", scale: 0.33, inputProps, browserExecutable });
-} else await renderMedia({ composition, serveUrl, codec: "h264", crf: 18, outputLocation: path.resolve(arg), inputProps, browserExecutable, concurrency: 2, timeoutInMilliseconds: 240000 });
+} else await renderMedia({ composition, serveUrl, codec: "h264", crf: 18, ...(rango ? { frameRange: rango.split("-").map(Number) } : {}), outputLocation: path.resolve(arg), inputProps, browserExecutable, concurrency: 2, timeoutInMilliseconds: 240000 });
 console.log("listo");

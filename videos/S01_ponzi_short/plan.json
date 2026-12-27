@@ -38,7 +38,7 @@
  {"t": 39.62, "fin": 41.3, "text": "NO DESCONFÍAS", "size": 98, "sfx": "aparece"},
  {"t": 42.2, "fin": 45.35, "text": "QUE OTROS GANEN", "size": 88, "sfx": "aparece"},
  {"t": 43.34, "fin": 45.35, "text": "NO PRUEBA NADA", "size": 98, "y": 440, "sfx": "peso"},
- {"t": 45.45, "fin": 48.9, "text": "EL DINERO ENTRÓ\nANTES QUE EL TUYO", "size": 78, "y": 270, "fuente": "sora", "sfx": "monedas"}
+ {"t": 45.4, "fin": 48.95, "text": "EL DINERO ENTRÓ\nANTES QUE EL TUYO", "size": 78, "y": 270, "fuente": "sora", "sfx": "monedas"}
 ],
 "kicker": [["Si",49.0],["no",49.2],["sabes",49.36],["de",49.68],["dónde",49.88],["sale",50.04],["el",50.38],["dinero,",50.52],["el",51.48],["dinero",51.6],["eres",51.98],["tú.",52.5]],
 "cta": {"t": 53.0, "text": "La historia completa, en el canal"}}

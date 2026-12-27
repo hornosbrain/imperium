@@ -57,7 +57,7 @@ const Fila: React.FC = () => {
   return <AbsoluteFill style={{ background: C.negro }}>
     <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
       {[0, 1, 2, 3].map((i) => {
-        const a = spring({ frame: f - i * 9, fps, config: { damping: 13 } }), ultimo = i === 3, y = 830 + i * 270;
+        const a = spring({ frame: f + 14 - i * 5, fps, config: { damping: 13 } }), ultimo = i === 3, y = 830 + i * 270;
         const m = spring({ frame: f - i * 9 - 8, fps, config: { damping: 11 } });
         return <g key={i} opacity={ultimo ? interpolate(f, [tu - 2, tu + 3], [0, 1], clampI) : Math.min(1, a)}>
           <Peon x={330} y={y} s={1.45} color={ultimo ? C.hueso : C.gris} brazos={ultimo ? "abajo" : "arriba"} />
