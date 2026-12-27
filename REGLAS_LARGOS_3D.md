@@ -2,7 +2,7 @@
 
 Notas de Gabi sobre LF01 Ponzi (09/12/2026). LF01 queda como está: estas reglas son para los próximos.
 Skills de cada video: `/storytelling-largos` (guion y hook) · `/edicion-dinamica` (dial 2, y más vivo al inicio) ·
-`/sonido` + earshot (sfx) · `/copy-youtube` (copy).
+ElevenLabs por MCP (sfx y música) + `/sonido` (ubicarlos) + earshot (revisar) · `/copy-youtube` (copy).
 
 ## 1. Duración
 - **Más de 8 min** por video desde LF03 (orden de Gabi, 11/12/2026). LF01-LF02 fueron de 4–5 min para probar el nicho.
@@ -38,8 +38,9 @@ Skills de cada video: `/storytelling-largos` (guion y hook) · `/edicion-dinamic
 - Van en la capa 2D del montaje (Remotion), así que no suben el render 3D.
 
 ## 7. Sonido y música
-- Mejores efectos: más específicos de cada escena (earshot), no solo whoosh y pop.
-- Música (11/12): **jazz oscuro**. Base: «Covert Affair» — Kevin MacLeod (incompetech.com), CC BY 4.0, en
+- Mejores efectos: más específicos de cada escena, no solo whoosh y pop.
+- **Música y efectos con ElevenLabs por el conector (MCP). Antes de generar, buscar en `C:\Claude's Plan\_sonidos_eleven\CATALOGO.md`; guardar ahí lo nuevo aprobado. /sonido decide qué suena y cuándo; earshot revisa.** (Orden de Gabi, 24-27/12/2026.)
+- Música de LF03, ya mezclada (11/12): **jazz oscuro**. Base: «Covert Affair» — Kevin MacLeod (incompetech.com), CC BY 4.0, en
   `sonidos/musica_jazz/` (3:14; earshot: jazz noir z +5,8). Crédito obligatorio en la descripción de YT. Segunda pista:
   «Night on the Docks - Sax» — Kevin MacLeod, CC BY 4.0 (2:54; jazz noir z +4,1, más triste). Juntas dan 6:08: Covert
   Affair primero y Night on the Docks en el cambio de tono (la ruina / la lección), empalme en un final de frase. «Hidden Agenda» descartada: es orquestal, no jazz.

@@ -21,3 +21,12 @@ Thumbs.db
 # tomas 3D y carpeta pública del montaje (se rehacen con tools/lf01-segs.mjs)
 videos/*/segs/
 videos/*/pub/
+
+# zips para la nube (van a Drive) y pruebas ya decididas (quedan solo en la PC)
+*.zip
+voces_prueba_el/
+marca/voces_prueba/
+marca/largos3d/opciones.*
+marca/largos3d/estetica_opciones.jpg
+videos/LF02_loteria/revision/img/
+videos/L01_seis_reglas/render/

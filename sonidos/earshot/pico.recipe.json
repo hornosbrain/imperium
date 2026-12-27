@@ -1,0 +1,5 @@
+{"name": "pico_roca", "says": "a pickaxe striking rock", "space": "room",
+ "layers": [
+  {"sound": "hammer/nail", "cut": [0, 0.4], "decay": 0.15, "pitch": -3, "gain": 0},
+  {"sound": "hit/metal", "cut": [0, 0.3], "decay": 0.1, "pitch": -7, "gain": -8},
+  {"sound": "break/rock", "cut": [0, 0.5], "decay": 0.2, "gain": -8, "at": 0.01}]}

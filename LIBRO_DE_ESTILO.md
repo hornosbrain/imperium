@@ -55,7 +55,8 @@ Cada video = «LEY NN» + frase final. Si funciona, el ebook junta todas las ley
 - Prueba acordada: 3 videos con voz y 3 sin voz, y se mide.
 - **Ritmo:** voz a velocidad normal (`tempo` 1.0, `max_gap` 0,35). Nunca frenarla para alargar: el largo sale del guion (pedido de Gabi tras el 001, que salió a 0,94 y se sintió lento).
 - Para medir una voz nueva: `tools/fish_voces.py` (buscar), `tools/fish_probar.py` (frase corta), `tools/voz_medir.py` (tono y acento).
-- Música: ver `referencia/musica.md`.
+- Música y efectos con ElevenLabs por el conector (MCP). Antes de generar, buscar en `C:\Claude's Plan\_sonidos_eleven\CATALOGO.md`; guardar ahí lo nuevo aprobado. /sonido decide qué suena y cuándo; earshot revisa. (Orden de Gabi, 24-27/12/2026.)
+- Música de referencia: ver `referencia/musica.md`.
 
 ## Flujo
 
