@@ -62,4 +62,4 @@ Cada video = «LEY NN» + frase final. Si funciona, el ebook junta todas las ley
 
 1. Guion + storyboard en `guiones/NNN_tema.md` → OK de Gabi.
 2. Voz, escenas y render en H y V → OK de Gabi.
-3. Programar en Metricool. Después, versión en portugués con las mismas escenas.
+3. Copiar el final con su copy a `H:\Mi unidad\Videos finales`; Gabi lo publica a mano (Metricool ya no se usa). Después, versión en portugués con las mismas escenas.

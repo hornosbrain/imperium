@@ -1,5 +1,7 @@
 # ORDENES — Imperium LF03 «Por qué los ricos casi no pagan impuestos»
 
+> **YA HECHO en la nube (11/12/2026).** No volver a renderizar sin preguntarle a Gabi. Queda como modelo para otros largos.
+
 Lee esto entero antes de tocar nada. **No rehagas lo aprobado** (guion, voz, escenarios, personajes, plan, audio).
 
 ## 1. Qué es

@@ -10,7 +10,7 @@ import React, { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import * as THREE from "three";
 import { AbsoluteFill, continueRender, delayRender, getInputProps, useCurrentFrame, useVideoConfig } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
-import { useThree } from "@react-three/fiber";
+import { useFrame, useThree } from "@react-three/fiber";
 import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode, EffectComposer, RenderPass, EffectPass } from "postprocessing";
 import { World, loadKit } from "./world";
 import { InkPass, noInkFallback } from "./ink";
@@ -85,7 +85,10 @@ const Inner: React.FC<{ id: number; kit: Kit; fo?: number }> = ({ id, kit, fo })
   gradeFor(fx.grade, SHOTS[id - 1].light);
   fx.grade.uniforms.get("gradeBrand")!.value = BRAND ? 1 : 0;
   fx.grain.seed = f; // deterministic per frame
-  useLayoutEffect(() => { comp.setSize(size.width, size.height); comp.render(0); });
+  // Render the composer from R3F's loop (priority 1 turns off R3F's own scene render). Rendering it only in a layout
+  // effect let Remotion's advance() overwrite the canvas with the raw scene on every frame after the first (no ink/grade/brand).
+  useLayoutEffect(() => { comp.setSize(size.width, size.height); });
+  useFrame(() => { comp.render(0); }, 1);
   return (
     <>
       <primitive object={world.root} dispose={null} />
