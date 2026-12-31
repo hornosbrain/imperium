@@ -30,3 +30,9 @@ marca/largos3d/opciones.*
 marca/largos3d/estetica_opciones.jpg
 videos/LF02_loteria/revision/img/
 videos/L01_seis_reglas/render/
+
+# LF04: fotos, tramos, láminas y renders (se rehacen)
+videos/*/public/tomas/
+videos/*/tramos/
+videos/*/laminas/
+videos/LF04_1920/*.mp4
